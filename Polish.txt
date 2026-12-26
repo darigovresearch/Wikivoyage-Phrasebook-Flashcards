@@ -1,540 +1,540 @@
-<b id="mwBg">Polish</b> (<i id="mwBw">polski</i>) is the official language of <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Poland" title="Poland" id="mwCA">Poland</a>, a country of 38.5 million people and is also used by some of the 10 million Polish diaspora around the world. It is understood and can be used for communication in the western parts of <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Ukraine" title="Ukraine" id="mwCQ">Ukraine</a>, <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Belarus" title="Belarus" id="mwCg">Belarus</a> and <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Lithuania" title="Lithuania" id="mwCw">Lithuania</a>. Polish is a West Slavic language and the closest similar languages are those of Poland's neighbours: <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Czech_phrasebook" title="Czech phrasebook" id="mwDA">Czech</a> and <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Slovak_phrasebook" title="Slovak phrasebook" id="mwDQ">Slovak</a>. The Polish language has also strongly influenced the East Slavic <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Ukrainian_phrasebook" title="Ukrainian phrasebook" id="mwDg">Ukrainian</a> and <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Belarusian_phrasebook" title="Belarusian phrasebook" id="mwDw">Belarusian</a> languages. </p>
+<b id=""mwBg"">Polish</b> (<i id=""mwBw"">polski</i>) is the official language of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Poland"" title=""Poland"" id=""mwCA"">Poland</a>, a country of 38.5 million people and is also used by some of the 10 million Polish diaspora around the world. It is understood and can be used for communication in the western parts of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Ukraine"" title=""Ukraine"" id=""mwCQ"">Ukraine</a>, <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Belarus"" title=""Belarus"" id=""mwCg"">Belarus</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Lithuania"" title=""Lithuania"" id=""mwCw"">Lithuania</a>. Polish is a West Slavic language and the closest similar languages are those of Poland's neighbours: <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Czech_phrasebook"" title=""Czech phrasebook"" id=""mwDA"">Czech</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Slovak_phrasebook"" title=""Slovak phrasebook"" id=""mwDQ"">Slovak</a>. The Polish language has also strongly influenced the East Slavic <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Ukrainian_phrasebook"" title=""Ukrainian phrasebook"" id=""mwDg"">Ukrainian</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Belarusian_phrasebook"" title=""Belarusian phrasebook"" id=""mwDw"">Belarusian</a> languages. </p>
 
-<p id="mwEA">The language is unique in that it retains the nasal sounds lost in other Slavic languages and uses a unique diacritic mark, an ogonek (a "little tail") attached to a and e to express them. It is also noted for its consonant clusters with similar-sounding affricates and fricatives, some of which may cause some serious pronunciation difficulties. On the other hand, there are only 8 vowels in Polish, (a, e, i, o, u, y + nasals ą, ę) as compared to some 20 in RP English and the pronunciation follows a set of rules, so it can be read from the spelling of a word.</p>
+<p id=""mwEA"">The language is unique in that it retains the nasal sounds lost in other Slavic languages and uses a unique diacritic mark, an ogonek (a ""little tail"") attached to a and e to express them. It is also noted for its consonant clusters with similar-sounding affricates and fricatives, some of which may cause some serious pronunciation difficulties. On the other hand, there are only 8 vowels in Polish, (a, e, i, o, u, y + nasals ą, ę) as compared to some 20 in RP English and the pronunciation follows a set of rules, so it can be read from the spelling of a word.</p>
 
-<p id="mwEQ">Like other Slavic languages, Polish is highly inflected and allows much discretion in its word order. For example, <i id="mwEg">Ania kocha Jacka</i>, <i id="mwEw">Jacka kocha Ania</i>, <i id="mwFA">Ania Jacka kocha</i>, etc. all translate to  <i id="mwFQ">Annie loves Jack</i>, a sentence that cannot be further reordered without changing the meaning. This may cause some confusion for speakers of positional languages such as English. Polish has seven cases, three grammatical genders (masculine, feminine and neuter) in singular and two (virile and non-virile) in plural. There are three tenses (past/present/future) and 18 verb conjugation patterns so as you can see the grammar may be a little challenging.</p>
+<p id=""mwEQ"">Like other Slavic languages, Polish is highly inflected and allows much discretion in its word order. For example, <i id=""mwEg"">Ania kocha Jacka</i>, <i id=""mwEw"">Jacka kocha Ania</i>, <i id=""mwFA"">Ania Jacka kocha</i>, etc. all translate to  <i id=""mwFQ"">Annie loves Jack</i>, a sentence that cannot be further reordered without changing the meaning. This may cause some confusion for speakers of positional languages such as English. Polish has seven cases, three grammatical genders (masculine, feminine and neuter) in singular and two (virile and non-virile) in plural. There are three tenses (past/present/future) and 18 verb conjugation patterns so as you can see the grammar may be a little challenging.</p>
 
-<meta property="mw:PageProp/toc" id="mwFg" data-mw='{"autoGenerated":true}'/></section><section data-mw-section-id="1" id="mwFw" aria-labelledby="Pronunciation_guide"><div class="mw-heading mw-heading2"><h2 id="Pronunciation_guide">Pronunciation guide</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=1" title="Edit section: Pronunciation guide"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<meta property=""mw:PageProp/toc"" id=""mwFg"" data-mw='{""autoGenerated"":true}'/></section><section data-mw-section-id=""1"" id=""mwFw"" aria-labelledby=""Pronunciation_guide""><div class=""mw-heading mw-heading2""><h2 id=""Pronunciation_guide"">Pronunciation guide</h2><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=1"" title=""Edit section: Pronunciation guide""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<section data-mw-section-id="2" id="mwGA" aria-labelledby="Alphabet"><div class="mw-heading mw-heading3"><h3 id="Alphabet">Alphabet</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=2" title="Edit section: Alphabet"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<section data-mw-section-id=""2"" id=""mwGA"" aria-labelledby=""Alphabet""><div class=""mw-heading mw-heading3""><h3 id=""Alphabet"">Alphabet</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=2"" title=""Edit section: Alphabet""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<ul id="mwGQ"><li id="mwGg"><code id="mwGw">A <b id="mwHA">Ą</b> B C <b id="mwHQ">Ć</b> D E <b id="mwHg">Ę</b> F G H I J K L <b id="mwHw">Ł</b> M N <b id="mwIA">Ń</b> O <b id="mwIQ">Ó</b> P R S <b id="mwIg">Ś</b> T U W Y Z <b id="mwIw">Ź</b> <b id="mwJA">Ż</b></code></li>
-<li id="mwJQ"><code id="mwJg">a <b id="mwJw">ą</b> b c <b id="mwKA">ć</b> d e <b id="mwKQ">ę</b> f g h i j k l <b id="mwKg">ł</b> m n <b id="mwKw">ń</b> o <b id="mwLA">ó</b> p r s <b id="mwLQ">ś</b> t u w y z <b id="mwLg">ź</b> <b id="mwLw">ż</b></code></li></ul>
+<ul id=""mwGQ""><li id=""mwGg""><code id=""mwGw"">A <b id=""mwHA"">Ą</b> B C <b id=""mwHQ"">Ć</b> D E <b id=""mwHg"">Ę</b> F G H I J K L <b id=""mwHw"">Ł</b> M N <b id=""mwIA"">Ń</b> O <b id=""mwIQ"">Ó</b> P R S <b id=""mwIg"">Ś</b> T U W Y Z <b id=""mwIw"">Ź</b> <b id=""mwJA"">Ż</b></code></li>
+<li id=""mwJQ""><code id=""mwJg"">a <b id=""mwJw"">ą</b> b c <b id=""mwKA"">ć</b> d e <b id=""mwKQ"">ę</b> f g h i j k l <b id=""mwKg"">ł</b> m n <b id=""mwKw"">ń</b> o <b id=""mwLA"">ó</b> p r s <b id=""mwLQ"">ś</b> t u w y z <b id=""mwLg"">ź</b> <b id=""mwLw"">ż</b></code></li></ul>
 
-<p id="mwMA"><code id="mwMQ">Q q</code> and <code id="mwMg">V v</code> are used in foreign words only. <code id="mwMw">X x</code> is used in some historical names too.</p>
+<p id=""mwMA""><code id=""mwMQ"">Q q</code> and <code id=""mwMg"">V v</code> are used in foreign words only. <code id=""mwMw"">X x</code> is used in some historical names too.</p>
 
-</section><section data-mw-section-id="3" id="mwNA" aria-labelledby="Vowels"><div class="mw-heading mw-heading3"><h3 id="Vowels">Vowels</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=3" title="Edit section: Vowels"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""3"" id=""mwNA"" aria-labelledby=""Vowels""><div class=""mw-heading mw-heading3""><h3 id=""Vowels"">Vowels</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=3"" title=""Edit section: Vowels""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwNQ"><dt id="mwNg">a</dt><dd id="mwNw">as in f<b id="mwOA">a</b>ther</dd>
-<dt id="mwOQ">ą</dt><dd id="mwOg">nasalized vowel, similar to French "an" or "en" <small id="mwOw"><span typeof="mw:Nowiki" id="mwPA">[</span><a rel="mw:WikiLink" href="#How_to_pronounce" class="mw-selflink-fragment" id="mwPQ">How to pronounce: Nasal vowels</a><span typeof="mw:Nowiki" id="mwPg">]</span></small></dd>
-<dt id="mwPw">e</dt><dd id="mwQA">as in b<b id="mwQQ">e</b>d</dd>
-<dt id="mwQg">ę</dt><dd id="mwQw">nasalized 'e', similar to French "in", like r<b id="mwRA">an</b>g <small id="mwRQ"><span typeof="mw:Nowiki" id="mwRg">[</span><a rel="mw:WikiLink" href="#How_to_pronounce" class="mw-selflink-fragment" id="mwRw">How to pronounce: Nasal vowels</a><span typeof="mw:Nowiki" id="mwSA">]</span></small>; becomes just a long "e" at the end of words.</dd>
-<dt id="mwSQ">i</dt><dd id="mwSg">as in mar<b id="mwSw">i</b>ne</dd>
-<dt id="mwTA">o</dt><dd id="mwTQ">as in l<b id="mwTg">o</b>t</dd>
-<dt id="mwTw">ó</dt><dd id="mwUA">see <i id="mwUQ">u</i></dd>
-<dt id="mwUg">u</dt><dd id="mwUw">as in b<b id="mwVA">oo</b>t</dd>
-<dt id="mwVQ">y</dt><dd id="mwVg">good approximation sound is m<b id="mwVw">y</b>th.</dd>
-<dt id="mwWA">y</dt><dd id="mwWQ">As in French <i id="mwWg">je</i> and <i id="mwWw">le</i> and in Dutch rod<i id="mwXA">e</i> and witt<i id="mwXQ">e</i>. Just like th<i id="mwXg">e</i></dd></dl>
+<dl id=""mwNQ""><dt id=""mwNg"">a</dt><dd id=""mwNw"">as in f<b id=""mwOA"">a</b>ther</dd>
+<dt id=""mwOQ"">ą</dt><dd id=""mwOg"">nasalized vowel, similar to French ""an"" or ""en"" <small id=""mwOw""><span typeof=""mw:Nowiki"" id=""mwPA"">[</span><a rel=""mw:WikiLink"" href=""#How_to_pronounce"" class=""mw-selflink-fragment"" id=""mwPQ"">How to pronounce: Nasal vowels</a><span typeof=""mw:Nowiki"" id=""mwPg"">]</span></small></dd>
+<dt id=""mwPw"">e</dt><dd id=""mwQA"">as in b<b id=""mwQQ"">e</b>d</dd>
+<dt id=""mwQg"">ę</dt><dd id=""mwQw"">nasalized 'e', similar to French ""in"", like r<b id=""mwRA"">an</b>g <small id=""mwRQ""><span typeof=""mw:Nowiki"" id=""mwRg"">[</span><a rel=""mw:WikiLink"" href=""#How_to_pronounce"" class=""mw-selflink-fragment"" id=""mwRw"">How to pronounce: Nasal vowels</a><span typeof=""mw:Nowiki"" id=""mwSA"">]</span></small>; becomes just a long ""e"" at the end of words.</dd>
+<dt id=""mwSQ"">i</dt><dd id=""mwSg"">as in mar<b id=""mwSw"">i</b>ne</dd>
+<dt id=""mwTA"">o</dt><dd id=""mwTQ"">as in l<b id=""mwTg"">o</b>t</dd>
+<dt id=""mwTw"">ó</dt><dd id=""mwUA"">see <i id=""mwUQ"">u</i></dd>
+<dt id=""mwUg"">u</dt><dd id=""mwUw"">as in b<b id=""mwVA"">oo</b>t</dd>
+<dt id=""mwVQ"">y</dt><dd id=""mwVg"">good approximation sound is m<b id=""mwVw"">y</b>th.</dd>
+<dt id=""mwWA"">y</dt><dd id=""mwWQ"">As in French <i id=""mwWg"">je</i> and <i id=""mwWw"">le</i> and in Dutch rod<i id=""mwXA"">e</i> and witt<i id=""mwXQ"">e</i>. Just like th<i id=""mwXg"">e</i></dd></dl>
 
-</section><section data-mw-section-id="4" id="mwXw" aria-labelledby="Consonants"><div class="mw-heading mw-heading3"><h3 id="Consonants">Consonants</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=4" title="Edit section: Consonants"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""4"" id=""mwXw"" aria-labelledby=""Consonants""><div class=""mw-heading mw-heading3""><h3 id=""Consonants"">Consonants</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=4"" title=""Edit section: Consonants""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwYA"><dt id="mwYQ">b</dt><dd id="mwYg">as in <b id="mwYw">b</b>ed</dd>
-<dt id="mwZA">c</dt><dd id="mwZQ">as <b id="mwZg">ts</b> in ca<b id="mwZw">ts</b> or <b id="mwaA">tz</b> in pre<b id="mwaQ">tz</b>el</dd>
-<dt id="mwag">ć</dt><dd id="mwaw">somewhat as in go<b id="mwbA">tch</b>a, pronounced with the tongue touching the front of the palate</dd>
-<dt id="mwbQ">d</dt><dd id="mwbg">as in <b id="mwbw">d</b>og</dd>
-<dt id="mwcA">f</dt><dd id="mwcQ">as in <b id="mwcg">f</b>un</dd>
-<dt id="mwcw">g</dt><dd id="mwdA">as in <b id="mwdQ">g</b>o</dd>
-<dt id="mwdg">h</dt><dd id="mwdw">see <i id="mweA">ch</i></dd>
-<dt id="mweQ">j</dt><dd id="mweg">as in <b id="mwew">y</b>ak</dd>
-<dt id="mwfA">k</dt><dd id="mwfQ">as in <b id="mwfg">k</b>eep</dd>
-<dt id="mwfw">l</dt><dd id="mwgA">as in <b id="mwgQ">l</b>ead</dd>
-<dt id="mwgg">ł</dt><dd id="mwgw">as in <b id="mwhA">w</b>omb</dd>
-<dt id="mwhQ">m</dt><dd id="mwhg">as in <b id="mwhw">m</b>other</dd>
-<dt id="mwiA">n</dt><dd id="mwiQ">as in <b id="mwig">n</b>ice</dd>
-<dt id="mwiw">ń</dt><dd id="mwjA">as in ca<b id="mwjQ">ny</b>on; sounds just like the Spanish "ñ"</dd>
-<dt id="mwjg">p</dt><dd id="mwjw">as in <b id="mwkA">p</b>ig</dd>
-<dt id="mwkQ">q</dt><dd id="mwkg">as <i id="mwkw">kw</i>, see <i id="mwlA">k</i> and <i id="mwlQ">w</i> respectively (rarely used)</dd>
-<dt id="mwlg">r</dt><dd id="mwlw">no approximate sound in English but try <b id="mwmA">r</b>ing</dd>
-<dt id="mwmQ">s</dt><dd id="mwmg">as in <b id="mwmw">s</b>ong</dd>
-<dt id="mwnA">ś</dt><dd id="mwnQ">somewhat as in wi<b id="mwng">sh</b></dd>
-<dt id="mwnw">t</dt><dd id="mwoA">as in <b id="mwoQ">t</b>op</dd>
-<dt id="mwog">v</dt><dd id="mwow">see <i id="mwpA">w</i> (rarely used)</dd>
-<dt id="mwpQ">w</dt><dd id="mwpg">as in <b id="mwpw">v</b>ote</dd>
-<dt id="mwqA">x</dt><dd id="mwqQ">as <i id="mwqg">ks</i>, see <i id="mwqw">k</i> and <i id="mwrA">s</i> respectively (rarely used)</dd>
-<dt id="mwrQ">z</dt><dd id="mwrg">as in ha<b id="mwrw">z</b>e</dd>
-<dt id="mwsA">ź</dt><dd id="mwsQ">as in sei<b id="mwsg">z</b>ure</dd>
-<dt id="mwsw">ż</dt><dd id="mwtA">as <b id="mwtQ">zh</b> in English loanwords or trea<b id="mwtg">s</b>ure</dd></dl>
+<dl id=""mwYA""><dt id=""mwYQ"">b</dt><dd id=""mwYg"">as in <b id=""mwYw"">b</b>ed</dd>
+<dt id=""mwZA"">c</dt><dd id=""mwZQ"">as <b id=""mwZg"">ts</b> in ca<b id=""mwZw"">ts</b> or <b id=""mwaA"">tz</b> in pre<b id=""mwaQ"">tz</b>el</dd>
+<dt id=""mwag"">ć</dt><dd id=""mwaw"">somewhat as in go<b id=""mwbA"">tch</b>a, pronounced with the tongue touching the front of the palate</dd>
+<dt id=""mwbQ"">d</dt><dd id=""mwbg"">as in <b id=""mwbw"">d</b>og</dd>
+<dt id=""mwcA"">f</dt><dd id=""mwcQ"">as in <b id=""mwcg"">f</b>un</dd>
+<dt id=""mwcw"">g</dt><dd id=""mwdA"">as in <b id=""mwdQ"">g</b>o</dd>
+<dt id=""mwdg"">h</dt><dd id=""mwdw"">see <i id=""mweA"">ch</i></dd>
+<dt id=""mweQ"">j</dt><dd id=""mweg"">as in <b id=""mwew"">y</b>ak</dd>
+<dt id=""mwfA"">k</dt><dd id=""mwfQ"">as in <b id=""mwfg"">k</b>eep</dd>
+<dt id=""mwfw"">l</dt><dd id=""mwgA"">as in <b id=""mwgQ"">l</b>ead</dd>
+<dt id=""mwgg"">ł</dt><dd id=""mwgw"">as in <b id=""mwhA"">w</b>omb</dd>
+<dt id=""mwhQ"">m</dt><dd id=""mwhg"">as in <b id=""mwhw"">m</b>other</dd>
+<dt id=""mwiA"">n</dt><dd id=""mwiQ"">as in <b id=""mwig"">n</b>ice</dd>
+<dt id=""mwiw"">ń</dt><dd id=""mwjA"">as in ca<b id=""mwjQ"">ny</b>on; sounds just like the Spanish ""ñ""</dd>
+<dt id=""mwjg"">p</dt><dd id=""mwjw"">as in <b id=""mwkA"">p</b>ig</dd>
+<dt id=""mwkQ"">q</dt><dd id=""mwkg"">as <i id=""mwkw"">kw</i>, see <i id=""mwlA"">k</i> and <i id=""mwlQ"">w</i> respectively (rarely used)</dd>
+<dt id=""mwlg"">r</dt><dd id=""mwlw"">no approximate sound in English but try <b id=""mwmA"">r</b>ing</dd>
+<dt id=""mwmQ"">s</dt><dd id=""mwmg"">as in <b id=""mwmw"">s</b>ong</dd>
+<dt id=""mwnA"">ś</dt><dd id=""mwnQ"">somewhat as in wi<b id=""mwng"">sh</b></dd>
+<dt id=""mwnw"">t</dt><dd id=""mwoA"">as in <b id=""mwoQ"">t</b>op</dd>
+<dt id=""mwog"">v</dt><dd id=""mwow"">see <i id=""mwpA"">w</i> (rarely used)</dd>
+<dt id=""mwpQ"">w</dt><dd id=""mwpg"">as in <b id=""mwpw"">v</b>ote</dd>
+<dt id=""mwqA"">x</dt><dd id=""mwqQ"">as <i id=""mwqg"">ks</i>, see <i id=""mwqw"">k</i> and <i id=""mwrA"">s</i> respectively (rarely used)</dd>
+<dt id=""mwrQ"">z</dt><dd id=""mwrg"">as in ha<b id=""mwrw"">z</b>e</dd>
+<dt id=""mwsA"">ź</dt><dd id=""mwsQ"">as in sei<b id=""mwsg"">z</b>ure</dd>
+<dt id=""mwsw"">ż</dt><dd id=""mwtA"">as <b id=""mwtQ"">zh</b> in English loanwords or trea<b id=""mwtg"">s</b>ure</dd></dl>
 
-</section><section data-mw-section-id="5" id="mwtw" aria-labelledby="Digraphs_and_trigraphs"><div class="mw-heading mw-heading3"><h3 id="Digraphs_and_trigraphs">Digraphs and trigraphs</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=5" title="Edit section: Digraphs and trigraphs"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""5"" id=""mwtw"" aria-labelledby=""Digraphs_and_trigraphs""><div class=""mw-heading mw-heading3""><h3 id=""Digraphs_and_trigraphs"">Digraphs and trigraphs</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=5"" title=""Edit section: Digraphs and trigraphs""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwuA"><dt id="mwuQ">ch</dt><dd id="mwug">as Scots say in lo<b id="mwuw">ch</b></dd>
-<dt id="mwvA">ci, dzi, ni, si, zi</dt><dd id="mwvQ">as a <i id="mwvg">ć</i>/<i id="mwvw">dź</i>/<i id="mwwA">ń</i>/<i id="mwwQ">ś</i>/<i id="mwwg">ź</i> followed by an <i id="mwww">i</i></dd>
-<dt id="mwxA">sz</dt><dd id="mwxQ">as in <b id="mwxg">sh</b>ackles</dd>
-<dt id="mwxw">cz</dt><dd id="mwyA">as in wi<b id="mwyQ">tch</b></dd>
-<dt id="mwyg">rz</dt><dd id="mwyw">usually <i id="mwzA">ż</i>, but the common combination <i id="mwzQ">prz</i> is <b id="mwzg">psh</b></dd>
-<dt id="mwzw">dż</dt><dd id="mw0A">as in <b id="mw0Q">J</b>ohn, voiced version of <i id="mw0g">cz</i></dd>
-<dt id="mw0w">dź</dt><dd id="mw1A">voiced version of <i id="mw1Q">ć</i></dd>
-<dt id="mw1g">szcz</dt><dd id="mw1w"><i id="mw2A">sz</i> + <i id="mw2Q">cz</i> is a common combination - just think fre<b id="mw2g">shch</b>eese.</dd></dl>
+<dl id=""mwuA""><dt id=""mwuQ"">ch</dt><dd id=""mwug"">as Scots say in lo<b id=""mwuw"">ch</b></dd>
+<dt id=""mwvA"">ci, dzi, ni, si, zi</dt><dd id=""mwvQ"">as a <i id=""mwvg"">ć</i>/<i id=""mwvw"">dź</i>/<i id=""mwwA"">ń</i>/<i id=""mwwQ"">ś</i>/<i id=""mwwg"">ź</i> followed by an <i id=""mwww"">i</i></dd>
+<dt id=""mwxA"">sz</dt><dd id=""mwxQ"">as in <b id=""mwxg"">sh</b>ackles</dd>
+<dt id=""mwxw"">cz</dt><dd id=""mwyA"">as in wi<b id=""mwyQ"">tch</b></dd>
+<dt id=""mwyg"">rz</dt><dd id=""mwyw"">usually <i id=""mwzA"">ż</i>, but the common combination <i id=""mwzQ"">prz</i> is <b id=""mwzg"">psh</b></dd>
+<dt id=""mwzw"">dż</dt><dd id=""mw0A"">as in <b id=""mw0Q"">J</b>ohn, voiced version of <i id=""mw0g"">cz</i></dd>
+<dt id=""mw0w"">dź</dt><dd id=""mw1A"">voiced version of <i id=""mw1Q"">ć</i></dd>
+<dt id=""mw1g"">szcz</dt><dd id=""mw1w""><i id=""mw2A"">sz</i> + <i id=""mw2Q"">cz</i> is a common combination - just think fre<b id=""mw2g"">shch</b>eese.</dd></dl>
 
-</section><section data-mw-section-id="6" id="mw2w" aria-labelledby="How_to_pronounce"><div class="mw-heading mw-heading3"><h3 id="How_to_pronounce">How to pronounce</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=6" title="Edit section: How to pronounce"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""6"" id=""mw2w"" aria-labelledby=""How_to_pronounce""><div class=""mw-heading mw-heading3""><h3 id=""How_to_pronounce"">How to pronounce</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=6"" title=""Edit section: How to pronounce""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<ul id="mw3A"><li id="mw3Q">Emphasis is usually on the penultimate syllable, with only a few exceptions; non-Slavic words, the first and second plural forms of the past and conditional tenses of both aspects and names that end in -sław are stressed on the third-last syllable.</li>
-<li id="mw3g"><b id="mw3w">Devoicing</b> occurs with <b id="mw4A">b</b>, <b id="mw4Q">d</b>, <b id="mw4g">g</b>, <b id="mw4w">w</b>, <b id="mw5A">z</b>, <b id="mw5Q">ż</b> and voiced digraphs in word endings and consonant clusters. Thus <b id="mw5g">jabłko</b> 'an apple' is really pronounced <i id="mw5w">japko</i>.</li>
-<li id="mw6A"><b id="mw6Q">Nasal vowels</b> are really nasal in certain configurations only. Other than that, they are <i id="mw6g">om</i>/<i id="mw6w">on</i> for <b id="mw7A">ą</b> and <i id="mw7Q">em</i>/<i id="mw7g">en</i> for <b id="mw7w">ę</b>. To approximate them, say <b id="mw8A">a</b> or <b id="mw8Q">e</b> normally and then say the <i id="mw8g">n</i> sound as in the <b id="mw8w">-ing</b> endings. Link those two sounds together and voila you have a nasal vowel.</li>
-<li id="mw9A"><b id="mw9Q">Voiceless plosives</b> <b id="mw9g">k</b>, <b id="mw9w">p</b> and <b id="mw-A">t</b> are not aspirated, unlike their English counterparts.</li>
-<li id="mw-Q"><b id="mw-g">Ć-Cz, Dź-Dż, Ś-Sz</b>. This is a little more difficult. The English <b id="mw-w">sh</b>/<b id="mw_A">ch</b> sounds are between <b id="mw_Q">ś</b>/<b id="mw_g">ć</b> and <b id="mw_w">sz</b>/<b id="mwAQA">cz</b> respectively - the former are softer, and the latter are harder. <b id="mwAQE">Cz</b> is really just an affricate consisting of <b id="mwAQI">t</b> + <b id="mwAQM">sz</b> (or <b id="mwAQQ">t</b> + <b id="mwAQU">sh</b> in English). <b id="mwAQY">Dź</b> is a voiced <b id="mwAQc">ć</b> and <b id="mwAQg">dż</b> is a voiced counterpart of <b id="mwAQk">cz</b>, so another way to learn <b id="mwAQo">cz</b> is to de-voice the <b id="mwAQs">J</b> sound you know from <b id="mwAQw">John</b>.</li>
-<li id="mwAQ0"><b id="mwAQ4">Rolling r</b> is the sound you will most probably never learn. Approximate it with the <b id="mwAQ8">r</b> you know, whatever it is. Or if you are really determined, read about the alveolar trill and the alveolar flap.</li></ul>
+<ul id=""mw3A""><li id=""mw3Q"">Emphasis is usually on the penultimate syllable, with only a few exceptions; non-Slavic words, the first and second plural forms of the past and conditional tenses of both aspects and names that end in -sław are stressed on the third-last syllable.</li>
+<li id=""mw3g""><b id=""mw3w"">Devoicing</b> occurs with <b id=""mw4A"">b</b>, <b id=""mw4Q"">d</b>, <b id=""mw4g"">g</b>, <b id=""mw4w"">w</b>, <b id=""mw5A"">z</b>, <b id=""mw5Q"">ż</b> and voiced digraphs in word endings and consonant clusters. Thus <b id=""mw5g"">jabłko</b> 'an apple' is really pronounced <i id=""mw5w"">japko</i>.</li>
+<li id=""mw6A""><b id=""mw6Q"">Nasal vowels</b> are really nasal in certain configurations only. Other than that, they are <i id=""mw6g"">om</i>/<i id=""mw6w"">on</i> for <b id=""mw7A"">ą</b> and <i id=""mw7Q"">em</i>/<i id=""mw7g"">en</i> for <b id=""mw7w"">ę</b>. To approximate them, say <b id=""mw8A"">a</b> or <b id=""mw8Q"">e</b> normally and then say the <i id=""mw8g"">n</i> sound as in the <b id=""mw8w"">-ing</b> endings. Link those two sounds together and voila you have a nasal vowel.</li>
+<li id=""mw9A""><b id=""mw9Q"">Voiceless plosives</b> <b id=""mw9g"">k</b>, <b id=""mw9w"">p</b> and <b id=""mw-A"">t</b> are not aspirated, unlike their English counterparts.</li>
+<li id=""mw-Q""><b id=""mw-g"">Ć-Cz, Dź-Dż, Ś-Sz</b>. This is a little more difficult. The English <b id=""mw-w"">sh</b>/<b id=""mw_A"">ch</b> sounds are between <b id=""mw_Q"">ś</b>/<b id=""mw_g"">ć</b> and <b id=""mw_w"">sz</b>/<b id=""mwAQA"">cz</b> respectively - the former are softer, and the latter are harder. <b id=""mwAQE"">Cz</b> is really just an affricate consisting of <b id=""mwAQI"">t</b> + <b id=""mwAQM"">sz</b> (or <b id=""mwAQQ"">t</b> + <b id=""mwAQU"">sh</b> in English). <b id=""mwAQY"">Dź</b> is a voiced <b id=""mwAQc"">ć</b> and <b id=""mwAQg"">dż</b> is a voiced counterpart of <b id=""mwAQk"">cz</b>, so another way to learn <b id=""mwAQo"">cz</b> is to de-voice the <b id=""mwAQs"">J</b> sound you know from <b id=""mwAQw"">John</b>.</li>
+<li id=""mwAQ0""><b id=""mwAQ4"">Rolling r</b> is the sound you will most probably never learn. Approximate it with the <b id=""mwAQ8"">r</b> you know, whatever it is. Or if you are really determined, read about the alveolar trill and the alveolar flap.</li></ul>
 
-<p id="mwARA">After you know how to pronounce letters and digraphs, just pronounce all letters as you see them.</p>
+<p id=""mwARA"">After you know how to pronounce letters and digraphs, just pronounce all letters as you see them.</p>
 
-</section></section><section data-mw-section-id="7" id="mwARE" aria-labelledby="Phrase_list"><div class="mw-heading mw-heading2"><h2 id="Phrase_list">Phrase list</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=7" title="Edit section: Phrase list"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section></section><section data-mw-section-id=""7"" id=""mwARE"" aria-labelledby=""Phrase_list""><div class=""mw-heading mw-heading2""><h2 id=""Phrase_list"">Phrase list</h2><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=7"" title=""Edit section: Phrase list""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<section data-mw-section-id="8" id="mwARI" aria-labelledby="Basics"><div class="mw-heading mw-heading3"><h3 id="Basics">Basics</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=8" title="Edit section: Basics"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<section data-mw-section-id=""8"" id=""mwARI"" aria-labelledby=""Basics""><div class=""mw-heading mw-heading3""><h3 id=""Basics"">Basics</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=8"" title=""Edit section: Basics""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwARM"><dt id="mwARQ">Hello</dt><dd id="mwARU">Informal - <b id="mwARY">Cześć</b> (<i id="mwARc">Tch-esh-ch</i>) Formal - <b id="mwARg">Dzień dobry</b> (<i id="mwARk">Jeyn Dob-ry</i>)</dd>
-<dt id="mwARo">How are you?</dt><dd id="mwARs"><b id="mwARw">Jak się masz?</b> (<i id="mwAR0">Yahk shye mah-sh</i>)</dd>
-<dt id="mwAR4">Fine, thank you</dt><dd id="mwAR8"><b id="mwASA">Dziękuję, dobrze.</b> (<i id="mwASE">Jenkoo-yeng dob-zhe</i>)</dd>
-<dt id="mwASI">What is your name?</dt><dd id="mwASM"><b id="mwASQ">Jak masz na imię?</b> (<i id="mwASU">yahk mah-sh nah eem-ye</i>) Note: meaning in Polish 'What is your given name?' (not a surname)</dd>
-<dt id="mwASY">My name is ______ .</dt><dd id="mwASc"><b id="mwASg">Nazywam się ______.</b> (<i id="mwASk">Nah-zivam sheng ____</i>) Note: in Polish when you introduce yourself you should start from given name followed by surname (in informal situations just given name)</dd>
-<dt id="mwASo">Please.</dt><dd id="mwASs"><b id="mwASw">Proszę</b> (<i id="mwAS0">PRO-she</i>)</dd>
-<dt id="mwAS4">Thank you.</dt><dd id="mwAS8"><b id="mwATA">Dziękuję.</b> (<i id="mwATE">Jenkoo-yen</i>)</dd>
-<dt id="mwATI">You're welcome</dt><dd id="mwATM">Informal - <b id="mwATQ">Nie ma za co</b> (<i id="mwATU">nye ma za tso</i>) Formal - Proszę (<i id="mwATY">PRO-she</i>)</dd>
-<dt id="mwATc">Yes.</dt><dd id="mwATg"><b id="mwATk">Tak</b> (<i id="mwATo">tahk</i>)</dd>
-<dt id="mwATs">No.</dt><dd id="mwATw"><b id="mwAT0">Nie</b> (<i id="mwAT4">nye</i>)</dd>
-<dt id="mwAT8">Excuse me.</dt><dd id="mwAUA">(for getting attention) <b id="mwAUE">Przepraszam.</b> (<i id="mwAUI">pshe-pra-sham</i>)</dd>
-<dt id="mwAUM">I'm sorry.</dt><dd id="mwAUQ"><b id="mwAUU">Przepraszam.</b> (<i id="mwAUY">pshe-pra-sham</i>)</dd>
-<dt id="mwAUc">Goodbye</dt><dd id="mwAUg">Informal - <b id="mwAUk">pa</b> (pah) Formal - <b id="mwAUo">Do widzenia</b> (<i id="mwAUs">do vee-dze-nya</i>)</dd>
-<dt id="mwAUw">I can't speak Polish [well].</dt><dd id="mwAU0"><b id="mwAU4">Nie mówię [dobrze] po polsku.</b> (<i id="mwAU8">nye moo-vye [dob-zhe] po pol-skoo</i>)</dd>
-<dt id="mwAVA">Do you speak English?</dt><dd id="mwAVE"><b id="mwAVI">Czy mówisz po angielsku?</b> (<i id="mwAVM">chi moo-vish po ang-gyel-skoo?</i>)</dd>
-<dt id="mwAVQ">Is there someone here who speaks English?</dt><dd id="mwAVU"><b id="mwAVY">Czy ktoś tu mówi po angielsku?</b> (<i id="mwAVc">tch-y ktosh too moo-vee po ang-yel-skoo</i>)</dd>
-<dt id="mwAVg">Help!</dt><dd id="mwAVk"><b id="mwAVo">Pomocy!</b> (po-mo-tsy) or <b id="mwAVs">Ratunku!</b> (<i id="mwAVw">ra-toon-koo</i>)</dd>
-<dt id="mwAV0">Good morning</dt><dd id="mwAV4">Dzień dobry.</dd>
-<dt id="mwAV8">Good evening</dt><dd id="mwAWA">Dobry wieczór.</dd>
-<dt id="mwAWE">Good night</dt><dd id="mwAWI"><b id="mwAWM">Dobranoc.</b> (<i id="mwAWQ">doh-brah-nots</i>)</dd>
-<dt id="mwAWU">I don't understand</dt><dd id="mwAWY"><b id="mwAWc">Nie rozumiem</b> (<i id="mwAWg">Nyeh roh-zoom-yem</i>)</dd>
-<dt id="mwAWk">Where is the toilet?</dt><dd id="mwAWo"><b id="mwAWs">Gdzie jest toaleta?</b> (<i id="mwAWw">g-jeh yest toa-leta</i>)</dd></dl>
+<dl id=""mwARM""><dt id=""mwARQ"">Hello</dt><dd id=""mwARU"">Informal - <b id=""mwARY"">Cześć</b> (<i id=""mwARc"">Tch-esh-ch</i>) Formal - <b id=""mwARg"">Dzień dobry</b> (<i id=""mwARk"">Jeyn Dob-ry</i>)</dd>
+<dt id=""mwARo"">How are you?</dt><dd id=""mwARs""><b id=""mwARw"">Jak się masz?</b> (<i id=""mwAR0"">Yahk shye mah-sh</i>)</dd>
+<dt id=""mwAR4"">Fine, thank you</dt><dd id=""mwAR8""><b id=""mwASA"">Dziękuję, dobrze.</b> (<i id=""mwASE"">Jenkoo-yeng dob-zhe</i>)</dd>
+<dt id=""mwASI"">What is your name?</dt><dd id=""mwASM""><b id=""mwASQ"">Jak masz na imię?</b> (<i id=""mwASU"">yahk mah-sh nah eem-ye</i>) Note: meaning in Polish 'What is your given name?' (not a surname)</dd>
+<dt id=""mwASY"">My name is ______ .</dt><dd id=""mwASc""><b id=""mwASg"">Nazywam się ______.</b> (<i id=""mwASk"">Nah-zivam sheng ____</i>) Note: in Polish when you introduce yourself you should start from given name followed by surname (in informal situations just given name)</dd>
+<dt id=""mwASo"">Please.</dt><dd id=""mwASs""><b id=""mwASw"">Proszę</b> (<i id=""mwAS0"">PRO-she</i>)</dd>
+<dt id=""mwAS4"">Thank you.</dt><dd id=""mwAS8""><b id=""mwATA"">Dziękuję.</b> (<i id=""mwATE"">Jenkoo-yen</i>)</dd>
+<dt id=""mwATI"">You're welcome</dt><dd id=""mwATM"">Informal - <b id=""mwATQ"">Nie ma za co</b> (<i id=""mwATU"">nye ma za tso</i>) Formal - Proszę (<i id=""mwATY"">PRO-she</i>)</dd>
+<dt id=""mwATc"">Yes.</dt><dd id=""mwATg""><b id=""mwATk"">Tak</b> (<i id=""mwATo"">tahk</i>)</dd>
+<dt id=""mwATs"">No.</dt><dd id=""mwATw""><b id=""mwAT0"">Nie</b> (<i id=""mwAT4"">nye</i>)</dd>
+<dt id=""mwAT8"">Excuse me.</dt><dd id=""mwAUA"">(for getting attention) <b id=""mwAUE"">Przepraszam.</b> (<i id=""mwAUI"">pshe-pra-sham</i>)</dd>
+<dt id=""mwAUM"">I'm sorry.</dt><dd id=""mwAUQ""><b id=""mwAUU"">Przepraszam.</b> (<i id=""mwAUY"">pshe-pra-sham</i>)</dd>
+<dt id=""mwAUc"">Goodbye</dt><dd id=""mwAUg"">Informal - <b id=""mwAUk"">pa</b> (pah) Formal - <b id=""mwAUo"">Do widzenia</b> (<i id=""mwAUs"">do vee-dze-nya</i>)</dd>
+<dt id=""mwAUw"">I can't speak Polish [well].</dt><dd id=""mwAU0""><b id=""mwAU4"">Nie mówię [dobrze] po polsku.</b> (<i id=""mwAU8"">nye moo-vye [dob-zhe] po pol-skoo</i>)</dd>
+<dt id=""mwAVA"">Do you speak English?</dt><dd id=""mwAVE""><b id=""mwAVI"">Czy mówisz po angielsku?</b> (<i id=""mwAVM"">chi moo-vish po ang-gyel-skoo?</i>)</dd>
+<dt id=""mwAVQ"">Is there someone here who speaks English?</dt><dd id=""mwAVU""><b id=""mwAVY"">Czy ktoś tu mówi po angielsku?</b> (<i id=""mwAVc"">tch-y ktosh too moo-vee po ang-yel-skoo</i>)</dd>
+<dt id=""mwAVg"">Help!</dt><dd id=""mwAVk""><b id=""mwAVo"">Pomocy!</b> (po-mo-tsy) or <b id=""mwAVs"">Ratunku!</b> (<i id=""mwAVw"">ra-toon-koo</i>)</dd>
+<dt id=""mwAV0"">Good morning</dt><dd id=""mwAV4"">Dzień dobry.</dd>
+<dt id=""mwAV8"">Good evening</dt><dd id=""mwAWA"">Dobry wieczór.</dd>
+<dt id=""mwAWE"">Good night</dt><dd id=""mwAWI""><b id=""mwAWM"">Dobranoc.</b> (<i id=""mwAWQ"">doh-brah-nots</i>)</dd>
+<dt id=""mwAWU"">I don't understand</dt><dd id=""mwAWY""><b id=""mwAWc"">Nie rozumiem</b> (<i id=""mwAWg"">Nyeh roh-zoom-yem</i>)</dd>
+<dt id=""mwAWk"">Where is the toilet?</dt><dd id=""mwAWo""><b id=""mwAWs"">Gdzie jest toaleta?</b> (<i id=""mwAWw"">g-jeh yest toa-leta</i>)</dd></dl>
 
-</section><section data-mw-section-id="9" id="mwAW0" aria-labelledby="Talking_to_somebody"><div class="mw-heading mw-heading3"><h3 id="Talking_to_somebody">Talking to somebody</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=9" title="Edit section: Talking to somebody"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAW4"><dt id="mwAW8">Can you help me?</dt><dd id="mwAXA">Czy może mi <b id="mwAXE">pan</b> <i id="mwAXI">m</i> / <b id="mwAXM">pani</b> <i id="mwAXQ">f</i> pomóc? (<i id="mwAXU">Tchih MO-zheh mee pahn / PAH-nee POH-moots?</i>)</dd></dl>
+</section><section data-mw-section-id=""9"" id=""mwAW0"" aria-labelledby=""Talking_to_somebody""><div class=""mw-heading mw-heading3""><h3 id=""Talking_to_somebody"">Talking to somebody</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=9"" title=""Edit section: Talking to somebody""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAW4""><dt id=""mwAW8"">Can you help me?</dt><dd id=""mwAXA"">Czy może mi <b id=""mwAXE"">pan</b> <i id=""mwAXI"">m</i> / <b id=""mwAXM"">pani</b> <i id=""mwAXQ"">f</i> pomóc? (<i id=""mwAXU"">Tchih MO-zheh mee pahn / PAH-nee POH-moots?</i>)</dd></dl>
 
-</section><section data-mw-section-id="10" id="mwAXY" aria-labelledby="Problems"><div class="mw-heading mw-heading3"><h3 id="Problems">Problems</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=10" title="Edit section: Problems"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""10"" id=""mwAXY"" aria-labelledby=""Problems""><div class=""mw-heading mw-heading3""><h3 id=""Problems"">Problems</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=10"" title=""Edit section: Problems""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAXc"><dt id="mwAXg">Leave me alone.</dt><dd id="mwAXk">Zostaw mnie. (<i id="mwAXo">Zostaff mnieh</i>)</dd>
-<dt id="mwAXs">I'll call the police.</dt><dd id="mwAXw">As in summoning - Zawołam policję! (<i id="mwAX0">ZAH-voh-wam poh-litz-yeh</i>) As in using a phone - Zadzwonię na policję (<i id="mwAX4">ZAH-dzvohn-yeh nah poh-litz-yeh</i>)</dd>
-<dt id="mwAX8">Police!</dt><dd id="mwAYA">Policja! (<i id="mwAYE">po-litz-yah</i>)</dd>
-<dt id="mwAYI">Stop the thief!</dt><dd id="mwAYM">Zatrzymać złodzieja! (<i id="mwAYQ">zah-tschy-matz zwoh-TZIEH-yah</i>)</dd>
-<dt id="mwAYU">I need your help.</dt><dd id="mwAYY">Potrzebuję pomocy. (<i id="mwAYc">poh-tscheh-BOO-yeh poh-moh-tsi</i>)</dd>
-<dt id="mwAYg">It's an emergency.</dt><dd id="mwAYk">To nagła potrzeba (<i id="mwAYo">toh NAH-gwah poh-CHEh-bah</i>)</dd>
-<dt id="mwAYs">I'm lost.</dt><dd id="mwAYw">Zabłądziłem. (<i id="mwAY0">zah-bwon-TZEE-wehm</i>)</dd>
-<dt id="mwAY4">I lost my bag.</dt><dd id="mwAY8">Zgubiłem torbę. (<i id="mwAZA">zgu-BEE-wehm TOHR-beh</i>)</dd>
-<dt id="mwAZE">I lost my wallet.</dt><dd id="mwAZI">Zgubiłem portfel. (<i id="mwAZM">zgu-BEE-wehm pohr-tvehll</i>)</dd>
-<dt id="mwAZQ">I'm sick.</dt><dd id="mwAZU">Jestem chory. (<i id="mwAZY">YEH-stehm hoh-ry</i>)</dd>
-<dt id="mwAZc">I'm injured.</dt><dd id="mwAZg">Jestem ranny (<i id="mwAZk">YEH-stehm rahn-ni</i>)</dd>
-<dt id="mwAZo">I need a doctor.</dt><dd id="mwAZs">Potrzebuję lekarza. (<i id="mwAZw">Pohtschehbooie leckaschah</i>)</dd>
-<dt id="mwAZ0">Can I use (your) phone?</dt><dd id="mwAZ4">Czy mogę zadzwonić (od pana/pani)? (<i id="mwAZ8">tshy moh-gheh zah-tzvoh-nitz (ohd pa-nih [fem.]/pah-nah [masc.]</i>)</dd></dl>
+<dl id=""mwAXc""><dt id=""mwAXg"">Leave me alone.</dt><dd id=""mwAXk"">Zostaw mnie. (<i id=""mwAXo"">Zostaff mnieh</i>)</dd>
+<dt id=""mwAXs"">I'll call the police.</dt><dd id=""mwAXw"">As in summoning - Zawołam policję! (<i id=""mwAX0"">ZAH-voh-wam poh-litz-yeh</i>) As in using a phone - Zadzwonię na policję (<i id=""mwAX4"">ZAH-dzvohn-yeh nah poh-litz-yeh</i>)</dd>
+<dt id=""mwAX8"">Police!</dt><dd id=""mwAYA"">Policja! (<i id=""mwAYE"">po-litz-yah</i>)</dd>
+<dt id=""mwAYI"">Stop the thief!</dt><dd id=""mwAYM"">Zatrzymać złodzieja! (<i id=""mwAYQ"">zah-tschy-matz zwoh-TZIEH-yah</i>)</dd>
+<dt id=""mwAYU"">I need your help.</dt><dd id=""mwAYY"">Potrzebuję pomocy. (<i id=""mwAYc"">poh-tscheh-BOO-yeh poh-moh-tsi</i>)</dd>
+<dt id=""mwAYg"">It's an emergency.</dt><dd id=""mwAYk"">To nagła potrzeba (<i id=""mwAYo"">toh NAH-gwah poh-CHEh-bah</i>)</dd>
+<dt id=""mwAYs"">I'm lost.</dt><dd id=""mwAYw"">Zabłądziłem. (<i id=""mwAY0"">zah-bwon-TZEE-wehm</i>)</dd>
+<dt id=""mwAY4"">I lost my bag.</dt><dd id=""mwAY8"">Zgubiłem torbę. (<i id=""mwAZA"">zgu-BEE-wehm TOHR-beh</i>)</dd>
+<dt id=""mwAZE"">I lost my wallet.</dt><dd id=""mwAZI"">Zgubiłem portfel. (<i id=""mwAZM"">zgu-BEE-wehm pohr-tvehll</i>)</dd>
+<dt id=""mwAZQ"">I'm sick.</dt><dd id=""mwAZU"">Jestem chory. (<i id=""mwAZY"">YEH-stehm hoh-ry</i>)</dd>
+<dt id=""mwAZc"">I'm injured.</dt><dd id=""mwAZg"">Jestem ranny (<i id=""mwAZk"">YEH-stehm rahn-ni</i>)</dd>
+<dt id=""mwAZo"">I need a doctor.</dt><dd id=""mwAZs"">Potrzebuję lekarza. (<i id=""mwAZw"">Pohtschehbooie leckaschah</i>)</dd>
+<dt id=""mwAZ0"">Can I use (your) phone?</dt><dd id=""mwAZ4"">Czy mogę zadzwonić (od pana/pani)? (<i id=""mwAZ8"">tshy moh-gheh zah-tzvoh-nitz (ohd pa-nih [fem.]/pah-nah [masc.]</i>)</dd></dl>
 
-</section><section data-mw-section-id="11" id="mwAaA" aria-labelledby="Numbers"><div class="mw-heading mw-heading3"><h3 id="Numbers">Numbers</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=11" title="Edit section: Numbers"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<ul id="mwAaE"><li id="mwAaI"><b id="mwAaM">Comma is the decimal point</b> in Polish, and space is used as a thousand separator.</li>
-<li id="mwAaQ">For negative numbers, the minus sign is <b id="mwAaU">before</b> the number.</li>
-<li id="mwAaY">The currency symbol is <i id="mwAac">zł</i> (sometimes also <i id="mwAag">PLN</i> where different currencies are involved or, incorrectly, <i id="mwAak">PLZ</i>) and it goes <b id="mwAao">after</b> the amount.</li>
-<li id="mwAas">Common abbreviations are <i id="mwAaw">tys.</i> for 'thousands' (SI: k), <i id="mwAa0">mln</i> for <i id="mwAa4">million</i> (SI: M). <i id="mwAa8">Miliard</i> or <i id="mwAbA">mld</i> is a billion, and <i id="mwAbE">bilion</i> is a trillion (as in the old British notation).</li></ul>
-<p id="mwAbI">Examples: 1,000,000 is <i id="mwAbM">1 000 000</i>, 3.141 is <i id="mwAbQ">3,141</i>. <i id="mwAbU">PLN 14.95</i> is <i id="mwAbY">14,95 zł</i>, and the Polish public debt is <i id="mwAbc">-700 000 000 000 zł</i> or <i id="mwAbg">-700 000 mln zł</i> or <i id="mwAbk">-700 mld zł</i> or <i id="mwAbo">0,7 bln zł</i>.</p>
-<dl id="mwAbs"><dt id="mwAbw">Numbers</dt>
-<dt id="mwAb0">0</dt><dd id="mwAb4">zero (<i id="mwAb8">ZEH-ro</i>)</dd>
-<dt id="mwAcA">1</dt><dd id="mwAcE">jeden (<i id="mwAcI">YEH-den</i>) (pierwszy)</dd>
-<dt id="mwAcM">2</dt><dd id="mwAcQ">dwa (<i id="mwAcU">dvah</i>) (drugi)</dd>
-<dt id="mwAcY">3</dt><dd id="mwAcc">trzy (<i id="mwAcg">tzhih</i>) (trzeci)</dd>
-<dt id="mwAck">4</dt><dd id="mwAco">cztery (<i id="mwAcs">CHTEH-rih</i>) (czwarty)</dd>
-<dt id="mwAcw">5</dt><dd id="mwAc0">pięć (<i id="mwAc4">pyench</i>) (piąty)</dd>
-<dt id="mwAc8">6</dt><dd id="mwAdA">sześć (<i id="mwAdE">sheshch</i>) (szósty)</dd>
-<dt id="mwAdI">7</dt><dd id="mwAdM">siedem (<i id="mwAdQ">SHEH-dem</i>) (siódmy)</dd>
-<dt id="mwAdU">8</dt><dd id="mwAdY">osiem (<i id="mwAdc">OH-shem</i>) (ósmy)</dd>
-<dt id="mwAdg">9</dt><dd id="mwAdk">dziewięć (<i id="mwAdo">JEV-yench</i>) (dziewiąty)</dd>
-<dt id="mwAds">10</dt><dd id="mwAdw">dziesięć (<i id="mwAd0">JESH-yench</i>) (dziesiąty)</dd>
-<dt id="mwAd4">11</dt><dd id="mwAd8">jedenaście (<i id="mwAeA">yeh-deh-NAHSH-cheh</i>) (-nasty) (jedenasty)</dd>
-<dt id="mwAeE">12</dt><dd id="mwAeI">dwanaście (<i id="mwAeM">dvah-NAHSH-cheh</i>) (dwunasty)</dd>
-<dt id="mwAeQ">13</dt><dd id="mwAeU">trzynaście (<i id="mwAeY">tzhi-NAHSH-cheh</i>) (trzynasty)</dd>
-<dt id="mwAec">14</dt><dd id="mwAeg">czternaście (<i id="mwAek">chter-NAHSH-cheh</i>) (czternasty)</dd>
-<dt id="mwAeo">15</dt><dd id="mwAes">piętnaście (<i id="mwAew">pyent-NAHSH-cheh</i>) (piętnasty)</dd>
-<dt id="mwAe0">16</dt><dd id="mwAe4">szesnaście (<i id="mwAe8">shes-NAHSH-cheh</i>) (szesnasty)</dd>
-<dt id="mwAfA">17</dt><dd id="mwAfE">siedemnaście (<i id="mwAfI">sheh-dem-NAHSH-cheh</i>) (siedemnasty)</dd>
-<dt id="mwAfM">18</dt><dd id="mwAfQ">osiemnaście (<i id="mwAfU">oh-shem-NAHSH-cheh</i>) (osiemnasty)</dd>
-<dt id="mwAfY">19</dt><dd id="mwAfc">dziewiętnaście (<i id="mwAfg">jev-yent-NAHSH-cheh</i>) (dziewiętnasty)</dd>
-<dt id="mwAfk">20</dt><dd id="mwAfo">dwadzieścia (<i id="mwAfs">dva-JESH-cha</i>) (dwudziesty)</dd>
-<dt id="mwAfw">21</dt><dd id="mwAf0">dwadzieścia jeden (<i id="mwAf4">dvah-DZHESH-chah YEH-dehn</i>) (dwudziesty pierwszy)</dd>
-<dt id="mwAf8">22</dt><dd id="mwAgA">dwadzieścia dwa (<i id="mwAgE">dvah-DZHESH-chah dvah</i>) (dwudziesty drugi)</dd>
-<dt id="mwAgI">23</dt><dd id="mwAgM">dwadzieścia trzy (<i id="mwAgQ">dvah-DZHESH-chah tshih</i>) (dwudziesty trzeci)</dd>
-<dt id="mwAgU">30</dt><dd id="mwAgY">trzydzieści (<i id="mwAgc">tzhi-JESH-chee</i>)(trzydziesty)</dd>
-<dt id="mwAgg">40</dt><dd id="mwAgk">czterdzieści (czterdziesty)</dd>
-<dt id="mwAgo">50</dt><dd id="mwAgs">pięćdziesiąt (pięćdziesiąty)</dd>
-<dt id="mwAgw">60</dt><dd id="mwAg0">sześćdziesiąt (sześćdziesiąty)</dd>
-<dt id="mwAg4">70</dt><dd id="mwAg8">siedemdziesiąt (siedemdziesiąty)</dd>
-<dt id="mwAhA">80</dt><dd id="mwAhE">osiemdziesiąt (osiemdziesiąty)</dd>
-<dt id="mwAhI">90</dt><dd id="mwAhM">dziewięćdziesiąt (dziewięćdziesiąty)</dd>
-<dt id="mwAhQ">100</dt><dd id="mwAhU">sto (setny)</dd>
-<dt id="mwAhY">200</dt><dd id="mwAhc">dwieście (<i id="mwAhg">dvyesh-SHCHEH</i>) (dwusetny)</dd>
-<dt id="mwAhk">300</dt><dd id="mwAho">trzysta (trzysetny)</dd>
-<dt id="mwAhs">400</dt><dd id="mwAhw">czterysta (czterysetny)</dd>
-<dt id="mwAh0">500</dt><dd id="mwAh4">pięćset (pięćsetny)</dd>
-<dt id="mwAh8">600</dt><dd id="mwAiA">sześćset (sześćsetny)</dd>
-<dt id="mwAiE">700</dt><dd id="mwAiI">siedemset (siedemsetny)</dd>
-<dt id="mwAiM">800</dt><dd id="mwAiQ">osiemset (osiemsetny)</dd>
-<dt id="mwAiU">900</dt><dd id="mwAiY">dziewięćset (dziewięćsetny)</dd>
-<dt id="mwAic">1000</dt><dd id="mwAig">tysiąc (tysięczny)</dd>
-<dt id="mwAik">2000</dt><dd id="mwAio">dwa tysiące (dwutysięczny)</dd>
-<dt id="mwAis">1 000 000</dt><dd id="mwAiw">milion (milionowy)</dd>
-<dt id="mwAi0">number _____ (train, bus, etc.)</dt><dd id="mwAi4">numer _____</dd>
-<dt id="mwAi8">half</dt><dd id="mwAjA">pół/połowa (<i id="mwAjE">poow/powova</i>)</dd>
-<dt id="mwAjI">less</dt><dd id="mwAjM">mniej (<i id="mwAjQ">mnyay</i>)</dd>
-<dt id="mwAjU">more</dt><dd id="mwAjY">więcej (<i id="mwAjc">VYEN-tsay</i>)</dd></dl>
+</section><section data-mw-section-id=""11"" id=""mwAaA"" aria-labelledby=""Numbers""><div class=""mw-heading mw-heading3""><h3 id=""Numbers"">Numbers</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=11"" title=""Edit section: Numbers""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<ul id=""mwAaE""><li id=""mwAaI""><b id=""mwAaM"">Comma is the decimal point</b> in Polish, and space is used as a thousand separator.</li>
+<li id=""mwAaQ"">For negative numbers, the minus sign is <b id=""mwAaU"">before</b> the number.</li>
+<li id=""mwAaY"">The currency symbol is <i id=""mwAac"">zł</i> (sometimes also <i id=""mwAag"">PLN</i> where different currencies are involved or, incorrectly, <i id=""mwAak"">PLZ</i>) and it goes <b id=""mwAao"">after</b> the amount.</li>
+<li id=""mwAas"">Common abbreviations are <i id=""mwAaw"">tys.</i> for 'thousands' (SI: k), <i id=""mwAa0"">mln</i> for <i id=""mwAa4"">million</i> (SI: M). <i id=""mwAa8"">Miliard</i> or <i id=""mwAbA"">mld</i> is a billion, and <i id=""mwAbE"">bilion</i> is a trillion (as in the old British notation).</li></ul>
+<p id=""mwAbI"">Examples: 1,000,000 is <i id=""mwAbM"">1 000 000</i>, 3.141 is <i id=""mwAbQ"">3,141</i>. <i id=""mwAbU"">PLN 14.95</i> is <i id=""mwAbY"">14,95 zł</i>, and the Polish public debt is <i id=""mwAbc"">-700 000 000 000 zł</i> or <i id=""mwAbg"">-700 000 mln zł</i> or <i id=""mwAbk"">-700 mld zł</i> or <i id=""mwAbo"">0,7 bln zł</i>.</p>
+<dl id=""mwAbs""><dt id=""mwAbw"">Numbers</dt>
+<dt id=""mwAb0"">0</dt><dd id=""mwAb4"">zero (<i id=""mwAb8"">ZEH-ro</i>)</dd>
+<dt id=""mwAcA"">1</dt><dd id=""mwAcE"">jeden (<i id=""mwAcI"">YEH-den</i>) (pierwszy)</dd>
+<dt id=""mwAcM"">2</dt><dd id=""mwAcQ"">dwa (<i id=""mwAcU"">dvah</i>) (drugi)</dd>
+<dt id=""mwAcY"">3</dt><dd id=""mwAcc"">trzy (<i id=""mwAcg"">tzhih</i>) (trzeci)</dd>
+<dt id=""mwAck"">4</dt><dd id=""mwAco"">cztery (<i id=""mwAcs"">CHTEH-rih</i>) (czwarty)</dd>
+<dt id=""mwAcw"">5</dt><dd id=""mwAc0"">pięć (<i id=""mwAc4"">pyench</i>) (piąty)</dd>
+<dt id=""mwAc8"">6</dt><dd id=""mwAdA"">sześć (<i id=""mwAdE"">sheshch</i>) (szósty)</dd>
+<dt id=""mwAdI"">7</dt><dd id=""mwAdM"">siedem (<i id=""mwAdQ"">SHEH-dem</i>) (siódmy)</dd>
+<dt id=""mwAdU"">8</dt><dd id=""mwAdY"">osiem (<i id=""mwAdc"">OH-shem</i>) (ósmy)</dd>
+<dt id=""mwAdg"">9</dt><dd id=""mwAdk"">dziewięć (<i id=""mwAdo"">JEV-yench</i>) (dziewiąty)</dd>
+<dt id=""mwAds"">10</dt><dd id=""mwAdw"">dziesięć (<i id=""mwAd0"">JESH-yench</i>) (dziesiąty)</dd>
+<dt id=""mwAd4"">11</dt><dd id=""mwAd8"">jedenaście (<i id=""mwAeA"">yeh-deh-NAHSH-cheh</i>) (-nasty) (jedenasty)</dd>
+<dt id=""mwAeE"">12</dt><dd id=""mwAeI"">dwanaście (<i id=""mwAeM"">dvah-NAHSH-cheh</i>) (dwunasty)</dd>
+<dt id=""mwAeQ"">13</dt><dd id=""mwAeU"">trzynaście (<i id=""mwAeY"">tzhi-NAHSH-cheh</i>) (trzynasty)</dd>
+<dt id=""mwAec"">14</dt><dd id=""mwAeg"">czternaście (<i id=""mwAek"">chter-NAHSH-cheh</i>) (czternasty)</dd>
+<dt id=""mwAeo"">15</dt><dd id=""mwAes"">piętnaście (<i id=""mwAew"">pyent-NAHSH-cheh</i>) (piętnasty)</dd>
+<dt id=""mwAe0"">16</dt><dd id=""mwAe4"">szesnaście (<i id=""mwAe8"">shes-NAHSH-cheh</i>) (szesnasty)</dd>
+<dt id=""mwAfA"">17</dt><dd id=""mwAfE"">siedemnaście (<i id=""mwAfI"">sheh-dem-NAHSH-cheh</i>) (siedemnasty)</dd>
+<dt id=""mwAfM"">18</dt><dd id=""mwAfQ"">osiemnaście (<i id=""mwAfU"">oh-shem-NAHSH-cheh</i>) (osiemnasty)</dd>
+<dt id=""mwAfY"">19</dt><dd id=""mwAfc"">dziewiętnaście (<i id=""mwAfg"">jev-yent-NAHSH-cheh</i>) (dziewiętnasty)</dd>
+<dt id=""mwAfk"">20</dt><dd id=""mwAfo"">dwadzieścia (<i id=""mwAfs"">dva-JESH-cha</i>) (dwudziesty)</dd>
+<dt id=""mwAfw"">21</dt><dd id=""mwAf0"">dwadzieścia jeden (<i id=""mwAf4"">dvah-DZHESH-chah YEH-dehn</i>) (dwudziesty pierwszy)</dd>
+<dt id=""mwAf8"">22</dt><dd id=""mwAgA"">dwadzieścia dwa (<i id=""mwAgE"">dvah-DZHESH-chah dvah</i>) (dwudziesty drugi)</dd>
+<dt id=""mwAgI"">23</dt><dd id=""mwAgM"">dwadzieścia trzy (<i id=""mwAgQ"">dvah-DZHESH-chah tshih</i>) (dwudziesty trzeci)</dd>
+<dt id=""mwAgU"">30</dt><dd id=""mwAgY"">trzydzieści (<i id=""mwAgc"">tzhi-JESH-chee</i>)(trzydziesty)</dd>
+<dt id=""mwAgg"">40</dt><dd id=""mwAgk"">czterdzieści (czterdziesty)</dd>
+<dt id=""mwAgo"">50</dt><dd id=""mwAgs"">pięćdziesiąt (pięćdziesiąty)</dd>
+<dt id=""mwAgw"">60</dt><dd id=""mwAg0"">sześćdziesiąt (sześćdziesiąty)</dd>
+<dt id=""mwAg4"">70</dt><dd id=""mwAg8"">siedemdziesiąt (siedemdziesiąty)</dd>
+<dt id=""mwAhA"">80</dt><dd id=""mwAhE"">osiemdziesiąt (osiemdziesiąty)</dd>
+<dt id=""mwAhI"">90</dt><dd id=""mwAhM"">dziewięćdziesiąt (dziewięćdziesiąty)</dd>
+<dt id=""mwAhQ"">100</dt><dd id=""mwAhU"">sto (setny)</dd>
+<dt id=""mwAhY"">200</dt><dd id=""mwAhc"">dwieście (<i id=""mwAhg"">dvyesh-SHCHEH</i>) (dwusetny)</dd>
+<dt id=""mwAhk"">300</dt><dd id=""mwAho"">trzysta (trzysetny)</dd>
+<dt id=""mwAhs"">400</dt><dd id=""mwAhw"">czterysta (czterysetny)</dd>
+<dt id=""mwAh0"">500</dt><dd id=""mwAh4"">pięćset (pięćsetny)</dd>
+<dt id=""mwAh8"">600</dt><dd id=""mwAiA"">sześćset (sześćsetny)</dd>
+<dt id=""mwAiE"">700</dt><dd id=""mwAiI"">siedemset (siedemsetny)</dd>
+<dt id=""mwAiM"">800</dt><dd id=""mwAiQ"">osiemset (osiemsetny)</dd>
+<dt id=""mwAiU"">900</dt><dd id=""mwAiY"">dziewięćset (dziewięćsetny)</dd>
+<dt id=""mwAic"">1000</dt><dd id=""mwAig"">tysiąc (tysięczny)</dd>
+<dt id=""mwAik"">2000</dt><dd id=""mwAio"">dwa tysiące (dwutysięczny)</dd>
+<dt id=""mwAis"">1 000 000</dt><dd id=""mwAiw"">milion (milionowy)</dd>
+<dt id=""mwAi0"">number _____ (train, bus, etc.)</dt><dd id=""mwAi4"">numer _____</dd>
+<dt id=""mwAi8"">half</dt><dd id=""mwAjA"">pół/połowa (<i id=""mwAjE"">poow/powova</i>)</dd>
+<dt id=""mwAjI"">less</dt><dd id=""mwAjM"">mniej (<i id=""mwAjQ"">mnyay</i>)</dd>
+<dt id=""mwAjU"">more</dt><dd id=""mwAjY"">więcej (<i id=""mwAjc"">VYEN-tsay</i>)</dd></dl>
 
-</section><section data-mw-section-id="12" id="mwAjg" aria-labelledby="Time"><div class="mw-heading mw-heading3"><h3 id="Time">Time</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=12" title="Edit section: Time"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""12"" id=""mwAjg"" aria-labelledby=""Time""><div class=""mw-heading mw-heading3""><h3 id=""Time"">Time</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=12"" title=""Edit section: Time""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAjk"><dt id="mwAjo">now</dt><dd id="mwAjs">teraz (<i id="mwAjw">tehras</i>)</dd>
-<dt id="mwAj0">later</dt><dd id="mwAj4">później (<i id="mwAj8">poozniehy</i>)</dd>
-<dt id="mwAkA">morning</dt><dd id="mwAkE">rano (<i id="mwAkI">ranoh</i>)</dd>
-<dt id="mwAkM">afternoon</dt><dd id="mwAkQ">popołudnie (<i id="mwAkU">popo-oodnye</i>)</dd>
-<dt id="mwAkY">evening</dt><dd id="mwAkc">wieczór (<i id="mwAkg">viehtzoor</i>)</dd>
-<dt id="mwAkk">night</dt><dd id="mwAko">noc (<i id="mwAks">nohtz</i>)</dd></dl>
+<dl id=""mwAjk""><dt id=""mwAjo"">now</dt><dd id=""mwAjs"">teraz (<i id=""mwAjw"">tehras</i>)</dd>
+<dt id=""mwAj0"">later</dt><dd id=""mwAj4"">później (<i id=""mwAj8"">poozniehy</i>)</dd>
+<dt id=""mwAkA"">morning</dt><dd id=""mwAkE"">rano (<i id=""mwAkI"">ranoh</i>)</dd>
+<dt id=""mwAkM"">afternoon</dt><dd id=""mwAkQ"">popołudnie (<i id=""mwAkU"">popo-oodnye</i>)</dd>
+<dt id=""mwAkY"">evening</dt><dd id=""mwAkc"">wieczór (<i id=""mwAkg"">viehtzoor</i>)</dd>
+<dt id=""mwAkk"">night</dt><dd id=""mwAko"">noc (<i id=""mwAks"">nohtz</i>)</dd></dl>
 
-<section data-mw-section-id="13" id="mwAkw" aria-labelledby="Clock_time"><div class="mw-heading mw-heading4"><h4 id="Clock_time">Clock time</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=13" title="Edit section: Clock time"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<section data-mw-section-id=""13"" id=""mwAkw"" aria-labelledby=""Clock_time""><div class=""mw-heading mw-heading4""><h4 id=""Clock_time"">Clock time</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=13"" title=""Edit section: Clock time""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<p id="mwAk0">The 12-hour clock is used in informal speech only, the 24-hour clock being used in all other situations. Common date formats are<span typeof="mw:DisplaySpace" id="mwAk4"> </span>:   <i id="mwAk8">25.12.2006</i> (short: <i id="mwAlA">25.12.06</i>), <i id="mwAlE">25 XII 2006 r and </i>2006-12-25<i id="mwAlI"> (ISO-compliant).</i>
-Time of day can be expressed with: <i id="mwAlM">rano</i> (in the morning), <i id="mwAlQ">po południu</i> (in the afternoon) and <i id="mwAlU">wieczorem</i> (in the evening).</p>
+<p id=""mwAk0"">The 12-hour clock is used in informal speech only, the 24-hour clock being used in all other situations. Common date formats are<span typeof=""mw:DisplaySpace"" id=""mwAk4""> </span>:   <i id=""mwAk8"">25.12.2006</i> (short: <i id=""mwAlA"">25.12.06</i>), <i id=""mwAlE"">25 XII 2006 r and </i>2006-12-25<i id=""mwAlI""> (ISO-compliant).</i>
+Time of day can be expressed with: <i id=""mwAlM"">rano</i> (in the morning), <i id=""mwAlQ"">po południu</i> (in the afternoon) and <i id=""mwAlU"">wieczorem</i> (in the evening).</p>
 
-<dl id="mwAlY"><dt id="mwAlc">today</dt><dd id="mwAlg">dziś/dzisiaj (<i id="mwAlk">jeesh</i>)</dd>
-<dt id="mwAlo">yesterday</dt><dd id="mwAls">wczoraj (<i id="mwAlw">f-chore-eye</i>)</dd>
-<dt id="mwAl0">tomorrow</dt><dd id="mwAl4">jutro (<i id="mwAl8">yoo-troh</i>)</dd>
-<dt id="mwAmA">this week</dt><dd id="mwAmE">w tym tygodniu (<i id="mwAmI">f tyhm tyghodnioo</i>)</dd>
-<dt id="mwAmM">last week</dt><dd id="mwAmQ">w poprzednim/zeszłym tygodniu (<i id="mwAmU">f pohp-shed-neem tyghodnioo</i>)</dd>
-<dt id="mwAmY">next week</dt><dd id="mwAmc">w następnym/przyszłym tygodniu (<i id="mwAmg">v nastenpnym tyghodnioo</i>)</dd></dl>
+<dl id=""mwAlY""><dt id=""mwAlc"">today</dt><dd id=""mwAlg"">dziś/dzisiaj (<i id=""mwAlk"">jeesh</i>)</dd>
+<dt id=""mwAlo"">yesterday</dt><dd id=""mwAls"">wczoraj (<i id=""mwAlw"">f-chore-eye</i>)</dd>
+<dt id=""mwAl0"">tomorrow</dt><dd id=""mwAl4"">jutro (<i id=""mwAl8"">yoo-troh</i>)</dd>
+<dt id=""mwAmA"">this week</dt><dd id=""mwAmE"">w tym tygodniu (<i id=""mwAmI"">f tyhm tyghodnioo</i>)</dd>
+<dt id=""mwAmM"">last week</dt><dd id=""mwAmQ"">w poprzednim/zeszłym tygodniu (<i id=""mwAmU"">f pohp-shed-neem tyghodnioo</i>)</dd>
+<dt id=""mwAmY"">next week</dt><dd id=""mwAmc"">w następnym/przyszłym tygodniu (<i id=""mwAmg"">v nastenpnym tyghodnioo</i>)</dd></dl>
 
-<dl id="mwAmk"><dt id="mwAmo">Monday</dt><dd id="mwAms">poniedziałek (<i id="mwAmw">poniedziawehck</i>)</dd>
-<dt id="mwAm0">Tuesday</dt><dd id="mwAm4">wtorek (<i id="mwAm8">vtorehck</i>)</dd>
-<dt id="mwAnA">Wednesday</dt><dd id="mwAnE">środa (<i id="mwAnI">shrodah</i>)</dd>
-<dt id="mwAnM">Thursday</dt><dd id="mwAnQ">czwartek (<i id="mwAnU">chvartehck</i>)</dd>
-<dt id="mwAnY">Friday</dt><dd id="mwAnc">piątek (<i id="mwAng">piontehck</i>)</dd>
-<dt id="mwAnk">Saturday</dt><dd id="mwAno">sobota (<i id="mwAns">sobota</i>)</dd>
-<dt id="mwAnw">Sunday</dt><dd id="mwAn0">niedziela (<i id="mwAn4">nyehjehla</i>)</dd></dl>
+<dl id=""mwAmk""><dt id=""mwAmo"">Monday</dt><dd id=""mwAms"">poniedziałek (<i id=""mwAmw"">poniedziawehck</i>)</dd>
+<dt id=""mwAm0"">Tuesday</dt><dd id=""mwAm4"">wtorek (<i id=""mwAm8"">vtorehck</i>)</dd>
+<dt id=""mwAnA"">Wednesday</dt><dd id=""mwAnE"">środa (<i id=""mwAnI"">shrodah</i>)</dd>
+<dt id=""mwAnM"">Thursday</dt><dd id=""mwAnQ"">czwartek (<i id=""mwAnU"">chvartehck</i>)</dd>
+<dt id=""mwAnY"">Friday</dt><dd id=""mwAnc"">piątek (<i id=""mwAng"">piontehck</i>)</dd>
+<dt id=""mwAnk"">Saturday</dt><dd id=""mwAno"">sobota (<i id=""mwAns"">sobota</i>)</dd>
+<dt id=""mwAnw"">Sunday</dt><dd id=""mwAn0"">niedziela (<i id=""mwAn4"">nyehjehla</i>)</dd></dl>
 
-</section><section data-mw-section-id="14" id="mwAn8" aria-labelledby="Months"><div class="mw-heading mw-heading4"><h4 id="Months">Months</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=14" title="Edit section: Months"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""14"" id=""mwAn8"" aria-labelledby=""Months""><div class=""mw-heading mw-heading4""><h4 id=""Months"">Months</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=14"" title=""Edit section: Months""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAoA"><dt id="mwAoE">January</dt><dd id="mwAoI">styczeń (<i id="mwAoM">stitshen</i>)</dd>
-<dt id="mwAoQ">February</dt><dd id="mwAoU">luty (<i id="mwAoY">loot-ay</i>)</dd>
-<dt id="mwAoc">March</dt><dd id="mwAog">marzec (<i id="mwAok">mazhehtz</i>)</dd>
-<dt id="mwAoo">April</dt><dd id="mwAos">kwiecień (<i id="mwAow">kviehtziehn</i>)</dd>
-<dt id="mwAo0">May</dt><dd id="mwAo4">maj (<i id="mwAo8">mai</i>)</dd>
-<dt id="mwApA">June</dt><dd id="mwApE">czerwiec (<i id="mwApI">chehrviehts</i>)</dd>
-<dt id="mwApM">July</dt><dd id="mwApQ">lipiec (<i id="mwApU">lipiehts</i>)</dd>
-<dt id="mwApY">August</dt><dd id="mwApc">sierpień (<i id="mwApg">siehrpiehn</i>)</dd>
-<dt id="mwApk">September</dt><dd id="mwApo">wrzesień (<i id="mwAps">vjehciehn</i>)</dd>
-<dt id="mwApw">October</dt><dd id="mwAp0">październik (<i id="mwAp4">pazchiehrnick</i>)</dd>
-<dt id="mwAp8">November</dt><dd id="mwAqA">listopad (<i id="mwAqE">listohpaht</i>)</dd>
-<dt id="mwAqI">December</dt><dd id="mwAqM">grudzień (<i id="mwAqQ">grootziehn</i>)</dd></dl>
+<dl id=""mwAoA""><dt id=""mwAoE"">January</dt><dd id=""mwAoI"">styczeń (<i id=""mwAoM"">stitshen</i>)</dd>
+<dt id=""mwAoQ"">February</dt><dd id=""mwAoU"">luty (<i id=""mwAoY"">loot-ay</i>)</dd>
+<dt id=""mwAoc"">March</dt><dd id=""mwAog"">marzec (<i id=""mwAok"">mazhehtz</i>)</dd>
+<dt id=""mwAoo"">April</dt><dd id=""mwAos"">kwiecień (<i id=""mwAow"">kviehtziehn</i>)</dd>
+<dt id=""mwAo0"">May</dt><dd id=""mwAo4"">maj (<i id=""mwAo8"">mai</i>)</dd>
+<dt id=""mwApA"">June</dt><dd id=""mwApE"">czerwiec (<i id=""mwApI"">chehrviehts</i>)</dd>
+<dt id=""mwApM"">July</dt><dd id=""mwApQ"">lipiec (<i id=""mwApU"">lipiehts</i>)</dd>
+<dt id=""mwApY"">August</dt><dd id=""mwApc"">sierpień (<i id=""mwApg"">siehrpiehn</i>)</dd>
+<dt id=""mwApk"">September</dt><dd id=""mwApo"">wrzesień (<i id=""mwAps"">vjehciehn</i>)</dd>
+<dt id=""mwApw"">October</dt><dd id=""mwAp0"">październik (<i id=""mwAp4"">pazchiehrnick</i>)</dd>
+<dt id=""mwAp8"">November</dt><dd id=""mwAqA"">listopad (<i id=""mwAqE"">listohpaht</i>)</dd>
+<dt id=""mwAqI"">December</dt><dd id=""mwAqM"">grudzień (<i id=""mwAqQ"">grootziehn</i>)</dd></dl>
 
-</section><section data-mw-section-id="15" id="mwAqU" aria-labelledby="Writing_time_and_date"><div class="mw-heading mw-heading4"><h4 id="Writing_time_and_date">Writing time and date</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=15" title="Edit section: Writing time and date"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<p id="mwAqY">6:00 a.m. - 6:00, 6:00 p.m. - 18:00</p>
+</section><section data-mw-section-id=""15"" id=""mwAqU"" aria-labelledby=""Writing_time_and_date""><div class=""mw-heading mw-heading4""><h4 id=""Writing_time_and_date"">Writing time and date</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=15"" title=""Edit section: Writing time and date""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<p id=""mwAqY"">6:00 a.m. - 6:00, 6:00 p.m. - 18:00</p>
 
-<p id="mwAqc">In formal letters (documents) you should use date in format [dd-mm-yyyy] (e.g. 16.10.2010). In official document headers  date is led by name of the place where the document has been created [name of place], [dnia (or short dn.)] [dd-mm-yyyy]  (e.g. Łódź, dnia 16.10.2010).
-Sometimes you can find a date in the format<span typeof="mw:DisplaySpace" id="mwAqg"> </span>:   12.10. br. This means 12 (day) 10 (month) bieżącego roku  (present year) .</p>
+<p id=""mwAqc"">In formal letters (documents) you should use date in format [dd-mm-yyyy] (e.g. 16.10.2010). In official document headers  date is led by name of the place where the document has been created [name of place], [dnia (or short dn.)] [dd-mm-yyyy]  (e.g. Łódź, dnia 16.10.2010).
+Sometimes you can find a date in the format<span typeof=""mw:DisplaySpace"" id=""mwAqg""> </span>:   12.10. br. This means 12 (day) 10 (month) bieżącego roku  (present year) .</p>
 
-</section></section><section data-mw-section-id="16" id="mwAqk" aria-labelledby="Colours"><div class="mw-heading mw-heading3"><h3 id="Colours">Colours</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=16" title="Edit section: Colours"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAqo"><dt id="mwAqs">black</dt><dd id="mwAqw">czarny (<i id="mwAq0">char-nay</i>)</dd>
-<dt id="mwAq4">white</dt><dd id="mwAq8">biały (<i id="mwArA">bee-ah-way</i>)</dd>
-<dt id="mwArE">gray</dt><dd id="mwArI">szary (<i id="mwArM">sha-ray</i>)</dd>
-<dt id="mwArQ">red</dt><dd id="mwArU">czerwony (<i id="mwArY">chair-vo-nay</i>)</dd>
-<dt id="mwArc">blue</dt><dd id="mwArg">niebieski (<i id="mwArk">nyeh-bee-es-kee</i>)</dd>
-<dt id="mwAro">yellow</dt><dd id="mwArs">żółty (<i id="mwArw">zhoh-tay</i>)</dd>
-<dt id="mwAr0">green</dt><dd id="mwAr4">zielony (<i id="mwAr8">zhielony</i>)</dd>
-<dt id="mwAsA">orange</dt><dd id="mwAsE">pomarańczowy (<i id="mwAsI">po-mar-an-cho-vay</i>)</dd>
-<dt id="mwAsM">pink</dt><dd id="mwAsQ">różowy (<i id="mwAsU">roo-zho-vay</i>)</dd>
-<dt id="mwAsY">brown</dt><dd id="mwAsc">brązowy (<i id="mwAsg">braw-zho-vay</i>)</dd></dl>
+</section></section><section data-mw-section-id=""16"" id=""mwAqk"" aria-labelledby=""Colours""><div class=""mw-heading mw-heading3""><h3 id=""Colours"">Colours</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=16"" title=""Edit section: Colours""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAqo""><dt id=""mwAqs"">black</dt><dd id=""mwAqw"">czarny (<i id=""mwAq0"">char-nay</i>)</dd>
+<dt id=""mwAq4"">white</dt><dd id=""mwAq8"">biały (<i id=""mwArA"">bee-ah-way</i>)</dd>
+<dt id=""mwArE"">gray</dt><dd id=""mwArI"">szary (<i id=""mwArM"">sha-ray</i>)</dd>
+<dt id=""mwArQ"">red</dt><dd id=""mwArU"">czerwony (<i id=""mwArY"">chair-vo-nay</i>)</dd>
+<dt id=""mwArc"">blue</dt><dd id=""mwArg"">niebieski (<i id=""mwArk"">nyeh-bee-es-kee</i>)</dd>
+<dt id=""mwAro"">yellow</dt><dd id=""mwArs"">żółty (<i id=""mwArw"">zhoh-tay</i>)</dd>
+<dt id=""mwAr0"">green</dt><dd id=""mwAr4"">zielony (<i id=""mwAr8"">zhielony</i>)</dd>
+<dt id=""mwAsA"">orange</dt><dd id=""mwAsE"">pomarańczowy (<i id=""mwAsI"">po-mar-an-cho-vay</i>)</dd>
+<dt id=""mwAsM"">pink</dt><dd id=""mwAsQ"">różowy (<i id=""mwAsU"">roo-zho-vay</i>)</dd>
+<dt id=""mwAsY"">brown</dt><dd id=""mwAsc"">brązowy (<i id=""mwAsg"">braw-zho-vay</i>)</dd></dl>
 
-</section><section data-mw-section-id="17" id="mwAsk" aria-labelledby="Languages"><div class="mw-heading mw-heading3"><h3 id="Languages">Languages</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=17" title="Edit section: Languages"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAso"><dt id="mwAss">German</dt><dd id="mwAsw">niemiecki (<i id="mwAs0">nyemyetskee</i>)</dd>
-<dt id="mwAs4">English</dt><dd id="mwAs8">angielski (<i id="mwAtA">anghyelskee</i>)</dd>
-<dt id="mwAtE">French</dt><dd id="mwAtI">francuski (<i id="mwAtM">frantsooskee</i>)</dd>
-<dt id="mwAtQ">Spanish</dt><dd id="mwAtU">hiszpański (<i id="mwAtY">hishpanskee</i>)</dd>
-<dt id="mwAtc">Italian</dt><dd id="mwAtg">włoski (<i id="mwAtk">vwoskee</i>)</dd>
-<dt id="mwAto">Russian</dt><dd id="mwAts">rosyjski (<i id="mwAtw">rhoseeyskee</i>)</dd></dl>
+</section><section data-mw-section-id=""17"" id=""mwAsk"" aria-labelledby=""Languages""><div class=""mw-heading mw-heading3""><h3 id=""Languages"">Languages</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=17"" title=""Edit section: Languages""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAso""><dt id=""mwAss"">German</dt><dd id=""mwAsw"">niemiecki (<i id=""mwAs0"">nyemyetskee</i>)</dd>
+<dt id=""mwAs4"">English</dt><dd id=""mwAs8"">angielski (<i id=""mwAtA"">anghyelskee</i>)</dd>
+<dt id=""mwAtE"">French</dt><dd id=""mwAtI"">francuski (<i id=""mwAtM"">frantsooskee</i>)</dd>
+<dt id=""mwAtQ"">Spanish</dt><dd id=""mwAtU"">hiszpański (<i id=""mwAtY"">hishpanskee</i>)</dd>
+<dt id=""mwAtc"">Italian</dt><dd id=""mwAtg"">włoski (<i id=""mwAtk"">vwoskee</i>)</dd>
+<dt id=""mwAto"">Russian</dt><dd id=""mwAts"">rosyjski (<i id=""mwAtw"">rhoseeyskee</i>)</dd></dl>
 
-<section data-mw-section-id="18" id="mwAt0" aria-labelledby="Transportation"><div class="mw-heading mw-heading4"><h4 id="Transportation">Transportation</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=18" title="Edit section: Transportation"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<section data-mw-section-id=""18"" id=""mwAt0"" aria-labelledby=""Transportation""><div class=""mw-heading mw-heading4""><h4 id=""Transportation"">Transportation</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=18"" title=""Edit section: Transportation""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAt4"><dt id="mwAt8">car</dt><dd id="mwAuA">samochód, auto (<i id="mwAuE">sah-MOH-khoot, AW-toh</i>)</dd>
-<dt id="mwAuI">taxi</dt><dd id="mwAuM">taksówka (<i id="mwAuQ">tahk-SOOV-kah</i>)</dd>
-<dt id="mwAuU">bus</dt><dd id="mwAuY">autobus (<i id="mwAuc">aw-TOH-boos</i>)</dd>
-<dt id="mwAug">van</dt><dd id="mwAuk">van</dd>
-<dt id="mwAuo">truck</dt><dd id="mwAus">ciężarówka (<i id="mwAuw">chahn-zhah-ROOV-kah</i>)</dd>
-<dt id="mwAu0">trolley</dt><dd id="mwAu4">wózek (<i id="mwAu8">VOO-zehk</i>)</dd>
-<dt id="mwAvA">tram</dt><dd id="mwAvE">tramwaj (<i id="mwAvI">TRAHM-vai</i>)</dd>
-<dt id="mwAvM">train</dt><dd id="mwAvQ">pociąg (<i id="mwAvU">POH-chohnk</i>)</dd>
-<dt id="mwAvY">subway</dt><dd id="mwAvc">metro (<i id="mwAvg">MEH-troh</i>)</dd>
-<dt id="mwAvk">ship</dt><dd id="mwAvo">statek (<i id="mwAvs">STAH-tehk</i>)</dd>
-<dt id="mwAvw">boat</dt><dd id="mwAv0">łódź (<i id="mwAv4">wooch</i>)</dd>
-<dt id="mwAv8">ferry</dt><dd id="mwAwA">prom (<i id="mwAwE">prohm</i>)</dd>
-<dt id="mwAwI">helicopter</dt><dd id="mwAwM">helikopter (<i id="mwAwQ">heh-lee-KOHP-tehr</i>)</dd>
-<dt id="mwAwU">airplane</dt><dd id="mwAwY">samolot (<i id="mwAwc">sah-MOH-loht</i>)</dd>
-<dt id="mwAwg">airline</dt><dd id="mwAwk">linia lotnicza (<i id="mwAwo">LEE-nyah loht-NYEE-chah</i>)</dd>
-<dt id="mwAws">bicycle</dt><dd id="mwAww">rower (<i id="mwAw0">ROH-vehr</i>)</dd>
-<dt id="mwAw4">motorcycle</dt><dd id="mwAw8">motocykl (<i id="mwAxA">moh-TOH-tsihkl</i>); motor</dd>
-<dt id="mwAxE">carriage (led by horses)</dt><dd id="mwAxI">kareta (<i id="mwAxM">kah-REH-tah</i>)</dd>
-<dt id="mwAxQ">railway (or tram, metro ) carriage</dt><dd id="mwAxU">wagon (<i id="mwAxY">Va-gone</i>)</dd></dl>
+<dl id=""mwAt4""><dt id=""mwAt8"">car</dt><dd id=""mwAuA"">samochód, auto (<i id=""mwAuE"">sah-MOH-khoot, AW-toh</i>)</dd>
+<dt id=""mwAuI"">taxi</dt><dd id=""mwAuM"">taksówka (<i id=""mwAuQ"">tahk-SOOV-kah</i>)</dd>
+<dt id=""mwAuU"">bus</dt><dd id=""mwAuY"">autobus (<i id=""mwAuc"">aw-TOH-boos</i>)</dd>
+<dt id=""mwAug"">van</dt><dd id=""mwAuk"">van</dd>
+<dt id=""mwAuo"">truck</dt><dd id=""mwAus"">ciężarówka (<i id=""mwAuw"">chahn-zhah-ROOV-kah</i>)</dd>
+<dt id=""mwAu0"">trolley</dt><dd id=""mwAu4"">wózek (<i id=""mwAu8"">VOO-zehk</i>)</dd>
+<dt id=""mwAvA"">tram</dt><dd id=""mwAvE"">tramwaj (<i id=""mwAvI"">TRAHM-vai</i>)</dd>
+<dt id=""mwAvM"">train</dt><dd id=""mwAvQ"">pociąg (<i id=""mwAvU"">POH-chohnk</i>)</dd>
+<dt id=""mwAvY"">subway</dt><dd id=""mwAvc"">metro (<i id=""mwAvg"">MEH-troh</i>)</dd>
+<dt id=""mwAvk"">ship</dt><dd id=""mwAvo"">statek (<i id=""mwAvs"">STAH-tehk</i>)</dd>
+<dt id=""mwAvw"">boat</dt><dd id=""mwAv0"">łódź (<i id=""mwAv4"">wooch</i>)</dd>
+<dt id=""mwAv8"">ferry</dt><dd id=""mwAwA"">prom (<i id=""mwAwE"">prohm</i>)</dd>
+<dt id=""mwAwI"">helicopter</dt><dd id=""mwAwM"">helikopter (<i id=""mwAwQ"">heh-lee-KOHP-tehr</i>)</dd>
+<dt id=""mwAwU"">airplane</dt><dd id=""mwAwY"">samolot (<i id=""mwAwc"">sah-MOH-loht</i>)</dd>
+<dt id=""mwAwg"">airline</dt><dd id=""mwAwk"">linia lotnicza (<i id=""mwAwo"">LEE-nyah loht-NYEE-chah</i>)</dd>
+<dt id=""mwAws"">bicycle</dt><dd id=""mwAww"">rower (<i id=""mwAw0"">ROH-vehr</i>)</dd>
+<dt id=""mwAw4"">motorcycle</dt><dd id=""mwAw8"">motocykl (<i id=""mwAxA"">moh-TOH-tsihkl</i>); motor</dd>
+<dt id=""mwAxE"">carriage (led by horses)</dt><dd id=""mwAxI"">kareta (<i id=""mwAxM"">kah-REH-tah</i>)</dd>
+<dt id=""mwAxQ"">railway (or tram, metro ) carriage</dt><dd id=""mwAxU"">wagon (<i id=""mwAxY"">Va-gone</i>)</dd></dl>
 
-</section><section data-mw-section-id="19" id="mwAxc" aria-labelledby="Timetable"><div class="mw-heading mw-heading4"><h4 id="Timetable">Timetable</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=19" title="Edit section: Timetable"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAxg"><dt id="mwAxk">time table, schedule</dt><dd id="mwAxo">rozkład jazdy (<i id="mwAxs">ROHZ-kwahd YAHZ-dih</i>) [wheeled], rozkład lotów (<i id="mwAxw">ROHZ-kwahd LOH-toov</i>) [by air]</dd>
-<dt id="mwAx0">route</dt><dd id="mwAx4">trasa (<i id="mwAx8">TRAH-sah</i>)</dd>
-<dt id="mwAyA">from where</dt><dd id="mwAyE">skąd (<i id="mwAyI">skohnt</i>), od (<i id="mwAyM">ot</i>)</dd>
-<dt id="mwAyQ">where to</dt><dd id="mwAyU">dokąd (<i id="mwAyY">dohkont</i>), do (<i id="mwAyc">doh</i>)</dd>
-<dt id="mwAyg">departure</dt><dd id="mwAyk">wyjazd (<i id="mwAyo">veeyazd</i>), odjazd (<i id="mwAys">odyazd</i>) [wheeled], wylot (<i id="mwAyw">veelot</i>), odlot [by air]</dd>
-<dt id="mwAy0">arrival</dt><dd id="mwAy4">przyjazd (<i id="mwAy8">pshiyazd</i>) [wheeled], przylot (<i id="mwAzA">pzheelot</i>) [by air]</dd>
-<dt id="mwAzE">hour, time, date</dt><dd id="mwAzI">godzina (godz., <i id="mwAzM">godzheena</i>), czas (<i id="mwAzQ">chas</i>), data (<i id="mwAzU">dahtah</i>)</dd>
-<dt id="mwAzY">holidays, Easter</dt><dd id="mwAzc">w dzień świąteczny (w dni świąteczne), w święta, w Wielkanoc</dd>
-<dt id="mwAzg">at night</dt><dd id="mwAzk">nocą (<i id="mwAzo">nots-oh</i>)</dd>
-<dt id="mwAzs">stop</dt><dd id="mwAzw">przystanek (<i id="mwAz0">pshi-STA-neck</i>)</dd>
-<dt id="mwAz4">station</dt><dd id="mwAz8">stacja (<i id="mwA0A">stats-ya</i>), dworzec (<i id="mwA0E">dvo-zhets</i>)</dd>
-<dt id="mwA0I">regular connection</dt><dd id="mwA0M">kurs osobowy (<i id="mwA0Q">KURS oh-so-BOH-vih</i>), kurs zwykły (<i id="mwA0U">KURS z-WIHK-wih</i>)</dd>
-<dt id="mwA0Y">accelerated connection</dt><dd id="mwA0c">kurs pośpieszny (<i id="mwA0g">KURS pohsh-PYES-nih</i>)</dd>
-<dt id="mwA0k">connection</dt><dd id="mwA0o">połączenie (<i id="mwA0s">po-woh-CHEN-eeh</i>)</dd>
-<dt id="mwA0w">change</dt><dd id="mwA00">przesiadka (<i id="mwA04">PSHE-syahd-kah</i>)</dd>
-<dt id="mwA08">find</dt><dd id="mwA1A">wyszukaj, szukaj, znajdź (<i id="mwA1E">vih-SHUH-kai, SHUH-kai, znaij</i>)</dd></dl>
+</section><section data-mw-section-id=""19"" id=""mwAxc"" aria-labelledby=""Timetable""><div class=""mw-heading mw-heading4""><h4 id=""Timetable"">Timetable</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=19"" title=""Edit section: Timetable""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAxg""><dt id=""mwAxk"">time table, schedule</dt><dd id=""mwAxo"">rozkład jazdy (<i id=""mwAxs"">ROHZ-kwahd YAHZ-dih</i>) [wheeled], rozkład lotów (<i id=""mwAxw"">ROHZ-kwahd LOH-toov</i>) [by air]</dd>
+<dt id=""mwAx0"">route</dt><dd id=""mwAx4"">trasa (<i id=""mwAx8"">TRAH-sah</i>)</dd>
+<dt id=""mwAyA"">from where</dt><dd id=""mwAyE"">skąd (<i id=""mwAyI"">skohnt</i>), od (<i id=""mwAyM"">ot</i>)</dd>
+<dt id=""mwAyQ"">where to</dt><dd id=""mwAyU"">dokąd (<i id=""mwAyY"">dohkont</i>), do (<i id=""mwAyc"">doh</i>)</dd>
+<dt id=""mwAyg"">departure</dt><dd id=""mwAyk"">wyjazd (<i id=""mwAyo"">veeyazd</i>), odjazd (<i id=""mwAys"">odyazd</i>) [wheeled], wylot (<i id=""mwAyw"">veelot</i>), odlot [by air]</dd>
+<dt id=""mwAy0"">arrival</dt><dd id=""mwAy4"">przyjazd (<i id=""mwAy8"">pshiyazd</i>) [wheeled], przylot (<i id=""mwAzA"">pzheelot</i>) [by air]</dd>
+<dt id=""mwAzE"">hour, time, date</dt><dd id=""mwAzI"">godzina (godz., <i id=""mwAzM"">godzheena</i>), czas (<i id=""mwAzQ"">chas</i>), data (<i id=""mwAzU"">dahtah</i>)</dd>
+<dt id=""mwAzY"">holidays, Easter</dt><dd id=""mwAzc"">w dzień świąteczny (w dni świąteczne), w święta, w Wielkanoc</dd>
+<dt id=""mwAzg"">at night</dt><dd id=""mwAzk"">nocą (<i id=""mwAzo"">nots-oh</i>)</dd>
+<dt id=""mwAzs"">stop</dt><dd id=""mwAzw"">przystanek (<i id=""mwAz0"">pshi-STA-neck</i>)</dd>
+<dt id=""mwAz4"">station</dt><dd id=""mwAz8"">stacja (<i id=""mwA0A"">stats-ya</i>), dworzec (<i id=""mwA0E"">dvo-zhets</i>)</dd>
+<dt id=""mwA0I"">regular connection</dt><dd id=""mwA0M"">kurs osobowy (<i id=""mwA0Q"">KURS oh-so-BOH-vih</i>), kurs zwykły (<i id=""mwA0U"">KURS z-WIHK-wih</i>)</dd>
+<dt id=""mwA0Y"">accelerated connection</dt><dd id=""mwA0c"">kurs pośpieszny (<i id=""mwA0g"">KURS pohsh-PYES-nih</i>)</dd>
+<dt id=""mwA0k"">connection</dt><dd id=""mwA0o"">połączenie (<i id=""mwA0s"">po-woh-CHEN-eeh</i>)</dd>
+<dt id=""mwA0w"">change</dt><dd id=""mwA00"">przesiadka (<i id=""mwA04"">PSHE-syahd-kah</i>)</dd>
+<dt id=""mwA08"">find</dt><dd id=""mwA1A"">wyszukaj, szukaj, znajdź (<i id=""mwA1E"">vih-SHUH-kai, SHUH-kai, znaij</i>)</dd></dl>
 
-</section><section data-mw-section-id="20" id="mwA1I" aria-labelledby="Bus_and_train"><div class="mw-heading mw-heading4"><h4 id="Bus_and_train">Bus and train</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=20" title="Edit section: Bus and train"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwA1M"><dt id="mwA1Q">How much is a ticket to _____?</dt><dd id="mwA1U">Ile kosztuje bilet do _____? (eeleh koshtooyeh bee-let doh ...)</dd>
-<dt id="mwA1Y">One ticket to _____, please.</dt><dd id="mwA1c">Proszę jeden bilet do _____. (prosheh yeh-dehn bee-let doh ...)</dd>
-<dt id="mwA1g">Where does this train/bus go?</dt><dd id="mwA1k">Dokąd jedzie ten pociąg/autobus? (doh-kohnt ye-dzheh tehn pochyonk/aw-toh-boos)</dd>
-<dt id="mwA1o">Where does the train/bus to _____ depart from?</dt><dd id="mwA1s">Skąd odjeżdża pociąg/autobus do _____? (skohnt ohd-yeshch-ah pochyonk/aw-toh-boos doh ...)</dd>
-<dt id="mwA1w">Does this train/bus stop in _____?</dt><dd id="mwA10">Czy ten pociąg/autobus staje w _____? (chi tehn pochyonk/aw-toh-boos stah-yeah f ...)</dd>
-<dt id="mwA14">When does the train/bus for _____ leave?</dt><dd id="mwA18">Kiedy odjeżdża pociąg/autobus do _____? (kyeh-dee ohd-yeshch-ah pochyonk/aw-toh-boos doh ...)</dd>
-<dt id="mwA2A">What time (when) will this train/bus arrive in _____?</dt><dd id="mwA2E">O której (kiedy) ten pociąg/autobus przyjeżdża do _____? (o ktooray (kyeah-dee) tehn pochyonk/aw-toh-boos pshi-yeah-shchah doh ...)</dd>
-<dt id="mwA2I">domestic</dt><dd id="mwA2M">krajowy (krah-yoh-vee)</dd>
-<dt id="mwA2Q">international</dt><dd id="mwA2U">międzynarodowy (myen-dzheeh-nah-roh-doh-wee)</dd>
-<dt id="mwA2Y">ticket</dt><dd id="mwA2c">bilet (bee-let)</dd>
-<dt id="mwA2g">check the ticket</dt><dd id="mwA2k">kasować bilet (kah-soh-vahch bee-let)</dd>
-<dt id="mwA2o">reservation</dt><dd id="mwA2s">rezerwacja (reh-zehr-vats-yah)</dd>
-<dt id="mwA2w">1st (2nd) class</dt><dd id="mwA20">pierwsza/druga klasa (pyer-fshah / droo-gah klah-sah)</dd>
-<dt id="mwA24">entrance</dt><dd id="mwA28">wejście (vey-shcheh)</dd>
-<dt id="mwA3A">exit</dt><dd id="mwA3E">wyjście (vy-shcheh)</dd>
-<dt id="mwA3I">train</dt><dd id="mwA3M">pociąg (pochyonk)</dd>
-<dt id="mwA3Q">platform</dt><dd id="mwA3U">peron (peh-rohn)</dd>
-<dt id="mwA3Y">track</dt><dd id="mwA3c">tor (tohr)</dd>
-<dt id="mwA3g">train car</dt><dd id="mwA3k">wagon (vagone)</dd>
-<dt id="mwA3o">train compartment</dt><dd id="mwA3s">przedział (pshe-dzhahw)</dd>
-<dt id="mwA3w">place</dt><dd id="mwA30">miejsce (myey-stseh)</dd>
-<dt id="mwA34">row</dt><dd id="mwA38">rząd (zhont)</dd>
-<dt id="mwA4A">place near window</dt><dd id="mwA4E">miejsce przy oknie (myey-stseh pshi ok-neeh)</dd>
-<dt id="mwA4I">for (no) smoking</dt><dd id="mwA4M">dla (nie)palących (dlah nye-pahlontsih)</dd>
-<dt id="mwA4Q">sitting place</dt><dd id="mwA4U">miejsce siedzące (myey-stseh sye-dzatseh)</dd>
-<dt id="mwA4Y">lying/sleeping place</dt><dd id="mwA4c">miejsce leżące/sypialne (myey-stseh lezhontseh/sipyalneh)</dd></dl>
+</section><section data-mw-section-id=""20"" id=""mwA1I"" aria-labelledby=""Bus_and_train""><div class=""mw-heading mw-heading4""><h4 id=""Bus_and_train"">Bus and train</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=20"" title=""Edit section: Bus and train""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwA1M""><dt id=""mwA1Q"">How much is a ticket to _____?</dt><dd id=""mwA1U"">Ile kosztuje bilet do _____? (eeleh koshtooyeh bee-let doh ...)</dd>
+<dt id=""mwA1Y"">One ticket to _____, please.</dt><dd id=""mwA1c"">Proszę jeden bilet do _____. (prosheh yeh-dehn bee-let doh ...)</dd>
+<dt id=""mwA1g"">Where does this train/bus go?</dt><dd id=""mwA1k"">Dokąd jedzie ten pociąg/autobus? (doh-kohnt ye-dzheh tehn pochyonk/aw-toh-boos)</dd>
+<dt id=""mwA1o"">Where does the train/bus to _____ depart from?</dt><dd id=""mwA1s"">Skąd odjeżdża pociąg/autobus do _____? (skohnt ohd-yeshch-ah pochyonk/aw-toh-boos doh ...)</dd>
+<dt id=""mwA1w"">Does this train/bus stop in _____?</dt><dd id=""mwA10"">Czy ten pociąg/autobus staje w _____? (chi tehn pochyonk/aw-toh-boos stah-yeah f ...)</dd>
+<dt id=""mwA14"">When does the train/bus for _____ leave?</dt><dd id=""mwA18"">Kiedy odjeżdża pociąg/autobus do _____? (kyeh-dee ohd-yeshch-ah pochyonk/aw-toh-boos doh ...)</dd>
+<dt id=""mwA2A"">What time (when) will this train/bus arrive in _____?</dt><dd id=""mwA2E"">O której (kiedy) ten pociąg/autobus przyjeżdża do _____? (o ktooray (kyeah-dee) tehn pochyonk/aw-toh-boos pshi-yeah-shchah doh ...)</dd>
+<dt id=""mwA2I"">domestic</dt><dd id=""mwA2M"">krajowy (krah-yoh-vee)</dd>
+<dt id=""mwA2Q"">international</dt><dd id=""mwA2U"">międzynarodowy (myen-dzheeh-nah-roh-doh-wee)</dd>
+<dt id=""mwA2Y"">ticket</dt><dd id=""mwA2c"">bilet (bee-let)</dd>
+<dt id=""mwA2g"">check the ticket</dt><dd id=""mwA2k"">kasować bilet (kah-soh-vahch bee-let)</dd>
+<dt id=""mwA2o"">reservation</dt><dd id=""mwA2s"">rezerwacja (reh-zehr-vats-yah)</dd>
+<dt id=""mwA2w"">1st (2nd) class</dt><dd id=""mwA20"">pierwsza/druga klasa (pyer-fshah / droo-gah klah-sah)</dd>
+<dt id=""mwA24"">entrance</dt><dd id=""mwA28"">wejście (vey-shcheh)</dd>
+<dt id=""mwA3A"">exit</dt><dd id=""mwA3E"">wyjście (vy-shcheh)</dd>
+<dt id=""mwA3I"">train</dt><dd id=""mwA3M"">pociąg (pochyonk)</dd>
+<dt id=""mwA3Q"">platform</dt><dd id=""mwA3U"">peron (peh-rohn)</dd>
+<dt id=""mwA3Y"">track</dt><dd id=""mwA3c"">tor (tohr)</dd>
+<dt id=""mwA3g"">train car</dt><dd id=""mwA3k"">wagon (vagone)</dd>
+<dt id=""mwA3o"">train compartment</dt><dd id=""mwA3s"">przedział (pshe-dzhahw)</dd>
+<dt id=""mwA3w"">place</dt><dd id=""mwA30"">miejsce (myey-stseh)</dd>
+<dt id=""mwA34"">row</dt><dd id=""mwA38"">rząd (zhont)</dd>
+<dt id=""mwA4A"">place near window</dt><dd id=""mwA4E"">miejsce przy oknie (myey-stseh pshi ok-neeh)</dd>
+<dt id=""mwA4I"">for (no) smoking</dt><dd id=""mwA4M"">dla (nie)palących (dlah nye-pahlontsih)</dd>
+<dt id=""mwA4Q"">sitting place</dt><dd id=""mwA4U"">miejsce siedzące (myey-stseh sye-dzatseh)</dd>
+<dt id=""mwA4Y"">lying/sleeping place</dt><dd id=""mwA4c"">miejsce leżące/sypialne (myey-stseh lezhontseh/sipyalneh)</dd></dl>
 
-</section><section data-mw-section-id="21" id="mwA4g" aria-labelledby="Directions"><div class="mw-heading mw-heading4"><h4 id="Directions">Directions</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=21" title="Edit section: Directions"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""21"" id=""mwA4g"" aria-labelledby=""Directions""><div class=""mw-heading mw-heading4""><h4 id=""Directions"">Directions</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=21"" title=""Edit section: Directions""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwA4k"><dt id="mwA4o">How do I get to _____<span typeof="mw:DisplaySpace" id="mwA4s"> </span>?</dt><dd id="mwA4w">Jak dostać się do _____<span typeof="mw:DisplaySpace" id="mwA40"> </span>? (<i id="mwA44">Yak dostach syen do</i>)</dd>
-<dt id="mwA48">...the train station?</dt><dd id="mwA5A">...stacji kolejowej? (<i id="mwA5E">STA-tsee ko-leh-YOH-weh</i>)</dd>
-<dt id="mwA5I">...the bus station?</dt><dd id="mwA5M">...dworca autobusowego? (<i id="mwA5Q">DVOR-tsa ow-TO-boos-vay-guh</i>)</dd>
-<dt id="mwA5U">...the airport?</dt><dd id="mwA5Y">...lotniska? (<i id="mwA5c">lot-NEE-ska</i>)</dd>
-<dt id="mwA5g">...downtown?</dt><dd id="mwA5k">...centrum? (<i id="mwA5o">TSEN-troom</i>)</dd>
-<dt id="mwA5s">...the youth hostel?</dt><dd id="mwA5w">...schroniska młodzieżowego? (<i id="mwA50">skhro-NEE-sko mwo-dzje-ZHO-we-guh</i>)</dd>
-<dt id="mwA54">...the _____ hotel?</dt><dd id="mwA58">...hotelu _____? (<i id="mwA6A">ho-TEL-oo</i>)</dd>
-<dt id="mwA6E">...American consulate?</dt><dd id="mwA6I">amerykańskiego konsulatu? (<i id="mwA6M">a-meh-ree-KAN-skje-guh kon-soo-LAH-too</i>)</dd>
-<dt id="mwA6Q">Where are there a lot of...</dt><dd id="mwA6U">Gdzie znajdę dużo... (<i id="mwA6Y">g-DZYEH ZNAY-den DOO-zho</i>)</dd>
-<dt id="mwA6c">...hotels?</dt><dd id="mwA6g">...hoteli? (<i id="mwA6k">ho-TEL-oo</i>)</dd>
-<dt id="mwA6o">...restaurants?</dt><dd id="mwA6s">...restauracji? (<i id="mwA6w">rest-aw=RATS-yee</i>)</dd>
-<dt id="mwA60">...bars?</dt><dd id="mwA64">...barów? (<i id="mwA68">BAR-ov</i>)</dd>
-<dt id="mwA7A">...sites to see?</dt><dd id="mwA7E">...miejsc do zwiedzenia? (<i id="mwA7I">myesch do zvje-DZEN-yah</i>)</dd>
-<dt id="mwA7M">...museums?</dt><dd id="mwA7Q">...muzeów? (<i id="mwA7U">moo-ZEH-ov</i>)</dd>
-<dt id="mwA7Y">Can you show me on the map?</dt><dd id="mwA7c">Czy może pan/pani pokazać mi na mapie? (<i id="mwA7g">Chih MOZH-eh PAHN/PAHN-ee po=ka-ZACH mee na MAP-jeh</i>)</dd>
-<dt id="mwA7k">street</dt><dd id="mwA7o">ulica (<i id="mwA7s">oo-LEE-tsa</i>)</dd>
-<dt id="mwA7w">avenue</dt><dd id="mwA70">aleja (<i id="mwA74">ah-LEH-yah</i>)</dd>
-<dt id="mwA78">road</dt><dd id="mwA8A">droga (<i id="mwA8E">DROH-gah</i>)</dd>
-<dt id="mwA8I">boulevard</dt><dd id="mwA8M">bulwar (<i id="mwA8Q">BOOL-vahr</i>)</dd>
-<dt id="mwA8U">highway</dt><dd id="mwA8Y">autostrada (OW-to-stra-duh)</dd>
-<dt id="mwA8c">place</dt><dd id="mwA8g">plac (plahts)</dd>
-<dt id="mwA8k">round</dt><dd id="mwA8o">rondo (RON-do)</dd>
-<dt id="mwA8s">bridge</dt><dd id="mwA8w">most</dd>
-<dt id="mwA80">Turn left</dt><dd id="mwA84">Skręć w lewo. (<i id="mwA88">skrech vuh LEH-vo</i>)</dd>
-<dt id="mwA9A">Turn right</dt><dd id="mwA9E">Skręć w prawo. (<i id="mwA9I">skrech vuh PRAH-vo</i>)</dd>
-<dt id="mwA9M">left</dt><dd id="mwA9Q">lewo (<i id="mwA9U">LEH-vo</i>)</dd>
-<dt id="mwA9Y">right</dt><dd id="mwA9c">prawo (<i id="mwA9g">PRAH-vo</i>)</dd>
-<dt id="mwA9k">straight ahead</dt><dd id="mwA9o">prosto (<i id="mwA9s">PROS-to</i>)</dd>
-<dt id="mwA9w">towards the _____</dt><dd id="mwA90">w kierunku _____ (<i id="mwA94">vuh kje-ROON-koo</i>)</dd>
-<dt id="mwA98">past the _____</dt><dd id="mwA-A">minąć _____ (<i id="mwA-E">mee-NOHTCH</i>)</dd>
-<dt id="mwA-I">before the _____</dt><dd id="mwA-M">przed _____ (<i id="mwA-Q">pshed</i>)</dd>
-<dt id="mwA-U">Watch for the _____.</dt><dd id="mwA-Y">uważaj na _____. (<i id="mwA-c">OO-vah-zhay nah</i>)</dd>
-<dt id="mwA-g">intersection</dt><dd id="mwA-k">skrzyżowanie (<i id="mwA-o">skshee-zho-VAH-nyeh</i>)</dd>
-<dt id="mwA-s">north</dt><dd id="mwA-w">północ (Pn.) (<i id="mwA-0">POHW-nohts</i>)</dd>
-<dt id="mwA-4">south</dt><dd id="mwA-8">południe (Pd.) (<i id="mwA_A">po-WOOD-nyeh</i>)</dd>
-<dt id="mwA_E">east</dt><dd id="mwA_I">wschód (Wsch.) (<i id="mwA_M">wskhot</i>)</dd>
-<dt id="mwA_Q">west</dt><dd id="mwA_U">zachód (Zach.) (<i id="mwA_Y">za-KHOT</i>)</dd>
-<dt id="mwA_c">uphill</dt><dd id="mwA_g">pod górę (<i id="mwA_k">pot gore</i>)</dd>
-<dt id="mwA_o">downhill</dt><dd id="mwA_s">w dół (<i id="mwA_w">vuh DOHW</i>)</dd></dl>
+<dl id=""mwA4k""><dt id=""mwA4o"">How do I get to _____<span typeof=""mw:DisplaySpace"" id=""mwA4s""> </span>?</dt><dd id=""mwA4w"">Jak dostać się do _____<span typeof=""mw:DisplaySpace"" id=""mwA40""> </span>? (<i id=""mwA44"">Yak dostach syen do</i>)</dd>
+<dt id=""mwA48"">...the train station?</dt><dd id=""mwA5A"">...stacji kolejowej? (<i id=""mwA5E"">STA-tsee ko-leh-YOH-weh</i>)</dd>
+<dt id=""mwA5I"">...the bus station?</dt><dd id=""mwA5M"">...dworca autobusowego? (<i id=""mwA5Q"">DVOR-tsa ow-TO-boos-vay-guh</i>)</dd>
+<dt id=""mwA5U"">...the airport?</dt><dd id=""mwA5Y"">...lotniska? (<i id=""mwA5c"">lot-NEE-ska</i>)</dd>
+<dt id=""mwA5g"">...downtown?</dt><dd id=""mwA5k"">...centrum? (<i id=""mwA5o"">TSEN-troom</i>)</dd>
+<dt id=""mwA5s"">...the youth hostel?</dt><dd id=""mwA5w"">...schroniska młodzieżowego? (<i id=""mwA50"">skhro-NEE-sko mwo-dzje-ZHO-we-guh</i>)</dd>
+<dt id=""mwA54"">...the _____ hotel?</dt><dd id=""mwA58"">...hotelu _____? (<i id=""mwA6A"">ho-TEL-oo</i>)</dd>
+<dt id=""mwA6E"">...American consulate?</dt><dd id=""mwA6I"">amerykańskiego konsulatu? (<i id=""mwA6M"">a-meh-ree-KAN-skje-guh kon-soo-LAH-too</i>)</dd>
+<dt id=""mwA6Q"">Where are there a lot of...</dt><dd id=""mwA6U"">Gdzie znajdę dużo... (<i id=""mwA6Y"">g-DZYEH ZNAY-den DOO-zho</i>)</dd>
+<dt id=""mwA6c"">...hotels?</dt><dd id=""mwA6g"">...hoteli? (<i id=""mwA6k"">ho-TEL-oo</i>)</dd>
+<dt id=""mwA6o"">...restaurants?</dt><dd id=""mwA6s"">...restauracji? (<i id=""mwA6w"">rest-aw=RATS-yee</i>)</dd>
+<dt id=""mwA60"">...bars?</dt><dd id=""mwA64"">...barów? (<i id=""mwA68"">BAR-ov</i>)</dd>
+<dt id=""mwA7A"">...sites to see?</dt><dd id=""mwA7E"">...miejsc do zwiedzenia? (<i id=""mwA7I"">myesch do zvje-DZEN-yah</i>)</dd>
+<dt id=""mwA7M"">...museums?</dt><dd id=""mwA7Q"">...muzeów? (<i id=""mwA7U"">moo-ZEH-ov</i>)</dd>
+<dt id=""mwA7Y"">Can you show me on the map?</dt><dd id=""mwA7c"">Czy może pan/pani pokazać mi na mapie? (<i id=""mwA7g"">Chih MOZH-eh PAHN/PAHN-ee po=ka-ZACH mee na MAP-jeh</i>)</dd>
+<dt id=""mwA7k"">street</dt><dd id=""mwA7o"">ulica (<i id=""mwA7s"">oo-LEE-tsa</i>)</dd>
+<dt id=""mwA7w"">avenue</dt><dd id=""mwA70"">aleja (<i id=""mwA74"">ah-LEH-yah</i>)</dd>
+<dt id=""mwA78"">road</dt><dd id=""mwA8A"">droga (<i id=""mwA8E"">DROH-gah</i>)</dd>
+<dt id=""mwA8I"">boulevard</dt><dd id=""mwA8M"">bulwar (<i id=""mwA8Q"">BOOL-vahr</i>)</dd>
+<dt id=""mwA8U"">highway</dt><dd id=""mwA8Y"">autostrada (OW-to-stra-duh)</dd>
+<dt id=""mwA8c"">place</dt><dd id=""mwA8g"">plac (plahts)</dd>
+<dt id=""mwA8k"">round</dt><dd id=""mwA8o"">rondo (RON-do)</dd>
+<dt id=""mwA8s"">bridge</dt><dd id=""mwA8w"">most</dd>
+<dt id=""mwA80"">Turn left</dt><dd id=""mwA84"">Skręć w lewo. (<i id=""mwA88"">skrech vuh LEH-vo</i>)</dd>
+<dt id=""mwA9A"">Turn right</dt><dd id=""mwA9E"">Skręć w prawo. (<i id=""mwA9I"">skrech vuh PRAH-vo</i>)</dd>
+<dt id=""mwA9M"">left</dt><dd id=""mwA9Q"">lewo (<i id=""mwA9U"">LEH-vo</i>)</dd>
+<dt id=""mwA9Y"">right</dt><dd id=""mwA9c"">prawo (<i id=""mwA9g"">PRAH-vo</i>)</dd>
+<dt id=""mwA9k"">straight ahead</dt><dd id=""mwA9o"">prosto (<i id=""mwA9s"">PROS-to</i>)</dd>
+<dt id=""mwA9w"">towards the _____</dt><dd id=""mwA90"">w kierunku _____ (<i id=""mwA94"">vuh kje-ROON-koo</i>)</dd>
+<dt id=""mwA98"">past the _____</dt><dd id=""mwA-A"">minąć _____ (<i id=""mwA-E"">mee-NOHTCH</i>)</dd>
+<dt id=""mwA-I"">before the _____</dt><dd id=""mwA-M"">przed _____ (<i id=""mwA-Q"">pshed</i>)</dd>
+<dt id=""mwA-U"">Watch for the _____.</dt><dd id=""mwA-Y"">uważaj na _____. (<i id=""mwA-c"">OO-vah-zhay nah</i>)</dd>
+<dt id=""mwA-g"">intersection</dt><dd id=""mwA-k"">skrzyżowanie (<i id=""mwA-o"">skshee-zho-VAH-nyeh</i>)</dd>
+<dt id=""mwA-s"">north</dt><dd id=""mwA-w"">północ (Pn.) (<i id=""mwA-0"">POHW-nohts</i>)</dd>
+<dt id=""mwA-4"">south</dt><dd id=""mwA-8"">południe (Pd.) (<i id=""mwA_A"">po-WOOD-nyeh</i>)</dd>
+<dt id=""mwA_E"">east</dt><dd id=""mwA_I"">wschód (Wsch.) (<i id=""mwA_M"">wskhot</i>)</dd>
+<dt id=""mwA_Q"">west</dt><dd id=""mwA_U"">zachód (Zach.) (<i id=""mwA_Y"">za-KHOT</i>)</dd>
+<dt id=""mwA_c"">uphill</dt><dd id=""mwA_g"">pod górę (<i id=""mwA_k"">pot gore</i>)</dd>
+<dt id=""mwA_o"">downhill</dt><dd id=""mwA_s"">w dół (<i id=""mwA_w"">vuh DOHW</i>)</dd></dl>
 
-</section><section data-mw-section-id="22" id="mwA_0" aria-labelledby="Taxi"><div class="mw-heading mw-heading4"><h4 id="Taxi">Taxi</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=22" title="Edit section: Taxi"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""22"" id=""mwA_0"" aria-labelledby=""Taxi""><div class=""mw-heading mw-heading4""><h4 id=""Taxi"">Taxi</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=22"" title=""Edit section: Taxi""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwA_4"><dt id="mwA_8">Taxi!</dt><dd id="mwBAA">Taxi!, Taksówka! (<i id="mwBAE">TAHK-see</i>, <i id="mwBAI">tahk-SOV-kah</i>)</dd>
-<dt id="mwBAM">Take me to _____, please.</dt><dd id="mwBAQ">Proszę mnie zawieźć do ______. (<i id="mwBAU">PRO-she mnjeh zav-YEZHTCH do</i>)</dd>
-<dt id="mwBAY">How much does it cost to get to _____?</dt><dd id="mwBAc">Ile kosztuje przejazd do _____? (<i id="mwBAg">EE-leh kosh-TOO-yeh pshe-YAHZD do</i>)</dd>
-<dt id="mwBAk">Take me there, please.</dt><dd id="mwBAo">Proszę mnie tam zawieźć. (<i id="mwBAs">PRO-she mnjeh tam zav-YEZHTCH</i>)</dd></dl>
+<dl id=""mwA_4""><dt id=""mwA_8"">Taxi!</dt><dd id=""mwBAA"">Taxi!, Taksówka! (<i id=""mwBAE"">TAHK-see</i>, <i id=""mwBAI"">tahk-SOV-kah</i>)</dd>
+<dt id=""mwBAM"">Take me to _____, please.</dt><dd id=""mwBAQ"">Proszę mnie zawieźć do ______. (<i id=""mwBAU"">PRO-she mnjeh zav-YEZHTCH do</i>)</dd>
+<dt id=""mwBAY"">How much does it cost to get to _____?</dt><dd id=""mwBAc"">Ile kosztuje przejazd do _____? (<i id=""mwBAg"">EE-leh kosh-TOO-yeh pshe-YAHZD do</i>)</dd>
+<dt id=""mwBAk"">Take me there, please.</dt><dd id=""mwBAo"">Proszę mnie tam zawieźć. (<i id=""mwBAs"">PRO-she mnjeh tam zav-YEZHTCH</i>)</dd></dl>
 
-</section></section><section data-mw-section-id="23" id="mwBAw" aria-labelledby="Lodging"><div class="mw-heading mw-heading3"><h3 id="Lodging">Lodging</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=23" title="Edit section: Lodging"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section></section><section data-mw-section-id=""23"" id=""mwBAw"" aria-labelledby=""Lodging""><div class=""mw-heading mw-heading3""><h3 id=""Lodging"">Lodging</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=23"" title=""Edit section: Lodging""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwBA0"><dt id="mwBA4">Do you have any rooms available?</dt><dd id="mwBA8">Czy są wolne pokoje? (<i id="mwBBA">Chih so VOL-neh po-KO-yeh</i>)</dd>
-<dt id="mwBBE">How much is a room for one person/two people?</dt><dd id="mwBBI">Ile kosztuje pokój dla jednej osoby/dwóch osób? (<i id="mwBBM">EEl-eh kosh-TOO-yeh PO-kooy dlah YED-neh osobih/dvokh o-SOB</i>)</dd>
-<dt id="mwBBQ">Does the room come with...</dt><dd id="mwBBU">Czy ten pokój jest z... (<i id="mwBBY">Chih ten PO-kooy jest zeh</i>)</dd>
-<dt id="mwBBc">...bedsheets?</dt><dd id="mwBBg">...prześcieradłami? (<i id="mwBBk">pshe-SHYE-rad-wah-mee</i>)</dd>
-<dt id="mwBBo">...a bathroom?</dt><dd id="mwBBs">...łazienką? (<i id="mwBBw">wah-ZYEHN-koh</i>)</dd>
-<dt id="mwBB0">...a bath?</dt><dd id="mwBB4">...wanną? (<i id="mwBB8">VAHN-noh</i>)</dd>
-<dt id="mwBCA">...a shower?</dt><dd id="mwBCE">...prysznicem? (<i id="mwBCI">prish-NEE-tsem</i>)</dd>
-<dt id="mwBCM">...a telephone?</dt><dd id="mwBCQ">...telefonem? (<i id="mwBCU">te-le-FON-ehm</i>)</dd>
-<dt id="mwBCY">...a TV?</dt><dd id="mwBCc">...telewizorem? (<i id="mwBCg">te-le-vee-ZOR-ehm</i>)</dd>
-<dt id="mwBCk">May I see the room (first)?</dt><dd id="mwBCo">Czy mogę (najpierw) zobaczyć pokój? (<i id="mwBCs">Chih MOH-geh (NAY-pjerw) zo-BAH-tchihch PO-kooy</i>)</dd>
-<dt id="mwBCw">Do you have anything quieter?</dt><dd id="mwBC0">Czy jest jakiś cichszy? (<i id="mwBC4">Chih yest YAH-keesh TSIKH-shee</i>)</dd>
-<dt id="mwBC8">...bigger?</dt><dd id="mwBDA">...większy? (<i id="mwBDE">VYENK-shee</i>)</dd>
-<dt id="mwBDI">...cleaner?</dt><dd id="mwBDM">...czystszy? (<i id="mwBDQ">CHIHST-shee</i>)</dd>
-<dt id="mwBDU">...cheaper?</dt><dd id="mwBDY">...tańszy? (<i id="mwBDc">TAN-shee</i>)</dd>
-<dt id="mwBDg">OK, I'll take it.</dt><dd id="mwBDk">Dobrze. Wezmę go. (<i id="mwBDo">DOB-she VEZ-men go</i>)</dd>
-<dt id="mwBDs">I will stay for _____ night(s).</dt><dd id="mwBDw">Zostanę na _____ noc(e/y). (<i id="mwBD0">Zo-STAH-ne nah ____ nots(eh/ih)</i>)</dd>
-<dt id="mwBD4">Can you suggest another hotel?</dt><dd id="mwBD8">Czy może pan/pani polecić inny hotel? (<i id="mwBEA">Chih MOH-zhuh PAHN/PAHN-ee po-LEH-tsitch EEN-ih hotel</i>)</dd>
-<dt id="mwBEE">Do you have a safe?</dt><dd id="mwBEI">Czy jest tu sejf? (<i id="mwBEM">Chih jest too seyf</i>)</dd>
-<dt id="mwBEQ">Where is/are locker(-s)?</dt><dd id="mwBEU">Gdzie jest/są szatnia/szatnie? (<i id="mwBEY">g-DZYEH jest/so SHAT-nyah/SHAT-nyeh</i>)</dd>
-<dt id="mwBEc">Is breakfast/supper included?</dt><dd id="mwBEg">Czy śniadanie/kolacja jest wliczone? (<i id="mwBEk">Chih shnyah-DAH-nyeh/ko-LAH-tsyah vlih-TCHO-neh</i>)</dd>
-<dt id="mwBEo">What time is breakfast/supper?</dt><dd id="mwBEs">O której godzinie jest śniadanie/kolacja? (<i id="mwBEw">O KTO-rey godzinye yest hnyah-DAH-nyeh/ko-LAH-tsyah</i>)</dd>
-<dt id="mwBE0">Please clean my room.</dt><dd id="mwBE4">Proszę posprzątać mój pokój. (<i id="mwBE8">PRO-she POs-psha-tatch moy PO-kooy</i>)</dd>
-<dt id="mwBFA">Can you wake me at _____?</dt><dd id="mwBFE">Czy może mnie pan/pani obudzić o _____? (<i id="mwBFI">Chih MO-zhe mnjeh PAHN/PAHN-ee o-BOO-dzitch o</i>)</dd>
-<dt id="mwBFM">I want to check out.</dt><dd id="mwBFQ">Chcę się wymeldować. (<i id="mwBFU">Khtse shye vih-MEL-do-vatch</i>)</dd></dl>
+<dl id=""mwBA0""><dt id=""mwBA4"">Do you have any rooms available?</dt><dd id=""mwBA8"">Czy są wolne pokoje? (<i id=""mwBBA"">Chih so VOL-neh po-KO-yeh</i>)</dd>
+<dt id=""mwBBE"">How much is a room for one person/two people?</dt><dd id=""mwBBI"">Ile kosztuje pokój dla jednej osoby/dwóch osób? (<i id=""mwBBM"">EEl-eh kosh-TOO-yeh PO-kooy dlah YED-neh osobih/dvokh o-SOB</i>)</dd>
+<dt id=""mwBBQ"">Does the room come with...</dt><dd id=""mwBBU"">Czy ten pokój jest z... (<i id=""mwBBY"">Chih ten PO-kooy jest zeh</i>)</dd>
+<dt id=""mwBBc"">...bedsheets?</dt><dd id=""mwBBg"">...prześcieradłami? (<i id=""mwBBk"">pshe-SHYE-rad-wah-mee</i>)</dd>
+<dt id=""mwBBo"">...a bathroom?</dt><dd id=""mwBBs"">...łazienką? (<i id=""mwBBw"">wah-ZYEHN-koh</i>)</dd>
+<dt id=""mwBB0"">...a bath?</dt><dd id=""mwBB4"">...wanną? (<i id=""mwBB8"">VAHN-noh</i>)</dd>
+<dt id=""mwBCA"">...a shower?</dt><dd id=""mwBCE"">...prysznicem? (<i id=""mwBCI"">prish-NEE-tsem</i>)</dd>
+<dt id=""mwBCM"">...a telephone?</dt><dd id=""mwBCQ"">...telefonem? (<i id=""mwBCU"">te-le-FON-ehm</i>)</dd>
+<dt id=""mwBCY"">...a TV?</dt><dd id=""mwBCc"">...telewizorem? (<i id=""mwBCg"">te-le-vee-ZOR-ehm</i>)</dd>
+<dt id=""mwBCk"">May I see the room (first)?</dt><dd id=""mwBCo"">Czy mogę (najpierw) zobaczyć pokój? (<i id=""mwBCs"">Chih MOH-geh (NAY-pjerw) zo-BAH-tchihch PO-kooy</i>)</dd>
+<dt id=""mwBCw"">Do you have anything quieter?</dt><dd id=""mwBC0"">Czy jest jakiś cichszy? (<i id=""mwBC4"">Chih yest YAH-keesh TSIKH-shee</i>)</dd>
+<dt id=""mwBC8"">...bigger?</dt><dd id=""mwBDA"">...większy? (<i id=""mwBDE"">VYENK-shee</i>)</dd>
+<dt id=""mwBDI"">...cleaner?</dt><dd id=""mwBDM"">...czystszy? (<i id=""mwBDQ"">CHIHST-shee</i>)</dd>
+<dt id=""mwBDU"">...cheaper?</dt><dd id=""mwBDY"">...tańszy? (<i id=""mwBDc"">TAN-shee</i>)</dd>
+<dt id=""mwBDg"">OK, I'll take it.</dt><dd id=""mwBDk"">Dobrze. Wezmę go. (<i id=""mwBDo"">DOB-she VEZ-men go</i>)</dd>
+<dt id=""mwBDs"">I will stay for _____ night(s).</dt><dd id=""mwBDw"">Zostanę na _____ noc(e/y). (<i id=""mwBD0"">Zo-STAH-ne nah ____ nots(eh/ih)</i>)</dd>
+<dt id=""mwBD4"">Can you suggest another hotel?</dt><dd id=""mwBD8"">Czy może pan/pani polecić inny hotel? (<i id=""mwBEA"">Chih MOH-zhuh PAHN/PAHN-ee po-LEH-tsitch EEN-ih hotel</i>)</dd>
+<dt id=""mwBEE"">Do you have a safe?</dt><dd id=""mwBEI"">Czy jest tu sejf? (<i id=""mwBEM"">Chih jest too seyf</i>)</dd>
+<dt id=""mwBEQ"">Where is/are locker(-s)?</dt><dd id=""mwBEU"">Gdzie jest/są szatnia/szatnie? (<i id=""mwBEY"">g-DZYEH jest/so SHAT-nyah/SHAT-nyeh</i>)</dd>
+<dt id=""mwBEc"">Is breakfast/supper included?</dt><dd id=""mwBEg"">Czy śniadanie/kolacja jest wliczone? (<i id=""mwBEk"">Chih shnyah-DAH-nyeh/ko-LAH-tsyah vlih-TCHO-neh</i>)</dd>
+<dt id=""mwBEo"">What time is breakfast/supper?</dt><dd id=""mwBEs"">O której godzinie jest śniadanie/kolacja? (<i id=""mwBEw"">O KTO-rey godzinye yest hnyah-DAH-nyeh/ko-LAH-tsyah</i>)</dd>
+<dt id=""mwBE0"">Please clean my room.</dt><dd id=""mwBE4"">Proszę posprzątać mój pokój. (<i id=""mwBE8"">PRO-she POs-psha-tatch moy PO-kooy</i>)</dd>
+<dt id=""mwBFA"">Can you wake me at _____?</dt><dd id=""mwBFE"">Czy może mnie pan/pani obudzić o _____? (<i id=""mwBFI"">Chih MO-zhe mnjeh PAHN/PAHN-ee o-BOO-dzitch o</i>)</dd>
+<dt id=""mwBFM"">I want to check out.</dt><dd id=""mwBFQ"">Chcę się wymeldować. (<i id=""mwBFU"">Khtse shye vih-MEL-do-vatch</i>)</dd></dl>
 
-</section><section data-mw-section-id="24" id="mwBFY" aria-labelledby="Money"><div class="mw-heading mw-heading3"><h3 id="Money">Money</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=24" title="Edit section: Money"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""24"" id=""mwBFY"" aria-labelledby=""Money""><div class=""mw-heading mw-heading3""><h3 id=""Money"">Money</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=24"" title=""Edit section: Money""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwBFc"><dt id="mwBFg">Do you accept American/Australian/Canadian dollars?</dt><dd id="mwBFk">Czy mogę zapłacić amerykańskimi/australijskimi/kanadyjskimi dolarami? (<i id="mwBFo">...</i>)</dd>
-<dt id="mwBFs">Do you accept credit cards?</dt><dd id="mwBFw">Czy mogę zapłacić kartą (kredytową)? (<i id="mwBF0">...</i>)</dd>
-<dt id="mwBF4">Can you change money for me?</dt><dd id="mwBF8">Czy mogę wymienić pieniądze? (<i id="mwBGA">...</i>)</dd>
-<dt id="mwBGE">Where can I get money changed?</dt><dd id="mwBGI">Gdzie mogę wymienić pieniądze? (<i id="mwBGM">...</i>)</dd>
-<dt id="mwBGQ">Can you change a traveler's check for me?</dt><dd id="mwBGU">Czy może pan/pani wymienić mi czek podróżny? (<i id="mwBGY">...</i>)</dd>
-<dt id="mwBGc">Where can I get a traveler's check changed?</dt><dd id="mwBGg">Gdzie mogę wymienić czek podróżny? (<i id="mwBGk">...</i>)</dd>
-<dt id="mwBGo">What is the exchange rate?</dt><dd id="mwBGs">Jaki jest kurs wymiany? (<i id="mwBGw">...</i>)</dd>
-<dt id="mwBG0">Where is an automatic teller machine (ATM)?</dt><dd id="mwBG4">Gdzie jest bankomat? (<i id="mwBG8">...</i>)</dd>
-<dt id="mwBHA">Can you change me this for coins?</dt><dd id="mwBHE">Czy może mi pan/pani wymienić to na monety?</dd></dl>
+<dl id=""mwBFc""><dt id=""mwBFg"">Do you accept American/Australian/Canadian dollars?</dt><dd id=""mwBFk"">Czy mogę zapłacić amerykańskimi/australijskimi/kanadyjskimi dolarami? (<i id=""mwBFo"">...</i>)</dd>
+<dt id=""mwBFs"">Do you accept credit cards?</dt><dd id=""mwBFw"">Czy mogę zapłacić kartą (kredytową)? (<i id=""mwBF0"">...</i>)</dd>
+<dt id=""mwBF4"">Can you change money for me?</dt><dd id=""mwBF8"">Czy mogę wymienić pieniądze? (<i id=""mwBGA"">...</i>)</dd>
+<dt id=""mwBGE"">Where can I get money changed?</dt><dd id=""mwBGI"">Gdzie mogę wymienić pieniądze? (<i id=""mwBGM"">...</i>)</dd>
+<dt id=""mwBGQ"">Can you change a traveler's check for me?</dt><dd id=""mwBGU"">Czy może pan/pani wymienić mi czek podróżny? (<i id=""mwBGY"">...</i>)</dd>
+<dt id=""mwBGc"">Where can I get a traveler's check changed?</dt><dd id=""mwBGg"">Gdzie mogę wymienić czek podróżny? (<i id=""mwBGk"">...</i>)</dd>
+<dt id=""mwBGo"">What is the exchange rate?</dt><dd id=""mwBGs"">Jaki jest kurs wymiany? (<i id=""mwBGw"">...</i>)</dd>
+<dt id=""mwBG0"">Where is an automatic teller machine (ATM)?</dt><dd id=""mwBG4"">Gdzie jest bankomat? (<i id=""mwBG8"">...</i>)</dd>
+<dt id=""mwBHA"">Can you change me this for coins?</dt><dd id=""mwBHE"">Czy może mi pan/pani wymienić to na monety?</dd></dl>
 
-</section><section data-mw-section-id="25" id="mwBHI" aria-labelledby="Eating"><div class="mw-heading mw-heading3"><h3 id="Eating">Eating</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=25" title="Edit section: Eating"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwBHM"><dt id="mwBHQ">eat</dt><dd id="mwBHU">jeść (yehshch)</dd>
-<dt id="mwBHY">food</dt><dd id="mwBHc">jedzenie (<i id="mwBHg">yeh-DZEN-yeh</i>)</dd>
-<dt id="mwBHk">A table for one person/two people, please.</dt><dd id="mwBHo">Poproszę stolik dla jednej osoby/dwóch osób. (<i id="mwBHs">po-PRO-she STO-leek dlaj YED-ney o-SO-bih/DVOKH o-SOB</i>)</dd>
-<dt id="mwBHw">Can I look at the menu, please?</dt><dd id="mwBH0">Czy mogę zobaczyć menu? (<i id="mwBH4">Chih MO-ge zo-BA-chihtch ME-nee</i>)</dd>
-<dt id="mwBH8">Is there a house specialty?</dt><dd id="mwBIA">Czy jest specjalność lokalu? (<i id="mwBIE">Chih jest spets-YAHL-noshch lo-KAH-lee</i>)</dd>
-<dt id="mwBII">I'm a vegetarian.</dt><dd id="mwBIM">Jestem wegetarianinem. (<i id="mwBIQ">Yestem vege-tar-ian-em</i>)</dd>
-<dt id="mwBIU">I don't eat meat.</dt><dd id="mwBIY">Nie jem mięsa. (<i id="mwBIc">Nyeh jehm MYEN-sa</i>)</dd>
-<dt id="mwBIg">Can you make it "lite", please? (<i id="mwBIk">less oil/butter/lard</i>)</dt><dd id="mwBIo">Czy mogłoby to być podane "dietetycznie" (mniej oleju/masła/smalcu)? (<i id="mwBIs">Chih mo-GWO=bih to bihtch po=DAH-ne "DJE-te-tihtch-nyeh" (mnyeh o-LEY-oo/MA-swa/SHMAL-tsoo)</i>)</dd>
-<dt id="mwBIw">fixed-price meal</dt><dd id="mwBI0">Table d'hôte (<i id="mwBI4">TAH-bluh DOHT</i>)</dd>
-<dt id="mwBI8">à la carte</dt><dd id="mwBJA">z karty, z menu (<i id="mwBJE">zeh KAR-tee</i>, <i id="mwBJI">zeh ME-nee</i>)</dd>
-<dt id="mwBJM">breakfast</dt><dd id="mwBJQ">śniadanie (<i id="mwBJU">shnyah-DAHN-yeh</i>)</dd>
-<dt id="mwBJY">lunch</dt><dd id="mwBJc">drugie śniadanie/obiad/lunch (<i id="mwBJg">DROO-gjeh shnyah-DAHN-yeh/ob-YAD</i>)</dd>
-<dt id="mwBJk">dinner</dt><dd id="mwBJo">obiad/kolacja(supper) (<i id="mwBJs">ob-YAD/ko-LATS-ya)</i></dd>
-<dt id="mwBJw">I want _____.</dt><dd id="mwBJ0">Poproszę _____. (<i id="mwBJ4">po-PRO-she</i>)</dd>
-<dt id="mwBJ8">I want a dish containing _____.</dt><dd id="mwBKA">Poproszę danie z _____. (<i id="mwBKE">po-PRO-she DAHN-yeh zeh</i>)</dd>
-<dt id="mwBKI">chicken</dt><dd id="mwBKM">kurczaka (<i id="mwBKQ">koor-TCHA-ka</i>)</dd>
-<dt id="mwBKU">beef</dt><dd id="mwBKY">wołowiny (<i id="mwBKc">vo-wo-WEE-nih</i>)</dd>
-<dt id="mwBKg">fish</dt><dd id="mwBKk">ryby (<i id="mwBKo">RIH-bih</i>)</dd>
-<dt id="mwBKs">ham</dt><dd id="mwBKw">szynką (<i id="mwBK0">SHIN-koh</i>)</dd>
-<dt id="mwBK4">sausage</dt><dd id="mwBK8">parówką, kiełbasą (<i id="mwBLA">pa-ROV-koh</i>, <i id="mwBLE">kjew-BA-sa</i>)</dd>
-<dt id="mwBLI">cheese</dt><dd id="mwBLM">serem (<i id="mwBLQ">SER-em</i>)</dd>
-<dt id="mwBLU">egg, eggs</dt><dd id="mwBLY">jajkiem (<i id="mwBLc">YAY-kjem</i>)</dd>
-<dt id="mwBLg">salad</dt><dd id="mwBLk">sałatką (<i id="mwBLo">sa-WAT-koh</i>)</dd>
-<dt id="mwBLs">(fresh) vegetables</dt><dd id="mwBLw">(świeże) warzywa (<i id="mwBL0">(SHVYEH-zheh) var-ZIH-va</i>)</dd>
-<dt id="mwBL4">(fresh) fruit</dt><dd id="mwBL8">(świeże) owoce (<i id="mwBMA">(SHVYEH-zheh) o-VO-tseh</i>)</dd>
-<dt id="mwBME">bread</dt><dd id="mwBMI">chleb (<i id="mwBMM">khleb</i>)</dd>
-<dt id="mwBMQ">bun, roll</dt><dd id="mwBMU">bułka (<i id="mwBMY">BOOW-ka</i>)</dd>
-<dt id="mwBMc">toast</dt><dd id="mwBMg">tost</dd>
-<dt id="mwBMk">noodles</dt><dd id="mwBMo">makaron (<i id="mwBMs">mah-kah-RON</i>)</dd>
-<dt id="mwBMw">rice</dt><dd id="mwBM0">ryż (<i id="mwBM4">rihzh</i>)</dd>
-<dt id="mwBM8">potato</dt><dd id="mwBNA">ziemniak (<i id="mwBNE">ZJEM-nyak</i>), kartofel (<i id="mwBNI">kar-TA-fel</i>)</dd>
-<dt id="mwBNM">beans</dt><dd id="mwBNQ">fasola (<i id="mwBNU">fa-SO-la</i>)</dd>
-<dt id="mwBNY">pea</dt><dd id="mwBNc">groch, groszek (<i id="mwBNg">grokh</i>, <i id="mwBNk">GRO-shek</i>)</dd>
-<dt id="mwBNo">onion</dt><dd id="mwBNs">cebula (<i id="mwBNw">tse-BOO-la</i>)</dd>
-<dt id="mwBN0">sour cream</dt><dd id="mwBN4">śmietana (<i id="mwBN8">SHMYEH-ta-na</i>)</dd>
-<dt id="mwBOA">red/green pepper</dt><dd id="mwBOE">czerwona/zielona paprika (<i id="mwBOI">tcher-VO-na/zje-LO-na pa-PREE-ka</i>)</dd>
-<dt id="mwBOM">May I have a glass of _____?</dt><dd id="mwBOQ">Poproszę szklankę _____? (<i id="mwBOU">po-PRO-she SHKLAN-ke</i>)</dd>
-<dt id="mwBOY">May I have a cup of _____?</dt><dd id="mwBOc">Poproszę kubek _____? (<i id="mwBOg">po-PRO-she KOO-bek</i>)</dd>
-<dt id="mwBOk">May I have a bottle of _____?</dt><dd id="mwBOo">Poproszę butelkę _____? (<i id="mwBOs">po-PRO-she boo-TEHL-ke</i>)</dd>
-<dt id="mwBOw">coffee</dt><dd id="mwBO0">...kawy (<i id="mwBO4">KAH-vih</i>)</dd>
-<dt id="mwBO8">tea (<i id="mwBPA">drink</i>)</dt><dd id="mwBPE">...herbaty (<i id="mwBPI">her-BAH-tih</i>)</dd>
-<dt id="mwBPM">mint</dt><dd id="mwBPQ">mięta (<i id="mwBPU">MYE-ta</i>)</dd>
-<dt id="mwBPY">sugar</dt><dd id="mwBPc">cukier (<i id="mwBPg">TSOO-kyer</i>)</dd>
-<dt id="mwBPk">juice</dt><dd id="mwBPo">sok</dd>
-<dt id="mwBPs">(bubbly) water</dt><dd id="mwBPw">woda (gazowana) (<i id="mwBP0">VOH-da (gah-zo-VA-na)</i>)</dd>
-<dt id="mwBP4">beer</dt><dd id="mwBP8">piwo (<i id="mwBQA">PEE-vo</i>)</dd>
-<dt id="mwBQE">red/white wine</dt><dd id="mwBQI">czerwone/białe wino (<i id="mwBQM">tcher-VO-ne/BYA-we VEE-no</i>)</dd>
-<dt id="mwBQQ">May I have some _____?</dt><dd id="mwBQU">Czy mogę dostać trochę _____? (<i id="mwBQY">Chih MO-ge DO-statch TRO-khe</i>)</dd>
-<dt id="mwBQc">salt</dt><dd id="mwBQg">...soli? (<i id="mwBQk">SO-lee</i>)</dd>
-<dt id="mwBQo">black pepper</dt><dd id="mwBQs">...pieprzu? (<i id="mwBQw">PYEH-pshee</i>)</dd>
-<dt id="mwBQ0">butter</dt><dd id="mwBQ4">...masła? (<i id="mwBQ8">MAS-wa</i>)</dd>
-<dt id="mwBRA">Excuse me, waiter? (<i id="mwBRE">getting attention of server</i>)</dt><dd id="mwBRI">Przepraszam? (<i id="mwBRM">pshe-pra-sham</i>)</dd>
-<dt id="mwBRQ">I'm finished.</dt><dd id="mwBRU">Skończyłem. (<i id="mwBRY">skon-CHIH-wem</i>)</dd>
-<dt id="mwBRc">It was delicious.</dt><dd id="mwBRg">Było bardzo dobre. (<i id="mwBRk">BIH-wo BAR-dzo DO-bre</i>)</dd>
-<dt id="mwBRo">The bill, please.</dt><dd id="mwBRs">Proszę rachunek. (<i id="mwBRw">PRO-she ra-KHOO-nek</i>)</dd></dl>
+</section><section data-mw-section-id=""25"" id=""mwBHI"" aria-labelledby=""Eating""><div class=""mw-heading mw-heading3""><h3 id=""Eating"">Eating</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=25"" title=""Edit section: Eating""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwBHM""><dt id=""mwBHQ"">eat</dt><dd id=""mwBHU"">jeść (yehshch)</dd>
+<dt id=""mwBHY"">food</dt><dd id=""mwBHc"">jedzenie (<i id=""mwBHg"">yeh-DZEN-yeh</i>)</dd>
+<dt id=""mwBHk"">A table for one person/two people, please.</dt><dd id=""mwBHo"">Poproszę stolik dla jednej osoby/dwóch osób. (<i id=""mwBHs"">po-PRO-she STO-leek dlaj YED-ney o-SO-bih/DVOKH o-SOB</i>)</dd>
+<dt id=""mwBHw"">Can I look at the menu, please?</dt><dd id=""mwBH0"">Czy mogę zobaczyć menu? (<i id=""mwBH4"">Chih MO-ge zo-BA-chihtch ME-nee</i>)</dd>
+<dt id=""mwBH8"">Is there a house specialty?</dt><dd id=""mwBIA"">Czy jest specjalność lokalu? (<i id=""mwBIE"">Chih jest spets-YAHL-noshch lo-KAH-lee</i>)</dd>
+<dt id=""mwBII"">I'm a vegetarian.</dt><dd id=""mwBIM"">Jestem wegetarianinem. (<i id=""mwBIQ"">Yestem vege-tar-ian-em</i>)</dd>
+<dt id=""mwBIU"">I don't eat meat.</dt><dd id=""mwBIY"">Nie jem mięsa. (<i id=""mwBIc"">Nyeh jehm MYEN-sa</i>)</dd>
+<dt id=""mwBIg"">Can you make it ""lite"", please? (<i id=""mwBIk"">less oil/butter/lard</i>)</dt><dd id=""mwBIo"">Czy mogłoby to być podane ""dietetycznie"" (mniej oleju/masła/smalcu)? (<i id=""mwBIs"">Chih mo-GWO=bih to bihtch po=DAH-ne ""DJE-te-tihtch-nyeh"" (mnyeh o-LEY-oo/MA-swa/SHMAL-tsoo)</i>)</dd>
+<dt id=""mwBIw"">fixed-price meal</dt><dd id=""mwBI0"">Table d'hôte (<i id=""mwBI4"">TAH-bluh DOHT</i>)</dd>
+<dt id=""mwBI8"">à la carte</dt><dd id=""mwBJA"">z karty, z menu (<i id=""mwBJE"">zeh KAR-tee</i>, <i id=""mwBJI"">zeh ME-nee</i>)</dd>
+<dt id=""mwBJM"">breakfast</dt><dd id=""mwBJQ"">śniadanie (<i id=""mwBJU"">shnyah-DAHN-yeh</i>)</dd>
+<dt id=""mwBJY"">lunch</dt><dd id=""mwBJc"">drugie śniadanie/obiad/lunch (<i id=""mwBJg"">DROO-gjeh shnyah-DAHN-yeh/ob-YAD</i>)</dd>
+<dt id=""mwBJk"">dinner</dt><dd id=""mwBJo"">obiad/kolacja(supper) (<i id=""mwBJs"">ob-YAD/ko-LATS-ya)</i></dd>
+<dt id=""mwBJw"">I want _____.</dt><dd id=""mwBJ0"">Poproszę _____. (<i id=""mwBJ4"">po-PRO-she</i>)</dd>
+<dt id=""mwBJ8"">I want a dish containing _____.</dt><dd id=""mwBKA"">Poproszę danie z _____. (<i id=""mwBKE"">po-PRO-she DAHN-yeh zeh</i>)</dd>
+<dt id=""mwBKI"">chicken</dt><dd id=""mwBKM"">kurczaka (<i id=""mwBKQ"">koor-TCHA-ka</i>)</dd>
+<dt id=""mwBKU"">beef</dt><dd id=""mwBKY"">wołowiny (<i id=""mwBKc"">vo-wo-WEE-nih</i>)</dd>
+<dt id=""mwBKg"">fish</dt><dd id=""mwBKk"">ryby (<i id=""mwBKo"">RIH-bih</i>)</dd>
+<dt id=""mwBKs"">ham</dt><dd id=""mwBKw"">szynką (<i id=""mwBK0"">SHIN-koh</i>)</dd>
+<dt id=""mwBK4"">sausage</dt><dd id=""mwBK8"">parówką, kiełbasą (<i id=""mwBLA"">pa-ROV-koh</i>, <i id=""mwBLE"">kjew-BA-sa</i>)</dd>
+<dt id=""mwBLI"">cheese</dt><dd id=""mwBLM"">serem (<i id=""mwBLQ"">SER-em</i>)</dd>
+<dt id=""mwBLU"">egg, eggs</dt><dd id=""mwBLY"">jajkiem (<i id=""mwBLc"">YAY-kjem</i>)</dd>
+<dt id=""mwBLg"">salad</dt><dd id=""mwBLk"">sałatką (<i id=""mwBLo"">sa-WAT-koh</i>)</dd>
+<dt id=""mwBLs"">(fresh) vegetables</dt><dd id=""mwBLw"">(świeże) warzywa (<i id=""mwBL0"">(SHVYEH-zheh) var-ZIH-va</i>)</dd>
+<dt id=""mwBL4"">(fresh) fruit</dt><dd id=""mwBL8"">(świeże) owoce (<i id=""mwBMA"">(SHVYEH-zheh) o-VO-tseh</i>)</dd>
+<dt id=""mwBME"">bread</dt><dd id=""mwBMI"">chleb (<i id=""mwBMM"">khleb</i>)</dd>
+<dt id=""mwBMQ"">bun, roll</dt><dd id=""mwBMU"">bułka (<i id=""mwBMY"">BOOW-ka</i>)</dd>
+<dt id=""mwBMc"">toast</dt><dd id=""mwBMg"">tost</dd>
+<dt id=""mwBMk"">noodles</dt><dd id=""mwBMo"">makaron (<i id=""mwBMs"">mah-kah-RON</i>)</dd>
+<dt id=""mwBMw"">rice</dt><dd id=""mwBM0"">ryż (<i id=""mwBM4"">rihzh</i>)</dd>
+<dt id=""mwBM8"">potato</dt><dd id=""mwBNA"">ziemniak (<i id=""mwBNE"">ZJEM-nyak</i>), kartofel (<i id=""mwBNI"">kar-TA-fel</i>)</dd>
+<dt id=""mwBNM"">beans</dt><dd id=""mwBNQ"">fasola (<i id=""mwBNU"">fa-SO-la</i>)</dd>
+<dt id=""mwBNY"">pea</dt><dd id=""mwBNc"">groch, groszek (<i id=""mwBNg"">grokh</i>, <i id=""mwBNk"">GRO-shek</i>)</dd>
+<dt id=""mwBNo"">onion</dt><dd id=""mwBNs"">cebula (<i id=""mwBNw"">tse-BOO-la</i>)</dd>
+<dt id=""mwBN0"">sour cream</dt><dd id=""mwBN4"">śmietana (<i id=""mwBN8"">SHMYEH-ta-na</i>)</dd>
+<dt id=""mwBOA"">red/green pepper</dt><dd id=""mwBOE"">czerwona/zielona paprika (<i id=""mwBOI"">tcher-VO-na/zje-LO-na pa-PREE-ka</i>)</dd>
+<dt id=""mwBOM"">May I have a glass of _____?</dt><dd id=""mwBOQ"">Poproszę szklankę _____? (<i id=""mwBOU"">po-PRO-she SHKLAN-ke</i>)</dd>
+<dt id=""mwBOY"">May I have a cup of _____?</dt><dd id=""mwBOc"">Poproszę kubek _____? (<i id=""mwBOg"">po-PRO-she KOO-bek</i>)</dd>
+<dt id=""mwBOk"">May I have a bottle of _____?</dt><dd id=""mwBOo"">Poproszę butelkę _____? (<i id=""mwBOs"">po-PRO-she boo-TEHL-ke</i>)</dd>
+<dt id=""mwBOw"">coffee</dt><dd id=""mwBO0"">...kawy (<i id=""mwBO4"">KAH-vih</i>)</dd>
+<dt id=""mwBO8"">tea (<i id=""mwBPA"">drink</i>)</dt><dd id=""mwBPE"">...herbaty (<i id=""mwBPI"">her-BAH-tih</i>)</dd>
+<dt id=""mwBPM"">mint</dt><dd id=""mwBPQ"">mięta (<i id=""mwBPU"">MYE-ta</i>)</dd>
+<dt id=""mwBPY"">sugar</dt><dd id=""mwBPc"">cukier (<i id=""mwBPg"">TSOO-kyer</i>)</dd>
+<dt id=""mwBPk"">juice</dt><dd id=""mwBPo"">sok</dd>
+<dt id=""mwBPs"">(bubbly) water</dt><dd id=""mwBPw"">woda (gazowana) (<i id=""mwBP0"">VOH-da (gah-zo-VA-na)</i>)</dd>
+<dt id=""mwBP4"">beer</dt><dd id=""mwBP8"">piwo (<i id=""mwBQA"">PEE-vo</i>)</dd>
+<dt id=""mwBQE"">red/white wine</dt><dd id=""mwBQI"">czerwone/białe wino (<i id=""mwBQM"">tcher-VO-ne/BYA-we VEE-no</i>)</dd>
+<dt id=""mwBQQ"">May I have some _____?</dt><dd id=""mwBQU"">Czy mogę dostać trochę _____? (<i id=""mwBQY"">Chih MO-ge DO-statch TRO-khe</i>)</dd>
+<dt id=""mwBQc"">salt</dt><dd id=""mwBQg"">...soli? (<i id=""mwBQk"">SO-lee</i>)</dd>
+<dt id=""mwBQo"">black pepper</dt><dd id=""mwBQs"">...pieprzu? (<i id=""mwBQw"">PYEH-pshee</i>)</dd>
+<dt id=""mwBQ0"">butter</dt><dd id=""mwBQ4"">...masła? (<i id=""mwBQ8"">MAS-wa</i>)</dd>
+<dt id=""mwBRA"">Excuse me, waiter? (<i id=""mwBRE"">getting attention of server</i>)</dt><dd id=""mwBRI"">Przepraszam? (<i id=""mwBRM"">pshe-pra-sham</i>)</dd>
+<dt id=""mwBRQ"">I'm finished.</dt><dd id=""mwBRU"">Skończyłem. (<i id=""mwBRY"">skon-CHIH-wem</i>)</dd>
+<dt id=""mwBRc"">It was delicious.</dt><dd id=""mwBRg"">Było bardzo dobre. (<i id=""mwBRk"">BIH-wo BAR-dzo DO-bre</i>)</dd>
+<dt id=""mwBRo"">The bill, please.</dt><dd id=""mwBRs"">Proszę rachunek. (<i id=""mwBRw"">PRO-she ra-KHOO-nek</i>)</dd></dl>
 
-</section><section data-mw-section-id="26" id="mwBR0" aria-labelledby="Bars"><div class="mw-heading mw-heading3"><h3 id="Bars">Bars</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=26" title="Edit section: Bars"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""26"" id=""mwBR0"" aria-labelledby=""Bars""><div class=""mw-heading mw-heading3""><h3 id=""Bars"">Bars</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=26"" title=""Edit section: Bars""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwBR4"><dt id="mwBR8">A beer/two beers, please.</dt><dd id="mwBSA">Piwo/Dwa piwa proszę. (<i id="mwBSE">PEE-voh/dvah PEE-vah PROH-sheh</i>)</dd>
-<dt id="mwBSI">A glass of red/white wine, please.</dt><dd id="mwBSM">Kieliszek czerwonego/białego wina proszę. (<i id="mwBSQ">...</i>)</dd>
-<dt id="mwBSU">rum</dt><dd id="mwBSY">rum (<i id="mwBSc">ROOM</i>)</dd>
-<dt id="mwBSg">water</dt><dd id="mwBSk">woda (<i id="mwBSo">VOH-da</i>)</dd>
-<dt id="mwBSs">orange juice</dt><dd id="mwBSw">sok pomarańczowy (<i id="mwBS0">...</i>)</dd>
-<dt id="mwBS4">Coke (<i id="mwBS8">soda</i>)</dt><dd id="mwBTA">Kola (or Cola) (<i id="mwBTE">KO-lah</i>)</dd>
-<dt id="mwBTI">One more, please.</dt><dd id="mwBTM">Jeszcze raz proszę. (<i id="mwBTQ">YESH-cheh ras PROHsheh(n)</i>)</dd>
-<dt id="mwBTU">Another round, please.</dt><dd id="mwBTY">Jeszcze jedną kolejkę proszę. (<i id="mwBTc">YESH-cheh YED-nohm ko-LEH-keh(n) PROH-sheh</i>)</dd>
-<dt id="mwBTg">When is closing time?</dt><dd id="mwBTk">O której zamykacie? (<i id="mwBTo">oh KTOO-ray  zah-mih-KAH-tsheh</i>)</dd></dl>
+<dl id=""mwBR4""><dt id=""mwBR8"">A beer/two beers, please.</dt><dd id=""mwBSA"">Piwo/Dwa piwa proszę. (<i id=""mwBSE"">PEE-voh/dvah PEE-vah PROH-sheh</i>)</dd>
+<dt id=""mwBSI"">A glass of red/white wine, please.</dt><dd id=""mwBSM"">Kieliszek czerwonego/białego wina proszę. (<i id=""mwBSQ"">...</i>)</dd>
+<dt id=""mwBSU"">rum</dt><dd id=""mwBSY"">rum (<i id=""mwBSc"">ROOM</i>)</dd>
+<dt id=""mwBSg"">water</dt><dd id=""mwBSk"">woda (<i id=""mwBSo"">VOH-da</i>)</dd>
+<dt id=""mwBSs"">orange juice</dt><dd id=""mwBSw"">sok pomarańczowy (<i id=""mwBS0"">...</i>)</dd>
+<dt id=""mwBS4"">Coke (<i id=""mwBS8"">soda</i>)</dt><dd id=""mwBTA"">Kola (or Cola) (<i id=""mwBTE"">KO-lah</i>)</dd>
+<dt id=""mwBTI"">One more, please.</dt><dd id=""mwBTM"">Jeszcze raz proszę. (<i id=""mwBTQ"">YESH-cheh ras PROHsheh(n)</i>)</dd>
+<dt id=""mwBTU"">Another round, please.</dt><dd id=""mwBTY"">Jeszcze jedną kolejkę proszę. (<i id=""mwBTc"">YESH-cheh YED-nohm ko-LEH-keh(n) PROH-sheh</i>)</dd>
+<dt id=""mwBTg"">When is closing time?</dt><dd id=""mwBTk"">O której zamykacie? (<i id=""mwBTo"">oh KTOO-ray  zah-mih-KAH-tsheh</i>)</dd></dl>
 
-</section><section data-mw-section-id="27" id="mwBTs" aria-labelledby="Shopping"><div class="mw-heading mw-heading3"><h3 id="Shopping">Shopping</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=27" title="Edit section: Shopping"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwBTw"><dt id="mwBT0">Do you have this in my size?</dt><dd id="mwBT4">Czy jest w moim rozmiarze? (<i id="mwBT8">tchih yes v MO-eem ros-MIAH-zhe</i>)</dd>
-<dt id="mwBUA">How much is this?</dt><dd id="mwBUE">Ile to kosztuje? (<i id="mwBUI">EE-leh toh kosh-TOO-yeh</i>)</dd>
-<dt id="mwBUM">Price.</dt><dd id="mwBUQ">Cena. (<i id="mwBUU">TSE-na</i>)</dd>
-<dt id="mwBUY">That's too expensive.</dt><dd id="mwBUc">Za drogo. (<i id="mwBUg">...</i>)</dd>
-<dt id="mwBUk">Would you take _____?</dt><dd id="mwBUo">Czy weźmiesz _____? (<i id="mwBUs">tchih VEZH-mesh</i>)</dd>
-<dt id="mwBUw">expensive</dt><dd id="mwBU0">drogo (<i id="mwBU4">...</i>)</dd>
-<dt id="mwBU8">cheap</dt><dd id="mwBVA">tanio (<i id="mwBVE">TAH-nyoh</i>)</dd>
-<dt id="mwBVI">I can't afford it.</dt><dd id="mwBVM">Nie stać mnie. (<i id="mwBVQ">nye statsh mnyeh</i>)</dd>
-<dt id="mwBVU">I don't want it.</dt><dd id="mwBVY">Nie chcę tego. (<i id="mwBVc">nye khtseh(n) TEH-goh</i>)</dd>
-<dt id="mwBVg">I'm not interested.</dt><dd id="mwBVk">Nie jestem zainteresowany. (..)</dd>
-<dt id="mwBVo">OK, I'll take it.</dt><dd id="mwBVs">W porządku, biorę. (<i id="mwBVw">...f po-ZHOHNT-koo...</i>)</dd>
-<dt id="mwBV0">Can I have a bag?</dt><dd id="mwBV4">Czy mogę dostać siatkę? (<i id="mwBV8">chih MOH-geh(n) DO-statch SYOH(N)-tkeh(n)</i>)</dd>
-<dt id="mwBWA">I need...</dt><dd id="mwBWE">Potrzebuję... (<i id="mwBWI">poh-tscheh-BOO-yeh</i>)</dd>
-<dt id="mwBWM">...toothpaste.</dt><dd id="mwBWQ">...pastę do zębów. (<i id="mwBWU">...</i>)</dd>
-<dt id="mwBWY">...a toothbrush.</dt><dd id="mwBWc">...szczoteczkę do zębów. (<i id="mwBWg">...</i>)</dd>
-<dt id="mwBWk">...soap.</dt><dd id="mwBWo">...mydło. (<i id="mwBWs">MOOD-woh</i>)</dd>
-<dt id="mwBWw">...shampoo.</dt><dd id="mwBW0">...szampon. (<i id="mwBW4">SHAHM-pohn</i>)</dd>
-<dt id="mwBW8">...pain reliever. (<i id="mwBXA">e.g., aspirin or ibuprofen</i>)</dt><dd id="mwBXE">...środek przeciwbólowy (na przykład aspirynę lub ibuprofen). (<i id="mwBXI">...</i>)</dd>
-<dt id="mwBXM">...cold medicine.</dt><dd id="mwBXQ">...lekarstwo na przeziębienie. (<i id="mwBXU">...</i>)</dd>
-<dt id="mwBXY">...stomach medicine.</dt><dd id="mwBXc">...lekarstwo na żołądek. (<i id="mwBXg">...</i>)</dd>
-<dt id="mwBXk">...a razor.</dt><dd id="mwBXo">...maszynkę do golenia. (<i id="mwBXs">...</i>)</dd>
-<dt id="mwBXw">...an umbrella.</dt><dd id="mwBX0">...parasol. (<i id="mwBX4">...</i>)</dd>
-<dt id="mwBX8">...sunblock lotion.</dt><dd id="mwBYA">...krem przeciwsłoneczny. (<i id="mwBYE">...</i>)</dd>
-<dt id="mwBYI">...a postcard.</dt><dd id="mwBYM">...pocztówkę. (<i id="mwBYQ">poch-TOOF-keh(n)</i>)</dd>
-<dt id="mwBYU">...postage stamps.</dt><dd id="mwBYY">...znaczki pocztowe. (<i id="mwBYc">...</i>)</dd>
-<dt id="mwBYg">...batteries.</dt><dd id="mwBYk">...baterie. (<i id="mwBYo">bah-TEH-ryeh</i>)</dd>
-<dt id="mwBYs">...writing paper.</dt><dd id="mwBYw">...papier listowy. (<i id="mwBY0">...</i>)</dd>
-<dt id="mwBY4">...a pen.</dt><dd id="mwBY8">...długopis. (<i id="mwBZA">doo-goh-pees</i>)</dd></dl>
+</section><section data-mw-section-id=""27"" id=""mwBTs"" aria-labelledby=""Shopping""><div class=""mw-heading mw-heading3""><h3 id=""Shopping"">Shopping</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=27"" title=""Edit section: Shopping""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwBTw""><dt id=""mwBT0"">Do you have this in my size?</dt><dd id=""mwBT4"">Czy jest w moim rozmiarze? (<i id=""mwBT8"">tchih yes v MO-eem ros-MIAH-zhe</i>)</dd>
+<dt id=""mwBUA"">How much is this?</dt><dd id=""mwBUE"">Ile to kosztuje? (<i id=""mwBUI"">EE-leh toh kosh-TOO-yeh</i>)</dd>
+<dt id=""mwBUM"">Price.</dt><dd id=""mwBUQ"">Cena. (<i id=""mwBUU"">TSE-na</i>)</dd>
+<dt id=""mwBUY"">That's too expensive.</dt><dd id=""mwBUc"">Za drogo. (<i id=""mwBUg"">...</i>)</dd>
+<dt id=""mwBUk"">Would you take _____?</dt><dd id=""mwBUo"">Czy weźmiesz _____? (<i id=""mwBUs"">tchih VEZH-mesh</i>)</dd>
+<dt id=""mwBUw"">expensive</dt><dd id=""mwBU0"">drogo (<i id=""mwBU4"">...</i>)</dd>
+<dt id=""mwBU8"">cheap</dt><dd id=""mwBVA"">tanio (<i id=""mwBVE"">TAH-nyoh</i>)</dd>
+<dt id=""mwBVI"">I can't afford it.</dt><dd id=""mwBVM"">Nie stać mnie. (<i id=""mwBVQ"">nye statsh mnyeh</i>)</dd>
+<dt id=""mwBVU"">I don't want it.</dt><dd id=""mwBVY"">Nie chcę tego. (<i id=""mwBVc"">nye khtseh(n) TEH-goh</i>)</dd>
+<dt id=""mwBVg"">I'm not interested.</dt><dd id=""mwBVk"">Nie jestem zainteresowany. (..)</dd>
+<dt id=""mwBVo"">OK, I'll take it.</dt><dd id=""mwBVs"">W porządku, biorę. (<i id=""mwBVw"">...f po-ZHOHNT-koo...</i>)</dd>
+<dt id=""mwBV0"">Can I have a bag?</dt><dd id=""mwBV4"">Czy mogę dostać siatkę? (<i id=""mwBV8"">chih MOH-geh(n) DO-statch SYOH(N)-tkeh(n)</i>)</dd>
+<dt id=""mwBWA"">I need...</dt><dd id=""mwBWE"">Potrzebuję... (<i id=""mwBWI"">poh-tscheh-BOO-yeh</i>)</dd>
+<dt id=""mwBWM"">...toothpaste.</dt><dd id=""mwBWQ"">...pastę do zębów. (<i id=""mwBWU"">...</i>)</dd>
+<dt id=""mwBWY"">...a toothbrush.</dt><dd id=""mwBWc"">...szczoteczkę do zębów. (<i id=""mwBWg"">...</i>)</dd>
+<dt id=""mwBWk"">...soap.</dt><dd id=""mwBWo"">...mydło. (<i id=""mwBWs"">MOOD-woh</i>)</dd>
+<dt id=""mwBWw"">...shampoo.</dt><dd id=""mwBW0"">...szampon. (<i id=""mwBW4"">SHAHM-pohn</i>)</dd>
+<dt id=""mwBW8"">...pain reliever. (<i id=""mwBXA"">e.g., aspirin or ibuprofen</i>)</dt><dd id=""mwBXE"">...środek przeciwbólowy (na przykład aspirynę lub ibuprofen). (<i id=""mwBXI"">...</i>)</dd>
+<dt id=""mwBXM"">...cold medicine.</dt><dd id=""mwBXQ"">...lekarstwo na przeziębienie. (<i id=""mwBXU"">...</i>)</dd>
+<dt id=""mwBXY"">...stomach medicine.</dt><dd id=""mwBXc"">...lekarstwo na żołądek. (<i id=""mwBXg"">...</i>)</dd>
+<dt id=""mwBXk"">...a razor.</dt><dd id=""mwBXo"">...maszynkę do golenia. (<i id=""mwBXs"">...</i>)</dd>
+<dt id=""mwBXw"">...an umbrella.</dt><dd id=""mwBX0"">...parasol. (<i id=""mwBX4"">...</i>)</dd>
+<dt id=""mwBX8"">...sunblock lotion.</dt><dd id=""mwBYA"">...krem przeciwsłoneczny. (<i id=""mwBYE"">...</i>)</dd>
+<dt id=""mwBYI"">...a postcard.</dt><dd id=""mwBYM"">...pocztówkę. (<i id=""mwBYQ"">poch-TOOF-keh(n)</i>)</dd>
+<dt id=""mwBYU"">...postage stamps.</dt><dd id=""mwBYY"">...znaczki pocztowe. (<i id=""mwBYc"">...</i>)</dd>
+<dt id=""mwBYg"">...batteries.</dt><dd id=""mwBYk"">...baterie. (<i id=""mwBYo"">bah-TEH-ryeh</i>)</dd>
+<dt id=""mwBYs"">...writing paper.</dt><dd id=""mwBYw"">...papier listowy. (<i id=""mwBY0"">...</i>)</dd>
+<dt id=""mwBY4"">...a pen.</dt><dd id=""mwBY8"">...długopis. (<i id=""mwBZA"">doo-goh-pees</i>)</dd></dl>
 
-</section><section data-mw-section-id="28" id="mwBZE" aria-labelledby="Driving"><div class="mw-heading mw-heading3"><h3 id="Driving">Driving</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=28" title="Edit section: Driving"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""28"" id=""mwBZE"" aria-labelledby=""Driving""><div class=""mw-heading mw-heading3""><h3 id=""Driving"">Driving</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=28"" title=""Edit section: Driving""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<p id="mwBZI">Polish street signs are pictograms.
+<p id=""mwBZI"">Polish street signs are pictograms.
 There are no 'one way', 'yield', etc. signs written in words.</p>
 
-<dl id="mwBZM"><dt id="mwBZQ">I want to rent a car.</dt><dd id="mwBZU">Chciałbym wynająć samochód. (<i id="mwBZY">...</i>)</dd>
-<dt id="mwBZc">Can I get insurance?</dt><dd id="mwBZg">Czy mogę dostać ubezpieczenie? (<i id="mwBZk">...</i>)</dd>
-<dt id="mwBZo">stop (<i id="mwBZs">on a street sign</i>)</dt><dd id="mwBZw">stop</dd>
-<dt id="mwBZ0">one way</dt><dd id="mwBZ4">ulica jednokierunkowa (<i id="mwBZ8">yed-noh-kje-roon-KOO-vah</i>)</dd>
-<dt id="mwBaA">yield</dt><dd id="mwBaE">podporządkowana (<i id="mwBaI">...</i>)</dd>
-<dt id="mwBaM">no parking</dt><dd id="mwBaQ">zakaz parkowania (<i id="mwBaU">ZAH-kahz pahr-koh-VAH-nyah</i>)</dd>
-<dt id="mwBaY">speed limit</dt><dd id="mwBac">ograniczenie prędkości (<i id="mwBag">...</i>)</dd>
-<dt id="mwBak">gas (<i id="mwBao">petrol</i>) station</dt><dd id="mwBas">stacja benzynowa (<i id="mwBaw">STAH-tsyah behn-zih-NOH-vah</i>)</dd>
-<dt id="mwBa0">petrol (<i id="mwBa4">any kind - in general</i>)</dt><dd id="mwBa8">paliwo (<i id="mwBbA">pah-LEE-voh</i>)</dd>
-<dt id="mwBbE">unleaded gasoline</dt><dd id="mwBbI">benzyna bezołowiowa</dd>
-<dt id="mwBbM">diesel</dt><dd id="mwBbQ">diesel (<i id="mwBbU">dee-zehl</i>), olej napędowy (ON), <i id="mwBbY">inform.</i> ropa (<i id="mwBbc">ROH-pah</i>)</dd>
-<dt id="mwBbg">motor oil</dt><dd id="mwBbk">olej silnikowy</dd></dl>
+<dl id=""mwBZM""><dt id=""mwBZQ"">I want to rent a car.</dt><dd id=""mwBZU"">Chciałbym wynająć samochód. (<i id=""mwBZY"">...</i>)</dd>
+<dt id=""mwBZc"">Can I get insurance?</dt><dd id=""mwBZg"">Czy mogę dostać ubezpieczenie? (<i id=""mwBZk"">...</i>)</dd>
+<dt id=""mwBZo"">stop (<i id=""mwBZs"">on a street sign</i>)</dt><dd id=""mwBZw"">stop</dd>
+<dt id=""mwBZ0"">one way</dt><dd id=""mwBZ4"">ulica jednokierunkowa (<i id=""mwBZ8"">yed-noh-kje-roon-KOO-vah</i>)</dd>
+<dt id=""mwBaA"">yield</dt><dd id=""mwBaE"">podporządkowana (<i id=""mwBaI"">...</i>)</dd>
+<dt id=""mwBaM"">no parking</dt><dd id=""mwBaQ"">zakaz parkowania (<i id=""mwBaU"">ZAH-kahz pahr-koh-VAH-nyah</i>)</dd>
+<dt id=""mwBaY"">speed limit</dt><dd id=""mwBac"">ograniczenie prędkości (<i id=""mwBag"">...</i>)</dd>
+<dt id=""mwBak"">gas (<i id=""mwBao"">petrol</i>) station</dt><dd id=""mwBas"">stacja benzynowa (<i id=""mwBaw"">STAH-tsyah behn-zih-NOH-vah</i>)</dd>
+<dt id=""mwBa0"">petrol (<i id=""mwBa4"">any kind - in general</i>)</dt><dd id=""mwBa8"">paliwo (<i id=""mwBbA"">pah-LEE-voh</i>)</dd>
+<dt id=""mwBbE"">unleaded gasoline</dt><dd id=""mwBbI"">benzyna bezołowiowa</dd>
+<dt id=""mwBbM"">diesel</dt><dd id=""mwBbQ"">diesel (<i id=""mwBbU"">dee-zehl</i>), olej napędowy (ON), <i id=""mwBbY"">inform.</i> ropa (<i id=""mwBbc"">ROH-pah</i>)</dd>
+<dt id=""mwBbg"">motor oil</dt><dd id=""mwBbk"">olej silnikowy</dd></dl>
 
-</section><section data-mw-section-id="29" id="mwBbo" aria-labelledby="Authority"><div class="mw-heading mw-heading3"><h3 id="Authority">Authority</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=29" title="Edit section: Authority"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""29"" id=""mwBbo"" aria-labelledby=""Authority""><div class=""mw-heading mw-heading3""><h3 id=""Authority"">Authority</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=29"" title=""Edit section: Authority""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwBbs"><dt id="mwBbw">I haven't done anything wrong.</dt><dd id="mwBb0">Nie zrobiłem nic złego. (<i id="mwBb4">nyeh zroh-BEE-veem neets ZWEH-goh</i>)</dd>
-<dt id="mwBb8">It was a misunderstanding.</dt><dd id="mwBcA">To było nieporozumienie. (<i id="mwBcE">toh BIH-wo nye-poh-roh-zoo-MYEH-nyeh</i>)</dd>
-<dt id="mwBcI">Where are you taking me?</dt><dd id="mwBcM">Dokąd mnie zabieracie? (<i id="mwBcQ">DOH-kohnt mnyeh zah-bieh-RAH-tsyeh</i>)</dd>
-<dt id="mwBcU">Am I under arrest?</dt><dd id="mwBcY">Czy jestem aresztowany? (<i id="mwBcc">...</i>)</dd>
-<dt id="mwBcg">I am an American/Australian/British/Canadian citizen.</dt><dd id="mwBck">Jestem obywatelem amerykańskim/australijskim/brytyjskim/kanadyjskim. (<i id="mwBco">...</i>)</dd>
-<dt id="mwBcs">I want to talk to the American embassy/consulate.</dt><dd id="mwBcw">Chcę rozmawiać z ambasadą/konsulatem amerykańskim.</dd>
-<dt id="mwBc0">I want to talk via an English translator.</dt><dd id="mwBc4">Chcę rozmawiać przez tłumacza języka angielskiego.</dd>
-<dt id="mwBc8">Can I just pay a fine now?</dt><dd id="mwBdA">Czy mogę po prostu teraz zapłacić karę? (<i id="mwBdE">...</i>)</dd></dl>
+<dl id=""mwBbs""><dt id=""mwBbw"">I haven't done anything wrong.</dt><dd id=""mwBb0"">Nie zrobiłem nic złego. (<i id=""mwBb4"">nyeh zroh-BEE-veem neets ZWEH-goh</i>)</dd>
+<dt id=""mwBb8"">It was a misunderstanding.</dt><dd id=""mwBcA"">To było nieporozumienie. (<i id=""mwBcE"">toh BIH-wo nye-poh-roh-zoo-MYEH-nyeh</i>)</dd>
+<dt id=""mwBcI"">Where are you taking me?</dt><dd id=""mwBcM"">Dokąd mnie zabieracie? (<i id=""mwBcQ"">DOH-kohnt mnyeh zah-bieh-RAH-tsyeh</i>)</dd>
+<dt id=""mwBcU"">Am I under arrest?</dt><dd id=""mwBcY"">Czy jestem aresztowany? (<i id=""mwBcc"">...</i>)</dd>
+<dt id=""mwBcg"">I am an American/Australian/British/Canadian citizen.</dt><dd id=""mwBck"">Jestem obywatelem amerykańskim/australijskim/brytyjskim/kanadyjskim. (<i id=""mwBco"">...</i>)</dd>
+<dt id=""mwBcs"">I want to talk to the American embassy/consulate.</dt><dd id=""mwBcw"">Chcę rozmawiać z ambasadą/konsulatem amerykańskim.</dd>
+<dt id=""mwBc0"">I want to talk via an English translator.</dt><dd id=""mwBc4"">Chcę rozmawiać przez tłumacza języka angielskiego.</dd>
+<dt id=""mwBc8"">Can I just pay a fine now?</dt><dd id=""mwBdA"">Czy mogę po prostu teraz zapłacić karę? (<i id=""mwBdE"">...</i>)</dd></dl>
 
-</section></section><section data-mw-section-id="30" id="mwBdI" aria-labelledby="Learning_more"><div class="mw-heading mw-heading2"><h2 id="Learning_more">Learning more</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=30" title="Edit section: Learning more"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<ul id="mwBdM"><li id="mwBdQ"><a rel="mw:ExtLink nofollow" href="https://polski.info/en" class="external text" id="mwBdU">Course for A1-A2 levels</a> with grammar, dictionary and forum</li>
-<li id="mwBdY"><a rel="mw:ExtLink nofollow" href="http://home.unilang.org/main/forum/viewforum.php?f=58" class="external text" id="mwBdc">The Polish Forum</a> <style data-mw-deduplicate="TemplateStyles:r5167228" typeof="mw:Extension/templatestyles mw:Transclusion" about="#mwt5" id="mwBdg" data-mw='{"name":"templatestyles","attrs":{"src":"Dead link/styles.css"},"parts":[{"template":{"target":{"wt":"dead link","href":"./Template:Dead_link"},"params":{"1":{"wt":"December 2020"}},"i":0}}]}'>.mw-parser-output .error-deadlink{color:red;background:yellow;display:none;white-space:nowrap}</style><sup class="error-deadlink noprint" about="#mwt5"><span typeof="mw:Entity">[</span>dead link<span typeof="mw:Entity">]</span></sup><link rel="mw:PageProp/Category" href="./Category:Articles_with_dead_external_links" about="#mwt5" id="mwBdk"/> at UniLang.org</li>
-<li id="mwBdo"><a rel="mw:ExtLink nofollow" href="http://seelrc.org:8080/grammar/pdf/compgrammar_polish.pdf" class="external text" id="mwBds">A Concise Polish Grammar</a> in PDF (600 KiB)</li>
-<li id="mwBdw"><a rel="mw:ExtLink nofollow" href="http://www.ivo.pl/?page=ivona_on_line" class="external text" id="mwBd0">Ivona Speech Synthesizer</a> - text to speech online demo</li>
-<li id="mwBd4"><a rel="mw:ExtLink" href="https://en.wikibooks.org/wiki/Polish:Some_useful_expressions" class="external text" data-mw-original-href="http://en.wikibooks.org/wiki/Polish:Some_useful_expressions" id="mwBd8">Some useful expressions</a> on Wikibooks with pronunciation records</li></ul>
+</section></section><section data-mw-section-id=""30"" id=""mwBdI"" aria-labelledby=""Learning_more""><div class=""mw-heading mw-heading2""><h2 id=""Learning_more"">Learning more</h2><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Polish_phrasebook&amp;action=edit&amp;section=30"" title=""Edit section: Learning more""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<ul id=""mwBdM""><li id=""mwBdQ""><a rel=""mw:ExtLink nofollow"" href=""https://polski.info/en"" class=""external text"" id=""mwBdU"">Course for A1-A2 levels</a> with grammar, dictionary and forum</li>
+<li id=""mwBdY""><a rel=""mw:ExtLink nofollow"" href=""http://home.unilang.org/main/forum/viewforum.php?f=58"" class=""external text"" id=""mwBdc"">The Polish Forum</a> <style data-mw-deduplicate=""TemplateStyles:r5167228"" typeof=""mw:Extension/templatestyles mw:Transclusion"" about=""#mwt5"" id=""mwBdg"" data-mw='{""name"":""templatestyles"",""attrs"":{""src"":""Dead link/styles.css""},""parts"":[{""template"":{""target"":{""wt"":""dead link"",""href"":""./Template:Dead_link""},""params"":{""1"":{""wt"":""December 2020""}},""i"":0}}]}'>.mw-parser-output .error-deadlink{color:red;background:yellow;display:none;white-space:nowrap}</style><sup class=""error-deadlink noprint"" about=""#mwt5""><span typeof=""mw:Entity"">[</span>dead link<span typeof=""mw:Entity"">]</span></sup><link rel=""mw:PageProp/Category"" href=""./Category:Articles_with_dead_external_links"" about=""#mwt5"" id=""mwBdk""/> at UniLang.org</li>
+<li id=""mwBdo""><a rel=""mw:ExtLink nofollow"" href=""http://seelrc.org:8080/grammar/pdf/compgrammar_polish.pdf"" class=""external text"" id=""mwBds"">A Concise Polish Grammar</a> in PDF (600 KiB)</li>
+<li id=""mwBdw""><a rel=""mw:ExtLink nofollow"" href=""http://www.ivo.pl/?page=ivona_on_line"" class=""external text"" id=""mwBd0"">Ivona Speech Synthesizer</a> - text to speech online demo</li>
+<li id=""mwBd4""><a rel=""mw:ExtLink"" href=""https://en.wikibooks.org/wiki/Polish:Some_useful_expressions"" class=""external text"" data-mw-original-href=""http://en.wikibooks.org/wiki/Polish:Some_useful_expressions"" id=""mwBd8"">Some useful expressions</a> on Wikibooks with pronunciation records</li></ul>
