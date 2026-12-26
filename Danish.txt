@@ -1,3 +1,29 @@
+"Introduction (Wikivoyage Phrasebook Danish)"|"<p>This deck has taken words outlined in the Danish Phrasebook of the <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage Phrasebook</a> pages and put them into a form which can be easily learnt/revised using <a href=""https://apps.ankiweb.net/"">Anki</a> a cross platform app specifically designed for long term knowledge retention.</p>
+<h2>Notes</h2>
+<p>Please note the modifications which have been made &amp; where you can find updates.</p>
+<ol align=""left"">
+<li>All the vocabulary from each language has been arranged in a way that can be easily learnt from Anki, separated into decks for each language</li>
+<li>Any updates, corrections or translations to the deck will be available at <a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards""></a><a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards"">https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards</a> so do return periodically to check if you have the latest version.</li>
+<li>Modifications from the original work includes typo correction, card merging &amp; consistency consolidation (see the commit history for the specific changes)</li>
+</ol>
+<p>Feel free to share the deck and give the repository a star so more people are likely to see this work and can get the most out of it.</p>
+<h2>Usage</h2>
+<p>If you want to just learn the words, download <a href=""https://apps.ankiweb.net/"">Anki</a> on your device of choice and open the .apkg file to add it into your collection. You can choose to download the whole texbook as a single deck or you can download it a language at a time from the individual language files in the ""APKG"" folder for the relevant language. If you wish to build the deck from scratch you will need to import the .txt file via the desktop with HTML enabled and the separator to be ""|"".</p>
+<p>Watch our video on an Introduction to Anki for a complete overview -&gt; <a href=""https://www.youtube.com/watch?v=Dji_h7PILrw"">https://www.youtube.com/watch?v=Dji_h7PILrw</a></p>
+<h2>License</h2>
+<p>Unless otherwise specified, everything in this repository is covered by the following licence:</p>
+<p>This work was based on the work <em><strong>Phrasebooks</strong></em> by <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage</a>, licensed under a <a href=""https://creativecommons.org/licenses/by-sa/4.0/"">Creative Commons Attribution-ShareAlike License</a>.</p>
+<p>To see this work in full go to <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">https://en.wikivoyage.org/wiki/Phrasebooks</a></p>
+<hr>
+<b>
+<div align=""center"">
+    The creation, maintenance and continued development of this project is made possible
+    <br>
+    thanks to our <a href=""http://patreon.com/darigovresearch"">Patreon</a> and <a href=""https://www.darigovresearch.com/donate"">Direct</a> supporters!
+    <br>
+    Consider joining them if you think this project has earned it!
+</div>
+</b>"
 <b id=""mwBg"">Danish</b> (<i id=""mwBw"">dansk</i>) is a North Germanic language spoken in <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Denmark"" title=""Denmark"" id=""mwCA"">Denmark</a>, some areas of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Greenland"" title=""Greenland"" id=""mwCQ"">Greenland</a> and the northern parts of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Schleswig-Holstein"" title=""Schleswig-Holstein"" id=""mwCg"">Schleswig-Holstein</a> (Southern Schleswig). While regional dialects can diverge from each other substantially, Standard Danish (<i id=""mwCw"">rigsdansk</i>) is widely spoken and understood by speakers. Danish is closely related to <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Norwegian_phrasebook"" title=""Norwegian phrasebook"" id=""mwDA"">Norwegian</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Swedish_phrasebook"" title=""Swedish phrasebook"" id=""mwDQ"">Swedish</a>, and most speakers of one of the three languages can understand the others to a certain extent. In writing, the differences between the Danish and Norwegian Bokmål are not much bigger than the difference between British and American English, though it will often be harder to understand each other in speech. The Scanian dialect of southern Sweden is especially similar to Danish. Danish is also related to <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Faroese_phrasebook"" title=""Faroese phrasebook"" id=""mwDg"">Faroese</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Icelandic_phrasebook"" title=""Icelandic phrasebook"" id=""mwDw"">Icelandic</a>, but has diverged significantly and is not mutually intelligible with them, though many cognates will still be recognisable, particularly in written form. </p>
 
 <p id=""mwEA"">As Danish is a Germanic language, speakers of other Germanic languages like <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/German_phrasebook"" title=""German phrasebook"" id=""mwEQ"">German</a>, <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Dutch_phrasebook"" title=""Dutch phrasebook"" id=""mwEg"">Dutch</a> or even English will be able to recognise many cognates.</p>
