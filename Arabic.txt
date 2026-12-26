@@ -1,3 +1,29 @@
+"Introduction (Wikivoyage Phrasebook Arabic)"|"<p>This deck has taken words outlined in the Arabic Phrasebook of the <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage Phrasebook</a> pages and put them into a form which can be easily learnt/revised using <a href=""https://apps.ankiweb.net/"">Anki</a> a cross platform app specifically designed for long term knowledge retention.</p>
+<h2>Notes</h2>
+<p>Please note the modifications which have been made &amp; where you can find updates.</p>
+<ol align=""left"">
+<li>All the vocabulary from each language has been arranged in a way that can be easily learnt from Anki, separated into decks for each language</li>
+<li>Any updates, corrections or translations to the deck will be available at <a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards""></a><a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards"">https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards</a> so do return periodically to check if you have the latest version.</li>
+<li>Modifications from the original work includes typo correction, card merging &amp; consistency consolidation (see the commit history for the specific changes)</li>
+</ol>
+<p>Feel free to share the deck and give the repository a star so more people are likely to see this work and can get the most out of it.</p>
+<h2>Usage</h2>
+<p>If you want to just learn the words, download <a href=""https://apps.ankiweb.net/"">Anki</a> on your device of choice and open the .apkg file to add it into your collection. You can choose to download the whole texbook as a single deck or you can download it a language at a time from the individual language files in the ""APKG"" folder for the relevant language. If you wish to build the deck from scratch you will need to import the .txt file via the desktop with HTML enabled and the separator to be ""|"".</p>
+<p>Watch our video on an Introduction to Anki for a complete overview -&gt; <a href=""https://www.youtube.com/watch?v=Dji_h7PILrw"">https://www.youtube.com/watch?v=Dji_h7PILrw</a></p>
+<h2>License</h2>
+<p>Unless otherwise specified, everything in this repository is covered by the following licence:</p>
+<p>This work was based on the work <em><strong>Phrasebooks</strong></em> by <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage</a>, licensed under a <a href=""https://creativecommons.org/licenses/by-sa/4.0/"">Creative Commons Attribution-ShareAlike License</a>.</p>
+<p>To see this work in full go to <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">https://en.wikivoyage.org/wiki/Phrasebooks</a></p>
+<hr>
+<b>
+<div align=""center"">
+    The creation, maintenance and continued development of this project is made possible
+    <br>
+    thanks to our <a href=""http://patreon.com/darigovresearch"">Patreon</a> and <a href=""https://www.darigovresearch.com/donate"">Direct</a> supporters!
+    <br>
+    Consider joining them if you think this project has earned it!
+</div>
+</b>"
 dl id=""mwDQ""><dd id=""mwDg""><i id=""mwDw"">The following phrasebook deals with Modern Standard Arabic. See the <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Egyptian_Arabic_phrasebook"" title=""Egyptian Arabic phrasebook"" id=""mwEA"">Egyptian Arabic phrasebook</a>, <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Jordanian_Arabic_phrasebook"" title=""Jordanian Arabic phrasebook"" id=""mwEQ"">Jordanian Arabic phrasebook</a>, <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Moroccan_Arabic_phrasebook"" title=""Moroccan Arabic phrasebook"" id=""mwEg"">Moroccan Arabic phrasebook</a>, <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Lebanese_Arabic_phrasebook"" title=""Lebanese Arabic phrasebook"" id=""mwEw"">Lebanese Arabic phrasebook</a>, or <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Tunisian_Arabic_phrasebook"" title=""Tunisian Arabic phrasebook"" id=""mwFA"">Tunisian Arabic phrasebook</a> for Arabic dialects relating to those countries and regions.</i></dd></dl>
 
 <p id=""mwFQ""><b id=""mwFg"">Arabic</b> (<span lang=""ar"" about=""#mwt5"" typeof=""mw:Transclusion"" id=""mwFw"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""Lang"",""href"":""./Template:Lang""},""params"":{""1"":{""wt"":""ar""},""2"":{""wt"":""العَرَبِيَّة""}},""i"":0}}]}'>العَرَبِيَّة</span>‎ <span lang=""ar-Latn"" about=""#mwt6"" typeof=""mw:Transclusion"" id=""mwGA"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""Lang"",""href"":""./Template:Lang""},""params"":{""1"":{""wt"":""ar-Latn""},""2"":{""wt"":""&apos;&apos;al-ʿarabiyyah&apos;&apos;""}},""i"":0}}]}'><i>al-ʿarabiyyah</i></span>) is a group of Semitic dialects spoken by more than 420 million people, mainly in <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/North_Africa"" title=""North Africa"" id=""mwGQ"">North Africa</a> and the <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Middle_East"" title=""Middle East"" id=""mwGg"">Middle East</a>. Modern Standard Arabic (MSA), known in Arabic as <i id=""mwGw"">al-Fusha</i> (<span lang=""ar"" about=""#mwt7"" typeof=""mw:Transclusion"" id=""mwHA"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""Lang"",""href"":""./Template:Lang""},""params"":{""1"":{""wt"":""ar""},""2"":{""wt"":""الْفُصْحَى""}},""i"":0}}]}'>الْفُصْحَى</span>), is the official form of the language throughout the Arab world, and is very similar to Classical Arabic, the language of the Qur'an and the liturgical language for 1.6 billion <a rel=""mw:WikiLink"" href=""//en.wikivoyage.org/wiki/Islam"" title=""Islam"" id=""mwHQ"">Muslims</a> around the world. Arabic has also strongly influenced many languages, including unrelated ones, throughout the Islamic world.</p>
