@@ -1,477 +1,477 @@
-<b id="mwBg">Tamil</b> (தமிழ் tamiḻ) is the language closest to Proto-Dravidian among the Dravidian language family. Spoken predominantly by Tamils in India, Sri Lanka, Malaysia, and Singapore, it has smaller communities of speakers in many other countries. As of 1996, it was the eighteenth most spoken language, with over 74 million speakers worldwide. It is one of the official languages of <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/India" title="India" id="mwBw">India</a>, <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Singapore" title="Singapore" id="mwCA">Singapore</a> and <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Sri_Lanka" title="Sri Lanka" id="mwCQ">Sri Lanka</a>.</p>
-<figure class="mw-default-size" typeof="mw:File/Thumb" id="mwCg"><a href="https://en.wikivoyage.org/wiki/File:Idioma_tamil.png" class="mw-file-description" id="mwCw"><img resource="https://en.wikivoyage.org/wiki/File:Idioma_tamil.png" src="//thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Idioma_tamil.png/250px-Idioma_tamil.png?utm_source=en.wikivoyage.org&amp;utm_campaign=parser&amp;utm_content=thumbnail" decoding="async" loading="lazy" srcset="//upload.wikimedia.org/wikipedia/commons/3/31/Idioma_tamil.png?utm_source=en.wikivoyage.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x" data-file-width="399" data-file-height="344" data-file-type="bitmap" height="216" width="250" class="mw-file-element" id="mwDA"/></a><figcaption id="mwDQ">Distribution of Tamil speakers (Majority language in dark blue, minority language in light blue).</figcaption></figure>
-<p id="mwDg">Tamil is one of the longest surviving classical languages in the world. It has been described as "the only language of contemporary India which is recognizably continuous with a classical past" and having "one of the richest literatures in the world". Tamil literature has existed for over 2000 years. The earliest epigraphic records found on rock edicts and hero stones date from around the 3rd century BCE. The earliest period of Tamil literature, Sangam literature, is dated from ca. 300 BCE – 300 CE. Tamil language inscriptions written c. 1st century BCE and 2nd century CE have been discovered in Egypt, Sri Lanka and Thailand. The two earliest manuscripts from India, to be acknowledged and registered by UNESCO Memory of the World register in 1997 and 2005 were in Tamil. More than 55% of the epigraphical inscriptions (about 55,000) found by the Archaeological Survey of India are in the Tamil language. According to a 2001 survey, there were 1,863 newspapers published in Tamil, of which 353 were dailies. It has the oldest extant literature amongst other Dravidian languages. The variety and quality of classical Tamil literature has led to its being described as "one of the great classical traditions and literatures of the world."</p>
+<b id=""mwBg"">Tamil</b> (தமிழ் tamiḻ) is the language closest to Proto-Dravidian among the Dravidian language family. Spoken predominantly by Tamils in India, Sri Lanka, Malaysia, and Singapore, it has smaller communities of speakers in many other countries. As of 1996, it was the eighteenth most spoken language, with over 74 million speakers worldwide. It is one of the official languages of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/India"" title=""India"" id=""mwBw"">India</a>, <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Singapore"" title=""Singapore"" id=""mwCA"">Singapore</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Sri_Lanka"" title=""Sri Lanka"" id=""mwCQ"">Sri Lanka</a>.</p>
+<figure class=""mw-default-size"" typeof=""mw:File/Thumb"" id=""mwCg""><a href=""https://en.wikivoyage.org/wiki/File:Idioma_tamil.png"" class=""mw-file-description"" id=""mwCw""><img resource=""https://en.wikivoyage.org/wiki/File:Idioma_tamil.png"" src=""//thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Idioma_tamil.png/250px-Idioma_tamil.png?utm_source=en.wikivoyage.org&amp;utm_campaign=parser&amp;utm_content=thumbnail"" decoding=""async"" loading=""lazy"" srcset=""//upload.wikimedia.org/wikipedia/commons/3/31/Idioma_tamil.png?utm_source=en.wikivoyage.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x"" data-file-width=""399"" data-file-height=""344"" data-file-type=""bitmap"" height=""216"" width=""250"" class=""mw-file-element"" id=""mwDA""/></a><figcaption id=""mwDQ"">Distribution of Tamil speakers (Majority language in dark blue, minority language in light blue).</figcaption></figure>
+<p id=""mwDg"">Tamil is one of the longest surviving classical languages in the world. It has been described as ""the only language of contemporary India which is recognizably continuous with a classical past"" and having ""one of the richest literatures in the world"". Tamil literature has existed for over 2000 years. The earliest epigraphic records found on rock edicts and hero stones date from around the 3rd century BCE. The earliest period of Tamil literature, Sangam literature, is dated from ca. 300 BCE – 300 CE. Tamil language inscriptions written c. 1st century BCE and 2nd century CE have been discovered in Egypt, Sri Lanka and Thailand. The two earliest manuscripts from India, to be acknowledged and registered by UNESCO Memory of the World register in 1997 and 2005 were in Tamil. More than 55% of the epigraphical inscriptions (about 55,000) found by the Archaeological Survey of India are in the Tamil language. According to a 2001 survey, there were 1,863 newspapers published in Tamil, of which 353 were dailies. It has the oldest extant literature amongst other Dravidian languages. The variety and quality of classical Tamil literature has led to its being described as ""one of the great classical traditions and literatures of the world.""</p>
 
-<p id="mwDw">Tamil is spoken in many different dialects throughout Tamil Nadu and the Tamil-speaking parts of Sri Lanka. The dialect spoken in <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Thanjavur" title="Thanjavur" id="mwEA">Thanjavur</a> is generally regarded as the prestige dialect.</p>
+<p id=""mwDw"">Tamil is spoken in many different dialects throughout Tamil Nadu and the Tamil-speaking parts of Sri Lanka. The dialect spoken in <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Thanjavur"" title=""Thanjavur"" id=""mwEA"">Thanjavur</a> is generally regarded as the prestige dialect.</p>
 
-<p id="mwEQ">Tamil is closely related to <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Malayalam_phrasebook" title="Malayalam phrasebook" id="mwEg">Malayalam</a>, and more distantly related to <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Kannada_phrasebook" title="Kannada phrasebook" id="mwEw">Kannada</a> and <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Telugu_phrasebook" title="Telugu phrasebook" id="mwFA">Telugu</a>. It is not related to the languages spoken in northern India, but like other Indian languages has been heavily influenced by <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Sanskrit_phrasebook" title="Sanskrit phrasebook" id="mwFQ">Sanskrit</a>.</p>
+<p id=""mwEQ"">Tamil is closely related to <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Malayalam_phrasebook"" title=""Malayalam phrasebook"" id=""mwEg"">Malayalam</a>, and more distantly related to <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Kannada_phrasebook"" title=""Kannada phrasebook"" id=""mwEw"">Kannada</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Telugu_phrasebook"" title=""Telugu phrasebook"" id=""mwFA"">Telugu</a>. It is not related to the languages spoken in northern India, but like other Indian languages has been heavily influenced by <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Sanskrit_phrasebook"" title=""Sanskrit phrasebook"" id=""mwFQ"">Sanskrit</a>.</p>
 
-<meta property="mw:PageProp/toc" id="mwFg" data-mw='{"autoGenerated":true}'/></section><section data-mw-section-id="1" id="mwFw" aria-labelledby="Pronunciation_guide"><div class="mw-heading mw-heading2"><h2 id="Pronunciation_guide">Pronunciation guide</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=1" title="Edit section: Pronunciation guide"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<p id="mwGA">Tamil is written using its own script. Like other Indic scripts, the Tamil script is an <b id="mwGQ">abugida</b>, meaning that each letter represents a consonant, and vowels are indicated by modifications to the consonant letter or lack thereof.</p>
+<meta property=""mw:PageProp/toc"" id=""mwFg"" data-mw='{""autoGenerated"":true}'/></section><section data-mw-section-id=""1"" id=""mwFw"" aria-labelledby=""Pronunciation_guide""><div class=""mw-heading mw-heading2""><h2 id=""Pronunciation_guide"">Pronunciation guide</h2><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=1"" title=""Edit section: Pronunciation guide""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<p id=""mwGA"">Tamil is written using its own script. Like other Indic scripts, the Tamil script is an <b id=""mwGQ"">abugida</b>, meaning that each letter represents a consonant, and vowels are indicated by modifications to the consonant letter or lack thereof.</p>
 
-<section data-mw-section-id="2" id="mwGg" aria-labelledby="Vowels"><div class="mw-heading mw-heading3"><h3 id="Vowels">Vowels</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=2" title="Edit section: Vowels"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwGw"><dt id="mwHA">அ</dt><dd id="mwHQ">like "a" in "about"</dd>
-<dt id="mwHg">ஆ ா</dt><dd id="mwHw">like "a" in "father"</dd>
-<dt id="mwIA">இ	◌ி</dt><dd id="mwIQ">like "i" in "pin"</dd>
-<dt id="mwIg">ஈ ீ</dt><dd id="mwIw">like "ee" in "feet"</dd>
-<dt id="mwJA">உ ு</dt><dd id="mwJQ">like "u" in "push"</dd>
-<dt id="mwJg">ஊ ூ</dt><dd id="mwJw">like "oo" in "moon"</dd>
-<dt id="mwKA">எ ெ</dt><dd id="mwKQ">like "e" in "bed"</dd>
-<dt id="mwKg">ஏ ே</dt><dd id="mwKw">longer "e"</dd>
-<dt id="mwLA">ஐ ை</dt><dd id="mwLQ">like "y" in "type"</dd>
-<dt id="mwLg">ஒ ொ</dt><dd id="mwLw">like "o" in "hope"</dd>
-<dt id="mwMA">ஓ ோ</dt><dd id="mwMQ">longer "o"</dd>
-<dt id="mwMg">ஔ ௌ</dt><dd id="mwMw">like "ow" in "town"</dd></dl>
+<section data-mw-section-id=""2"" id=""mwGg"" aria-labelledby=""Vowels""><div class=""mw-heading mw-heading3""><h3 id=""Vowels"">Vowels</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=2"" title=""Edit section: Vowels""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwGw""><dt id=""mwHA"">அ</dt><dd id=""mwHQ"">like ""a"" in ""about""</dd>
+<dt id=""mwHg"">ஆ ா</dt><dd id=""mwHw"">like ""a"" in ""father""</dd>
+<dt id=""mwIA"">இ	◌ி</dt><dd id=""mwIQ"">like ""i"" in ""pin""</dd>
+<dt id=""mwIg"">ஈ ீ</dt><dd id=""mwIw"">like ""ee"" in ""feet""</dd>
+<dt id=""mwJA"">உ ு</dt><dd id=""mwJQ"">like ""u"" in ""push""</dd>
+<dt id=""mwJg"">ஊ ூ</dt><dd id=""mwJw"">like ""oo"" in ""moon""</dd>
+<dt id=""mwKA"">எ ெ</dt><dd id=""mwKQ"">like ""e"" in ""bed""</dd>
+<dt id=""mwKg"">ஏ ே</dt><dd id=""mwKw"">longer ""e""</dd>
+<dt id=""mwLA"">ஐ ை</dt><dd id=""mwLQ"">like ""y"" in ""type""</dd>
+<dt id=""mwLg"">ஒ ொ</dt><dd id=""mwLw"">like ""o"" in ""hope""</dd>
+<dt id=""mwMA"">ஓ ோ</dt><dd id=""mwMQ"">longer ""o""</dd>
+<dt id=""mwMg"">ஔ ௌ</dt><dd id=""mwMw"">like ""ow"" in ""town""</dd></dl>
 
-</section><section data-mw-section-id="3" id="mwNA" aria-labelledby="Consonants"><div class="mw-heading mw-heading3"><h3 id="Consonants">Consonants</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=3" title="Edit section: Consonants"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<p id="mwNQ">Tamil language has a distinction between <b id="mwNg">dental</b> and <b id="mwNw">retroflex</b> consonants, which is not really found in English. Dental consonants should be pronounced with the tongue tip touching your teeth, while retroflex consonants should be pronounced with the tongue tip curled back. Practice with a native speaker, or just pronounce as usual <span typeof="mw:Entity" id="mwOA">—</span> you'll usually still get the message across.</p>
+</section><section data-mw-section-id=""3"" id=""mwNA"" aria-labelledby=""Consonants""><div class=""mw-heading mw-heading3""><h3 id=""Consonants"">Consonants</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=3"" title=""Edit section: Consonants""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<p id=""mwNQ"">Tamil language has a distinction between <b id=""mwNg"">dental</b> and <b id=""mwNw"">retroflex</b> consonants, which is not really found in English. Dental consonants should be pronounced with the tongue tip touching your teeth, while retroflex consonants should be pronounced with the tongue tip curled back. Practice with a native speaker, or just pronounce as usual <span typeof=""mw:Entity"" id=""mwOA"">—</span> you'll usually still get the message across.</p>
 
-<dl id="mwOQ"><dt id="mwOg">க்</dt>
-<dd id="mwOw">(between vowels) like "g" in "go"</dd>
-<dd id="mwPA">(in double consonants or elsewhere) like "k" in "skip"</dd>
-<dt id="mwPQ">ங்</dt><dd id="mwPg">like "ng" in "sing"</dd>
-<dt id="mwPw">ச்</dt>
-<dd id="mwQA">(between vowels) like "j" in "jump"</dd>
-<dd id="mwQQ">(in double consonants or elsewhere) like "ch" in "chin" or "s" in "sun"</dd>
-<dt id="mwQg">ஜ்</dt><dd id="mwQw">like "j" in "jump"</dd>
-<dt id="mwRA">ஞ்</dt><dd id="mwRQ">like "ny" in "canyon"</dd>
-<dt id="mwRg">ட்</dt>
-<dd id="mwRw">(between vowels) like "d" in "dog" but retroflex</dd>
-<dd id="mwSA">(in double consonants or elsewhere) like "t" in "stick" but retroflex</dd>
-<dt id="mwSQ">ண்</dt><dd id="mwSg">like "n" in "bend" but retroflex</dd>
-<dt id="mwSw">த்</dt>
-<dd id="mwTA">(between vowels) like "d" in "dog" but dental</dd>
-<dd id="mwTQ">(in double consonants or elsewhere) like "t" in "stick" but dental</dd>
-<dt id="mwTg">ந்</dt><dd id="mwTw">like "n" in "rain" but dental</dd>
-<dt id="mwUA">ப்</dt>
-<dd id="mwUQ">(between vowels) like "b" in "bed"</dd>
-<dd id="mwUg">(in double consonants or elsewhere) like "p" in "spin"</dd>
-<dt id="mwUw">ம்</dt><dd id="mwVA">like "m" in "mum"</dd>
-<dt id="mwVQ">ய்</dt><dd id="mwVg">like "y" in "yes"</dd>
-<dt id="mwVw">ர்</dt><dd id="mwWA">like "tt" in American "butter"</dd>
-<dt id="mwWQ">ல்</dt><dd id="mwWg">like "l" in "health"</dd>
-<dt id="mwWw">வ்</dt><dd id="mwXA">like "v" in Spanish "vaca"</dd>
-<dt id="mwXQ">ழ்</dt><dd id="mwXg">quite like "rt" in American "party"</dd>
-<dt id="mwXw">ள்</dt><dd id="mwYA">like "l" in "build" but retroflex</dd>
-<dt id="mwYQ">ற்</dt><dd id="mwYg">like "r" in "row"</dd>
-<dt id="mwYw">ன்</dt><dd id="mwZA">like "n" in "no"</dd>
-<dt id="mwZQ">ஶ்</dt><dd id="mwZg">like "sh" in "shoot"</dd>
-<dt id="mwZw">ஷ்</dt><dd id="mwaA">like "sh" in "shoot" but retroflex</dd>
-<dt id="mwaQ">ஸ்</dt><dd id="mwag">like "s" in "sun"</dd>
-<dt id="mwaw">ஹ்</dt><dd id="mwbA">like "h" in "behind"</dd>
-<dt id="mwbQ">க்ஷ்</dt><dd id="mwbg">like "ksh" in "worksheet"</dd></dl>
+<dl id=""mwOQ""><dt id=""mwOg"">க்</dt>
+<dd id=""mwOw"">(between vowels) like ""g"" in ""go""</dd>
+<dd id=""mwPA"">(in double consonants or elsewhere) like ""k"" in ""skip""</dd>
+<dt id=""mwPQ"">ங்</dt><dd id=""mwPg"">like ""ng"" in ""sing""</dd>
+<dt id=""mwPw"">ச்</dt>
+<dd id=""mwQA"">(between vowels) like ""j"" in ""jump""</dd>
+<dd id=""mwQQ"">(in double consonants or elsewhere) like ""ch"" in ""chin"" or ""s"" in ""sun""</dd>
+<dt id=""mwQg"">ஜ்</dt><dd id=""mwQw"">like ""j"" in ""jump""</dd>
+<dt id=""mwRA"">ஞ்</dt><dd id=""mwRQ"">like ""ny"" in ""canyon""</dd>
+<dt id=""mwRg"">ட்</dt>
+<dd id=""mwRw"">(between vowels) like ""d"" in ""dog"" but retroflex</dd>
+<dd id=""mwSA"">(in double consonants or elsewhere) like ""t"" in ""stick"" but retroflex</dd>
+<dt id=""mwSQ"">ண்</dt><dd id=""mwSg"">like ""n"" in ""bend"" but retroflex</dd>
+<dt id=""mwSw"">த்</dt>
+<dd id=""mwTA"">(between vowels) like ""d"" in ""dog"" but dental</dd>
+<dd id=""mwTQ"">(in double consonants or elsewhere) like ""t"" in ""stick"" but dental</dd>
+<dt id=""mwTg"">ந்</dt><dd id=""mwTw"">like ""n"" in ""rain"" but dental</dd>
+<dt id=""mwUA"">ப்</dt>
+<dd id=""mwUQ"">(between vowels) like ""b"" in ""bed""</dd>
+<dd id=""mwUg"">(in double consonants or elsewhere) like ""p"" in ""spin""</dd>
+<dt id=""mwUw"">ம்</dt><dd id=""mwVA"">like ""m"" in ""mum""</dd>
+<dt id=""mwVQ"">ய்</dt><dd id=""mwVg"">like ""y"" in ""yes""</dd>
+<dt id=""mwVw"">ர்</dt><dd id=""mwWA"">like ""tt"" in American ""butter""</dd>
+<dt id=""mwWQ"">ல்</dt><dd id=""mwWg"">like ""l"" in ""health""</dd>
+<dt id=""mwWw"">வ்</dt><dd id=""mwXA"">like ""v"" in Spanish ""vaca""</dd>
+<dt id=""mwXQ"">ழ்</dt><dd id=""mwXg"">quite like ""rt"" in American ""party""</dd>
+<dt id=""mwXw"">ள்</dt><dd id=""mwYA"">like ""l"" in ""build"" but retroflex</dd>
+<dt id=""mwYQ"">ற்</dt><dd id=""mwYg"">like ""r"" in ""row""</dd>
+<dt id=""mwYw"">ன்</dt><dd id=""mwZA"">like ""n"" in ""no""</dd>
+<dt id=""mwZQ"">ஶ்</dt><dd id=""mwZg"">like ""sh"" in ""shoot""</dd>
+<dt id=""mwZw"">ஷ்</dt><dd id=""mwaA"">like ""sh"" in ""shoot"" but retroflex</dd>
+<dt id=""mwaQ"">ஸ்</dt><dd id=""mwag"">like ""s"" in ""sun""</dd>
+<dt id=""mwaw"">ஹ்</dt><dd id=""mwbA"">like ""h"" in ""behind""</dd>
+<dt id=""mwbQ"">க்ஷ்</dt><dd id=""mwbg"">like ""ksh"" in ""worksheet""</dd></dl>
 
-</section></section><section data-mw-section-id="4" id="mwbw" aria-labelledby="Phrase_list"><div class="mw-heading mw-heading2"><h2 id="Phrase_list">Phrase list</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=4" title="Edit section: Phrase list"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<p id="mwcA">
+</section></section><section data-mw-section-id=""4"" id=""mwbw"" aria-labelledby=""Phrase_list""><div class=""mw-heading mw-heading2""><h2 id=""Phrase_list"">Phrase list</h2><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=4"" title=""Edit section: Phrase list""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<p id=""mwcA"">
 <!-- An overview of phrases can go here. Note that the phrases sections listed below are in a general order of how important they are, and how a traveler would need them. Thus, transportation comes before hotels, which in turn come before restaurants. This ordering is arbitrary but may be helpful. See also [[Wikivoyage:Phrasebook Expedition]] for more details on choosing different phrases. -->
-<br id="mwcQ"/>
-In this phrasebook, plain "t" and "d" indicate retroflex consonants, "th" and "dh" indicate dental consonants and "zh" indicates the pronunciation of ழ். Such transcription is very common in signages. Long versions of "eh" and "oh" are marked with an overline. Otherwise, this phrasebook follows Wikivoyage's <a rel="mw:WikiLink" href="https://en.wikivoyage.org/wiki/Wikivoyage:Pronunciation_guide" title="Wikivoyage:Pronunciation guide" id="mwcg">pseudo-phonetic transcription</a>.</p>
+<br id=""mwcQ""/>
+In this phrasebook, plain ""t"" and ""d"" indicate retroflex consonants, ""th"" and ""dh"" indicate dental consonants and ""zh"" indicates the pronunciation of ழ். Such transcription is very common in signages. Long versions of ""eh"" and ""oh"" are marked with an overline. Otherwise, this phrasebook follows Wikivoyage's <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Wikivoyage:Pronunciation_guide"" title=""Wikivoyage:Pronunciation guide"" id=""mwcg"">pseudo-phonetic transcription</a>.</p>
 
-<section data-mw-section-id="5" id="mwcw" aria-labelledby="Basics"><div class="mw-heading mw-heading3"><h3 id="Basics">Basics</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=5" title="Edit section: Basics"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwdA"><dt id="mwdQ">Hello.</dt><dd id="mwdg">வணக்கம் (<i id="mwdw">vuh-nnuhk-kuhm</i>)</dd>
-<dt id="mweA">Hi.</dt><dd id="mweQ">ஹாய் (<i id="mweg">hahy</i>) (as used in English)</dd>
-<dt id="mwew">How are you?</dt><dd id="mwfA">எப்படி இருக்கீங்க? (<i id="mwfQ">ehp-puh-dih ih-ruk-keeng-guh?</i>)</dd>
-<dt id="mwfg">Fine, thank you.</dt><dd id="mwfw">நல்லா இருக்கின்றேன் (<i id="mwgA">nuhl-lah ih-ruk-kihn-rēhn</i>)</dd>
-<dt id="mwgQ">What is your name?</dt><dd id="mwgg">உங்க பெயர் என்ன? (<i id="mwgw">ung-guh peh-yuh-ru ehn-nuh?</i>)</dd>
-<dt id="mwhA">My name is ______ .</dt><dd id="mwhQ">என் பெயர் ______ (<i id="mwhg">ehn peh-yuh-ru ______</i>)</dd>
-<dt id="mwhw">Nice to meet you.</dt><dd id="mwiA">தங்களை சந்தித்தது  மிக்க மகிழ்ச்சி (<i id="mwiQ">thuhng-guh-luh suhn-thihth-thuh-dhu mihk-kuh muh-gizhch-chih</i>)</dd>
-<dt id="mwig">Please.</dt><dd id="mwiw">தயவு செய்து (<i id="mwjA">thuh-yuh-vu sey-thu</i>)</dd>
-<dt id="mwjQ">Thank you.</dt><dd id="mwjg">நன்றி. (<i id="mwjw">nuhn-drih</i>)</dd>
-<dt id="mwkA">You're welcome.</dt><dd id="mwkQ">நல்வரவு (<i id="mwkg">nuhl-vuh-ruh-vu</i>)</dd>
-<dt id="mwkw">Yes.</dt><dd id="mwlA">ஆமாம் (<i id="mwlQ">ah-mahm</i>)</dd>
-<dt id="mwlg">No.</dt><dd id="mwlw">இல்லை (<i id="mwmA">ihl-ligh</i>)</dd>
-<dt id="mwmQ">Excuse me. (<i id="mwmg">getting attention</i>)</dt><dd id="mwmw">மன்னிக்கவும் (<i id="mwnA">muhn-nihk-kuh-vum</i>)</dd>
-<dt id="mwnQ">Excuse me. (<i id="mwng">begging pardon</i>)</dt><dd id="mwnw">தயவு செய்து (<i id="mwoA">thuh-yuh-vu sey-thu</i>)</dd>
-<dt id="mwoQ">I'm sorry.</dt><dd id="mwog">என்னை மன்னிக்கவும் (<i id="mwow">ehn-nigh muhn-nihk-kuh-vum</i>)</dd>
-<dt id="mwpA">Goodbye.</dt><dd id="mwpQ">போய் வருகிறேன் (<i id="mwpg">pōhy vuh-ruh-gih-rēhn</i>)</dd>
-<dt id="mwpw">Bye.</dt><dd id="mwqA">வரேன் (<i id="mwqQ">vuh-rēhn</i>)</dd>
-<dt id="mwqg">See you tomorrow</dt><dd id="mwqw">நாளை பார்க்கலாம் (<i id="mwrA">nah-ligh pahrk-kuh-lahm</i>)</dd>
-<dt id="mwrQ">I can't speak Tamil [well].</dt><dd id="mwrg">ennaal<span typeof="mw:DisplaySpace" id="mwrw"> </span>?????? Uraiyada Iyalaadhu. (formal)</dd>
-<dd id="mwsA">என்னால்<span typeof="mw:DisplaySpace" id="mwsQ"> </span>?????? உரையாட இயலாது</dd>
-<dd id="mwsg"></dd>
-<dd id="mwsw">enakku<span typeof="mw:DisplaySpace" id="mwtA"> </span>?????? pesa theriyaathu (informal)</dd>
-<dd id="mwtQ">எனக்கு<span typeof="mw:DisplaySpace" id="mwtg"> </span>?????? பேச தெரியாது</dd>
-<dt id="mwtw">Do you speak English?</dt><dd id="mwuA">AangilathiL UraiyaaduveergaLa?</dd>
-<dt id="mwuQ">Is there someone {here/around-here} who speaks English?</dt><dd id="mwug">ingGe evaravathu AangilathiL UraiyaaduveergaLa?</dd>
-<dt id="mwuw">Help!</dt><dd id="mwvA">uthavi veNdum உதவி வேண்டும்.</dd>
-<dt id="mwvQ">Look out!</dt><dd id="mwvg">Sariyaaga paar. சரியாக பார்</dd>
-<dt id="mwvw">Good morning.</dt><dd id="mwwA">kaalai vaNakkam. காலை வணக்கம்</dd>
-<dt id="mwwQ">Good evening.</dt><dd id="mwwg">maalai vaNakkam. மாலை வணக்கம்</dd>
-<dt id="mwww">Good night (<i id="mwxA">to sleep</i>)</dt><dd id="mwxQ">nalliravu</dd>
-<dt id="mwxg">Secret.</dt><dd id="mwxw">Ragasiyam ரகசியம்</dd>
-<dt id="mwyA">I'm looking forward to...</dt><dd id="mwyQ">Naan yethirparthu konde irukirEn நான் எதிர்பார்த்து கொண்டு இருக்கிறேன்</dd>
-<dt id="mwyg">Have a pleasant journey.</dt><dd id="mwyw">Ungal payanam nandraaga amayattum. உங்கள் பயணம் நன்றாக அமையட்டும்</dd>
-<dt id="mwzA">I wish you have a nice day</dt><dd id="mwzQ">Intha Nal Iniyia Nalaga Malarum இந்த நாள் இனிய நாளாக மலரும்</dd>
-<dt id="mwzg">I don't understand. explain clearly / again</dt><dd id="mwzw">Puriyalavillai. thelivaaga KuurungaL/ thirumbavum KuurungaL புரியவில்லை தெளிவாக கூறுங்கள்/திரும்பவும் கூறுங்கள்</dd>
-<dt id="mw0A">Where is the toilet?</dt><dd id="mw0Q">Toilet/Kazhivarai/othukkam  engGe irruku டாய்லெட்/கழிவறை/ஒதுக்கம் எங்கே இர்ருக்கு</dd>
-<dt id="mw0g">what to do now?</dt><dd id="mw0w">ippozhuthu enna seyya இப்போது என்ன செய்ய</dd>
-<dt id="mw1A">Eagerly waiting for your arrival</dt><dd id="mw1Q">Thangalin Varugaiyai Avaludan ethirparkirEn! தங்களின் வருகையை ஆவலுடன் எதிர்ப்பார்க்கிறேன்!</dd></dl>
-<p id="mw1g"><i id="mw1w">At this point, the fake phoneticizations of English are going to stop, and be replaced by ellipses.</i></p>
+<section data-mw-section-id=""5"" id=""mwcw"" aria-labelledby=""Basics""><div class=""mw-heading mw-heading3""><h3 id=""Basics"">Basics</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=5"" title=""Edit section: Basics""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwdA""><dt id=""mwdQ"">Hello.</dt><dd id=""mwdg"">வணக்கம் (<i id=""mwdw"">vuh-nnuhk-kuhm</i>)</dd>
+<dt id=""mweA"">Hi.</dt><dd id=""mweQ"">ஹாய் (<i id=""mweg"">hahy</i>) (as used in English)</dd>
+<dt id=""mwew"">How are you?</dt><dd id=""mwfA"">எப்படி இருக்கீங்க? (<i id=""mwfQ"">ehp-puh-dih ih-ruk-keeng-guh?</i>)</dd>
+<dt id=""mwfg"">Fine, thank you.</dt><dd id=""mwfw"">நல்லா இருக்கின்றேன் (<i id=""mwgA"">nuhl-lah ih-ruk-kihn-rēhn</i>)</dd>
+<dt id=""mwgQ"">What is your name?</dt><dd id=""mwgg"">உங்க பெயர் என்ன? (<i id=""mwgw"">ung-guh peh-yuh-ru ehn-nuh?</i>)</dd>
+<dt id=""mwhA"">My name is ______ .</dt><dd id=""mwhQ"">என் பெயர் ______ (<i id=""mwhg"">ehn peh-yuh-ru ______</i>)</dd>
+<dt id=""mwhw"">Nice to meet you.</dt><dd id=""mwiA"">தங்களை சந்தித்தது  மிக்க மகிழ்ச்சி (<i id=""mwiQ"">thuhng-guh-luh suhn-thihth-thuh-dhu mihk-kuh muh-gizhch-chih</i>)</dd>
+<dt id=""mwig"">Please.</dt><dd id=""mwiw"">தயவு செய்து (<i id=""mwjA"">thuh-yuh-vu sey-thu</i>)</dd>
+<dt id=""mwjQ"">Thank you.</dt><dd id=""mwjg"">நன்றி. (<i id=""mwjw"">nuhn-drih</i>)</dd>
+<dt id=""mwkA"">You're welcome.</dt><dd id=""mwkQ"">நல்வரவு (<i id=""mwkg"">nuhl-vuh-ruh-vu</i>)</dd>
+<dt id=""mwkw"">Yes.</dt><dd id=""mwlA"">ஆமாம் (<i id=""mwlQ"">ah-mahm</i>)</dd>
+<dt id=""mwlg"">No.</dt><dd id=""mwlw"">இல்லை (<i id=""mwmA"">ihl-ligh</i>)</dd>
+<dt id=""mwmQ"">Excuse me. (<i id=""mwmg"">getting attention</i>)</dt><dd id=""mwmw"">மன்னிக்கவும் (<i id=""mwnA"">muhn-nihk-kuh-vum</i>)</dd>
+<dt id=""mwnQ"">Excuse me. (<i id=""mwng"">begging pardon</i>)</dt><dd id=""mwnw"">தயவு செய்து (<i id=""mwoA"">thuh-yuh-vu sey-thu</i>)</dd>
+<dt id=""mwoQ"">I'm sorry.</dt><dd id=""mwog"">என்னை மன்னிக்கவும் (<i id=""mwow"">ehn-nigh muhn-nihk-kuh-vum</i>)</dd>
+<dt id=""mwpA"">Goodbye.</dt><dd id=""mwpQ"">போய் வருகிறேன் (<i id=""mwpg"">pōhy vuh-ruh-gih-rēhn</i>)</dd>
+<dt id=""mwpw"">Bye.</dt><dd id=""mwqA"">வரேன் (<i id=""mwqQ"">vuh-rēhn</i>)</dd>
+<dt id=""mwqg"">See you tomorrow</dt><dd id=""mwqw"">நாளை பார்க்கலாம் (<i id=""mwrA"">nah-ligh pahrk-kuh-lahm</i>)</dd>
+<dt id=""mwrQ"">I can't speak Tamil [well].</dt><dd id=""mwrg"">ennaal<span typeof=""mw:DisplaySpace"" id=""mwrw""> </span>?????? Uraiyada Iyalaadhu. (formal)</dd>
+<dd id=""mwsA"">என்னால்<span typeof=""mw:DisplaySpace"" id=""mwsQ""> </span>?????? உரையாட இயலாது</dd>
+<dd id=""mwsg""></dd>
+<dd id=""mwsw"">enakku<span typeof=""mw:DisplaySpace"" id=""mwtA""> </span>?????? pesa theriyaathu (informal)</dd>
+<dd id=""mwtQ"">எனக்கு<span typeof=""mw:DisplaySpace"" id=""mwtg""> </span>?????? பேச தெரியாது</dd>
+<dt id=""mwtw"">Do you speak English?</dt><dd id=""mwuA"">AangilathiL UraiyaaduveergaLa?</dd>
+<dt id=""mwuQ"">Is there someone {here/around-here} who speaks English?</dt><dd id=""mwug"">ingGe evaravathu AangilathiL UraiyaaduveergaLa?</dd>
+<dt id=""mwuw"">Help!</dt><dd id=""mwvA"">uthavi veNdum உதவி வேண்டும்.</dd>
+<dt id=""mwvQ"">Look out!</dt><dd id=""mwvg"">Sariyaaga paar. சரியாக பார்</dd>
+<dt id=""mwvw"">Good morning.</dt><dd id=""mwwA"">kaalai vaNakkam. காலை வணக்கம்</dd>
+<dt id=""mwwQ"">Good evening.</dt><dd id=""mwwg"">maalai vaNakkam. மாலை வணக்கம்</dd>
+<dt id=""mwww"">Good night (<i id=""mwxA"">to sleep</i>)</dt><dd id=""mwxQ"">nalliravu</dd>
+<dt id=""mwxg"">Secret.</dt><dd id=""mwxw"">Ragasiyam ரகசியம்</dd>
+<dt id=""mwyA"">I'm looking forward to...</dt><dd id=""mwyQ"">Naan yethirparthu konde irukirEn நான் எதிர்பார்த்து கொண்டு இருக்கிறேன்</dd>
+<dt id=""mwyg"">Have a pleasant journey.</dt><dd id=""mwyw"">Ungal payanam nandraaga amayattum. உங்கள் பயணம் நன்றாக அமையட்டும்</dd>
+<dt id=""mwzA"">I wish you have a nice day</dt><dd id=""mwzQ"">Intha Nal Iniyia Nalaga Malarum இந்த நாள் இனிய நாளாக மலரும்</dd>
+<dt id=""mwzg"">I don't understand. explain clearly / again</dt><dd id=""mwzw"">Puriyalavillai. thelivaaga KuurungaL/ thirumbavum KuurungaL புரியவில்லை தெளிவாக கூறுங்கள்/திரும்பவும் கூறுங்கள்</dd>
+<dt id=""mw0A"">Where is the toilet?</dt><dd id=""mw0Q"">Toilet/Kazhivarai/othukkam  engGe irruku டாய்லெட்/கழிவறை/ஒதுக்கம் எங்கே இர்ருக்கு</dd>
+<dt id=""mw0g"">what to do now?</dt><dd id=""mw0w"">ippozhuthu enna seyya இப்போது என்ன செய்ய</dd>
+<dt id=""mw1A"">Eagerly waiting for your arrival</dt><dd id=""mw1Q"">Thangalin Varugaiyai Avaludan ethirparkirEn! தங்களின் வருகையை ஆவலுடன் எதிர்ப்பார்க்கிறேன்!</dd></dl>
+<p id=""mw1g""><i id=""mw1w"">At this point, the fake phoneticizations of English are going to stop, and be replaced by ellipses.</i></p>
 
-</section><section data-mw-section-id="6" id="mw2A" aria-labelledby="Problems"><div class="mw-heading mw-heading3"><h3 id="Problems">Problems</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=6" title="Edit section: Problems"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mw2Q"><dt id="mw2g">Leave me alone.</dt><dd id="mw2w">ennai thaniyaaga vidungaL.</dd>
-<dt id="mw3A">Don't touch me!</dt><dd id="mw3Q">ennai thodaathe;(informal) ennai thodaatheergaL (Formal)</dd>
-<dt id="mw3g">I'll call the Police.</dt><dd id="mw3w">Kavalthuraiyai azhaipEn</dd>
-<dt id="mw4A">I need your help.</dt><dd id="mw4Q">ungGaL udhavi vEndum. (formal)<span typeof="mw:DisplaySpace" id="mw4g"> </span>; ungGaLudaiya Udhavi vEndum -(Informal)</dd>
-<dt id="mw4w">It's an emergency.</dt><dd id="mw5A">migavum nerukadiyana nilai</dd>
-<dt id="mw5Q">I don't know where I am</dt><dd id="mw5g">naan engee erukiren endru theriyalavillai ( equal to I'm lost)</dd>
-<dt id="mw5w">I lost my <i id="mw6A">bag</i>.</dt><dd id="mw6Q">en paiyai ThulaithuvittEn</dd>
-<dt id="mw6g">I missed my "Bag"</dt><dd id="mw6w">En pai Thulainthuvittathu.</dd>
-<dt id="mw7A">I lost my wallet.</dt><dd id="mw7Q">en Pana Paiyai ThulaithuvittEn.</dd>
-<dt id="mw7g">I'm sick.</dt><dd id="mw7w">en odambu sariyaga illai.</dd>
-<dt id="mw8A">I've been injured.</dt><dd id="mw8Q">enakku kaayam ErpattuLLathu.</dd>
-<dt id="mw8g">I need a doctor.</dt><dd id="mw8w">enakku oru Maruthuvar vEndum</dd>
-<dt id="mw9A">Can I use your phone?</dt><dd id="mw9Q">ungaL Kaipeesiyai naan PayanpaduthikoLLaLaama?</dd></dl>
-<p id="mw9g"><b id="mw9w">Eagerly waiting</b></p>
+</section><section data-mw-section-id=""6"" id=""mw2A"" aria-labelledby=""Problems""><div class=""mw-heading mw-heading3""><h3 id=""Problems"">Problems</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=6"" title=""Edit section: Problems""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mw2Q""><dt id=""mw2g"">Leave me alone.</dt><dd id=""mw2w"">ennai thaniyaaga vidungaL.</dd>
+<dt id=""mw3A"">Don't touch me!</dt><dd id=""mw3Q"">ennai thodaathe;(informal) ennai thodaatheergaL (Formal)</dd>
+<dt id=""mw3g"">I'll call the Police.</dt><dd id=""mw3w"">Kavalthuraiyai azhaipEn</dd>
+<dt id=""mw4A"">I need your help.</dt><dd id=""mw4Q"">ungGaL udhavi vEndum. (formal)<span typeof=""mw:DisplaySpace"" id=""mw4g""> </span>; ungGaLudaiya Udhavi vEndum -(Informal)</dd>
+<dt id=""mw4w"">It's an emergency.</dt><dd id=""mw5A"">migavum nerukadiyana nilai</dd>
+<dt id=""mw5Q"">I don't know where I am</dt><dd id=""mw5g"">naan engee erukiren endru theriyalavillai ( equal to I'm lost)</dd>
+<dt id=""mw5w"">I lost my <i id=""mw6A"">bag</i>.</dt><dd id=""mw6Q"">en paiyai ThulaithuvittEn</dd>
+<dt id=""mw6g"">I missed my ""Bag""</dt><dd id=""mw6w"">En pai Thulainthuvittathu.</dd>
+<dt id=""mw7A"">I lost my wallet.</dt><dd id=""mw7Q"">en Pana Paiyai ThulaithuvittEn.</dd>
+<dt id=""mw7g"">I'm sick.</dt><dd id=""mw7w"">en odambu sariyaga illai.</dd>
+<dt id=""mw8A"">I've been injured.</dt><dd id=""mw8Q"">enakku kaayam ErpattuLLathu.</dd>
+<dt id=""mw8g"">I need a doctor.</dt><dd id=""mw8w"">enakku oru Maruthuvar vEndum</dd>
+<dt id=""mw9A"">Can I use your phone?</dt><dd id=""mw9Q"">ungaL Kaipeesiyai naan PayanpaduthikoLLaLaama?</dd></dl>
+<p id=""mw9g""><b id=""mw9w"">Eagerly waiting</b></p>
 
-<p id="mw-A">Kaaththirukkiren</p>
+<p id=""mw-A"">Kaaththirukkiren</p>
 
-</section><section data-mw-section-id="7" id="mw-Q" aria-labelledby="Numbers"><div class="mw-heading mw-heading3"><h3 id="Numbers">Numbers</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=7" title="Edit section: Numbers"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""7"" id=""mw-Q"" aria-labelledby=""Numbers""><div class=""mw-heading mw-heading3""><h3 id=""Numbers"">Numbers</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=7"" title=""Edit section: Numbers""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mw-g"><dt id="mw-w">1</dt><dd id="mw_A">one ஒன்று (<i id="mw_Q">ondru</i>)</dd>
-<dt id="mw_g">2</dt><dd id="mw_w">two இரண்டு  (<i id="mwAQA">irendu</i>)</dd>
-<dt id="mwAQE">3</dt><dd id="mwAQI">three மூன்று (<i id="mwAQM">moondru</i>)</dd>
-<dt id="mwAQQ">4</dt><dd id="mwAQU">four (<i id="mwAQY">naangu</i>)</dd>
-<dt id="mwAQc">5</dt><dd id="mwAQg">five (<i id="mwAQk">ainthu</i>)</dd>
-<dt id="mwAQo">6</dt><dd id="mwAQs">six (<i id="mwAQw">aaru</i>)</dd>
-<dt id="mwAQ0">7</dt><dd id="mwAQ4">seven (<i id="mwAQ8">yEzhu</i>)</dd>
-<dt id="mwARA">8</dt><dd id="mwARE">eight (<i id="mwARI">yettu</i>)</dd>
-<dt id="mwARM">9</dt><dd id="mwARQ">nine (<i id="mwARU">onbathu</i>)</dd>
-<dt id="mwARY">10</dt><dd id="mwARc">ten (<i id="mwARg">pathu</i>)</dd>
-<dt id="mwARk">11</dt><dd id="mwARo">eleven (<i id="mwARs">pathinondru</i>)</dd>
-<dt id="mwARw">12</dt><dd id="mwAR0">twelve (<i id="mwAR4">pannirendu</i>)</dd>
-<dt id="mwAR8">13</dt><dd id="mwASA">thirteen (<i id="mwASE">pathimoondru</i>)</dd>
-<dt id="mwASI">14</dt><dd id="mwASM">fourteen (<i id="mwASQ">pathinaangu</i>)</dd>
-<dt id="mwASU">15</dt><dd id="mwASY">fifteen (<i id="mwASc">pathinainthuu</i>)</dd>
-<dt id="mwASg">16</dt><dd id="mwASk">sixteen (<i id="mwASo">pathinaaru</i>)</dd>
-<dt id="mwASs">17</dt><dd id="mwASw">seventeen (<i id="mwAS0">pathinEzhu</i>)</dd>
-<dt id="mwAS4">18</dt><dd id="mwAS8">eighteen (<i id="mwATA">pathinettu</i>)</dd>
-<dt id="mwATE">19</dt><dd id="mwATI">nineteen (<i id="mwATM">patthonbathu</i>)</dd>
-<dt id="mwATQ">20</dt><dd id="mwATU">twenty (<i id="mwATY">irupathu</i>)</dd>
-<dt id="mwATc">21</dt><dd id="mwATg">twenty one (<i id="mwATk">irupatthu onnu</i>)</dd>
-<dt id="mwATo">22</dt><dd id="mwATs">twenty two (<i id="mwATw">irupatthu rendu</i>)</dd>
-<dt id="mwAT0">23</dt><dd id="mwAT4">twenty three (<i id="mwAT8">irupatthu moonu</i>)</dd>
-<dt id="mwAUA">30</dt><dd id="mwAUE">thirty (<i id="mwAUI">mup-ppathu</i>)</dd>
-<dt id="mwAUM">40</dt><dd id="mwAUQ">forty (<i id="mwAUU">naar-pathu</i>)</dd>
-<dt id="mwAUY">50</dt><dd id="mwAUc">fifty (<i id="mwAUg">iam-pathu</i>)</dd>
-<dt id="mwAUk">60</dt><dd id="mwAUo">sixty (<i id="mwAUs">aru-pathu</i>)</dd>
-<dt id="mwAUw">70</dt><dd id="mwAU0">seventy (<i id="mwAU4">ezhu-pathu</i>)</dd>
-<dt id="mwAU8">80</dt><dd id="mwAVA">eighty (<i id="mwAVE">en-pathu</i>)</dd>
-<dt id="mwAVI">90</dt><dd id="mwAVM">ninety (<i id="mwAVQ">thonnooru</i>)</dd>
-<dt id="mwAVU">100</dt><dd id="mwAVY">one hundred (<i id="mwAVc">nooru</i>)</dd>
-<dt id="mwAVg">200</dt><dd id="mwAVk">two hundred (<i id="mwAVo">iru nooru</i>)</dd>
-<dt id="mwAVs">300</dt><dd id="mwAVw">three hundred (<i id="mwAV0">mun nooru</i>)</dd>
-<dt id="mwAV4">1000</dt><dd id="mwAV8">one thousand (<i id="mwAWA">aayiram</i>)</dd>
-<dt id="mwAWE">2000</dt><dd id="mwAWI">two thousand (<i id="mwAWM">rendaayiram</i>)</dd>
-<dt id="mwAWQ">100,000</dt><dd id="mwAWU">hundred thousand (latcham) {Indian system}</dd>
-<dt id="mwAWY">1,000,000</dt><dd id="mwAWc">one million (<i id="mwAWg">pathu latcham</i>)</dd>
-<dt id="mwAWk">10,000,000</dt><dd id="mwAWo">ten million (<i id="mwAWs">oru kOdi</i>) {Indian system}</dd>
-<dt id="mwAWw">1,000,000,000</dt><dd id="mwAW0">one billion (<i id="mwAW4">Nigarputham</i>)</dd>
-<dt id="mwAW8">1,000,000,000,000</dt><dd id="mwAXA">one trillion (<i id="mwAXE">Karpam</i>)</dd>
-<dt id="mwAXI">number _____ (<i id="mwAXM">train, bus, etc.</i>)</dt><dd id="mwAXQ">number _____ (<i id="mwAXU">En</i>)</dd>
-<dt id="mwAXY">half</dt><dd id="mwAXc">half (<i id="mwAXg">arai</i>)</dd>
-<dt id="mwAXk">less</dt><dd id="mwAXo">less (<i id="mwAXs">kuraivu/ kuraivaaga</i>)</dd>
-<dt id="mwAXw">more</dt><dd id="mwAX0">more (<i id="mwAX4">athigam</i>)</dd></dl>
+<dl id=""mw-g""><dt id=""mw-w"">1</dt><dd id=""mw_A"">one ஒன்று (<i id=""mw_Q"">ondru</i>)</dd>
+<dt id=""mw_g"">2</dt><dd id=""mw_w"">two இரண்டு  (<i id=""mwAQA"">irendu</i>)</dd>
+<dt id=""mwAQE"">3</dt><dd id=""mwAQI"">three மூன்று (<i id=""mwAQM"">moondru</i>)</dd>
+<dt id=""mwAQQ"">4</dt><dd id=""mwAQU"">four (<i id=""mwAQY"">naangu</i>)</dd>
+<dt id=""mwAQc"">5</dt><dd id=""mwAQg"">five (<i id=""mwAQk"">ainthu</i>)</dd>
+<dt id=""mwAQo"">6</dt><dd id=""mwAQs"">six (<i id=""mwAQw"">aaru</i>)</dd>
+<dt id=""mwAQ0"">7</dt><dd id=""mwAQ4"">seven (<i id=""mwAQ8"">yEzhu</i>)</dd>
+<dt id=""mwARA"">8</dt><dd id=""mwARE"">eight (<i id=""mwARI"">yettu</i>)</dd>
+<dt id=""mwARM"">9</dt><dd id=""mwARQ"">nine (<i id=""mwARU"">onbathu</i>)</dd>
+<dt id=""mwARY"">10</dt><dd id=""mwARc"">ten (<i id=""mwARg"">pathu</i>)</dd>
+<dt id=""mwARk"">11</dt><dd id=""mwARo"">eleven (<i id=""mwARs"">pathinondru</i>)</dd>
+<dt id=""mwARw"">12</dt><dd id=""mwAR0"">twelve (<i id=""mwAR4"">pannirendu</i>)</dd>
+<dt id=""mwAR8"">13</dt><dd id=""mwASA"">thirteen (<i id=""mwASE"">pathimoondru</i>)</dd>
+<dt id=""mwASI"">14</dt><dd id=""mwASM"">fourteen (<i id=""mwASQ"">pathinaangu</i>)</dd>
+<dt id=""mwASU"">15</dt><dd id=""mwASY"">fifteen (<i id=""mwASc"">pathinainthuu</i>)</dd>
+<dt id=""mwASg"">16</dt><dd id=""mwASk"">sixteen (<i id=""mwASo"">pathinaaru</i>)</dd>
+<dt id=""mwASs"">17</dt><dd id=""mwASw"">seventeen (<i id=""mwAS0"">pathinEzhu</i>)</dd>
+<dt id=""mwAS4"">18</dt><dd id=""mwAS8"">eighteen (<i id=""mwATA"">pathinettu</i>)</dd>
+<dt id=""mwATE"">19</dt><dd id=""mwATI"">nineteen (<i id=""mwATM"">patthonbathu</i>)</dd>
+<dt id=""mwATQ"">20</dt><dd id=""mwATU"">twenty (<i id=""mwATY"">irupathu</i>)</dd>
+<dt id=""mwATc"">21</dt><dd id=""mwATg"">twenty one (<i id=""mwATk"">irupatthu onnu</i>)</dd>
+<dt id=""mwATo"">22</dt><dd id=""mwATs"">twenty two (<i id=""mwATw"">irupatthu rendu</i>)</dd>
+<dt id=""mwAT0"">23</dt><dd id=""mwAT4"">twenty three (<i id=""mwAT8"">irupatthu moonu</i>)</dd>
+<dt id=""mwAUA"">30</dt><dd id=""mwAUE"">thirty (<i id=""mwAUI"">mup-ppathu</i>)</dd>
+<dt id=""mwAUM"">40</dt><dd id=""mwAUQ"">forty (<i id=""mwAUU"">naar-pathu</i>)</dd>
+<dt id=""mwAUY"">50</dt><dd id=""mwAUc"">fifty (<i id=""mwAUg"">iam-pathu</i>)</dd>
+<dt id=""mwAUk"">60</dt><dd id=""mwAUo"">sixty (<i id=""mwAUs"">aru-pathu</i>)</dd>
+<dt id=""mwAUw"">70</dt><dd id=""mwAU0"">seventy (<i id=""mwAU4"">ezhu-pathu</i>)</dd>
+<dt id=""mwAU8"">80</dt><dd id=""mwAVA"">eighty (<i id=""mwAVE"">en-pathu</i>)</dd>
+<dt id=""mwAVI"">90</dt><dd id=""mwAVM"">ninety (<i id=""mwAVQ"">thonnooru</i>)</dd>
+<dt id=""mwAVU"">100</dt><dd id=""mwAVY"">one hundred (<i id=""mwAVc"">nooru</i>)</dd>
+<dt id=""mwAVg"">200</dt><dd id=""mwAVk"">two hundred (<i id=""mwAVo"">iru nooru</i>)</dd>
+<dt id=""mwAVs"">300</dt><dd id=""mwAVw"">three hundred (<i id=""mwAV0"">mun nooru</i>)</dd>
+<dt id=""mwAV4"">1000</dt><dd id=""mwAV8"">one thousand (<i id=""mwAWA"">aayiram</i>)</dd>
+<dt id=""mwAWE"">2000</dt><dd id=""mwAWI"">two thousand (<i id=""mwAWM"">rendaayiram</i>)</dd>
+<dt id=""mwAWQ"">100,000</dt><dd id=""mwAWU"">hundred thousand (latcham) {Indian system}</dd>
+<dt id=""mwAWY"">1,000,000</dt><dd id=""mwAWc"">one million (<i id=""mwAWg"">pathu latcham</i>)</dd>
+<dt id=""mwAWk"">10,000,000</dt><dd id=""mwAWo"">ten million (<i id=""mwAWs"">oru kOdi</i>) {Indian system}</dd>
+<dt id=""mwAWw"">1,000,000,000</dt><dd id=""mwAW0"">one billion (<i id=""mwAW4"">Nigarputham</i>)</dd>
+<dt id=""mwAW8"">1,000,000,000,000</dt><dd id=""mwAXA"">one trillion (<i id=""mwAXE"">Karpam</i>)</dd>
+<dt id=""mwAXI"">number _____ (<i id=""mwAXM"">train, bus, etc.</i>)</dt><dd id=""mwAXQ"">number _____ (<i id=""mwAXU"">En</i>)</dd>
+<dt id=""mwAXY"">half</dt><dd id=""mwAXc"">half (<i id=""mwAXg"">arai</i>)</dd>
+<dt id=""mwAXk"">less</dt><dd id=""mwAXo"">less (<i id=""mwAXs"">kuraivu/ kuraivaaga</i>)</dd>
+<dt id=""mwAXw"">more</dt><dd id=""mwAX0"">more (<i id=""mwAX4"">athigam</i>)</dd></dl>
 
-</section><section data-mw-section-id="8" id="mwAX8" aria-labelledby="Time"><div class="mw-heading mw-heading3"><h3 id="Time">Time</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=8" title="Edit section: Time"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""8"" id=""mwAX8"" aria-labelledby=""Time""><div class=""mw-heading mw-heading3""><h3 id=""Time"">Time</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=8"" title=""Edit section: Time""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAYA"><dt id="mwAYE">now</dt><dd id="mwAYI">ippO(<i id="mwAYM">...</i>)</dd>
-<dt id="mwAYQ">later</dt><dd id="mwAYU">appuram(<i id="mwAYY">...</i>)</dd>
-<dt id="mwAYc">before</dt><dd id="mwAYg">munpu/munnaadi(<i id="mwAYk">...</i>)</dd>
-<dt id="mwAYo">after</dt><dd id="mwAYs">kazhichu/pinnaadi(<i id="mwAYw">...</i>)</dd>
-<dt id="mwAY0">morning</dt><dd id="mwAY4">kaalai(<i id="mwAY8">...</i>)</dd>
-<dt id="mwAZA">afternoon</dt><dd id="mwAZE">mathiyam / mathiyaanam(<i id="mwAZI">...</i>)</dd>
-<dt id="mwAZM">evening</dt><dd id="mwAZQ">malai / saayingkalam(<i id="mwAZU">...</i>)</dd>
-<dt id="mwAZY">night</dt><dd id="mwAZc">iravu / raatthiri(<i id="mwAZg">...</i>)</dd></dl>
+<dl id=""mwAYA""><dt id=""mwAYE"">now</dt><dd id=""mwAYI"">ippO(<i id=""mwAYM"">...</i>)</dd>
+<dt id=""mwAYQ"">later</dt><dd id=""mwAYU"">appuram(<i id=""mwAYY"">...</i>)</dd>
+<dt id=""mwAYc"">before</dt><dd id=""mwAYg"">munpu/munnaadi(<i id=""mwAYk"">...</i>)</dd>
+<dt id=""mwAYo"">after</dt><dd id=""mwAYs"">kazhichu/pinnaadi(<i id=""mwAYw"">...</i>)</dd>
+<dt id=""mwAY0"">morning</dt><dd id=""mwAY4"">kaalai(<i id=""mwAY8"">...</i>)</dd>
+<dt id=""mwAZA"">afternoon</dt><dd id=""mwAZE"">mathiyam / mathiyaanam(<i id=""mwAZI"">...</i>)</dd>
+<dt id=""mwAZM"">evening</dt><dd id=""mwAZQ"">malai / saayingkalam(<i id=""mwAZU"">...</i>)</dd>
+<dt id=""mwAZY"">night</dt><dd id=""mwAZc"">iravu / raatthiri(<i id=""mwAZg"">...</i>)</dd></dl>
 
-<section data-mw-section-id="9" id="mwAZk" aria-labelledby="Clock_time"><div class="mw-heading mw-heading4"><h4 id="Clock_time">Clock time</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=9" title="Edit section: Clock time"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<section data-mw-section-id=""9"" id=""mwAZk"" aria-labelledby=""Clock_time""><div class=""mw-heading mw-heading4""><h4 id=""Clock_time"">Clock time</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=9"" title=""Edit section: Clock time""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAZo"><dt id="mwAZs">one o'clock AM</dt><dd id="mwAZw">kaalai oru mani (<i id="mwAZ0">...</i>)</dd>
-<dt id="mwAZ4">two o'clock AM</dt><dd id="mwAZ8">kaalai rendu mani (<i id="mwAaA">...</i>)</dd>
-<dt id="mwAaE">noon</dt><dd id="mwAaI">mathiyam / mathiyaanam (<i id="mwAaM">...</i>)</dd>
-<dt id="mwAaQ">one o'clock PM</dt><dd id="mwAaU">mathiyam / mathiyaanam oru mani (<i id="mwAaY">...</i>)</dd>
-<dt id="mwAac">two o'clock PM</dt><dd id="mwAag">mathiyam / mathiyaanam rendu mani (<i id="mwAak">...</i>)</dd>
-<dt id="mwAao">midnight</dt><dd id="mwAas">nalliravu / nadu-raatthiri (<i id="mwAaw">...</i>)</dd></dl>
+<dl id=""mwAZo""><dt id=""mwAZs"">one o'clock AM</dt><dd id=""mwAZw"">kaalai oru mani (<i id=""mwAZ0"">...</i>)</dd>
+<dt id=""mwAZ4"">two o'clock AM</dt><dd id=""mwAZ8"">kaalai rendu mani (<i id=""mwAaA"">...</i>)</dd>
+<dt id=""mwAaE"">noon</dt><dd id=""mwAaI"">mathiyam / mathiyaanam (<i id=""mwAaM"">...</i>)</dd>
+<dt id=""mwAaQ"">one o'clock PM</dt><dd id=""mwAaU"">mathiyam / mathiyaanam oru mani (<i id=""mwAaY"">...</i>)</dd>
+<dt id=""mwAac"">two o'clock PM</dt><dd id=""mwAag"">mathiyam / mathiyaanam rendu mani (<i id=""mwAak"">...</i>)</dd>
+<dt id=""mwAao"">midnight</dt><dd id=""mwAas"">nalliravu / nadu-raatthiri (<i id=""mwAaw"">...</i>)</dd></dl>
 
-</section><section data-mw-section-id="10" id="mwAa0" aria-labelledby="Duration"><div class="mw-heading mw-heading4"><h4 id="Duration">Duration</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=10" title="Edit section: Duration"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""10"" id=""mwAa0"" aria-labelledby=""Duration""><div class=""mw-heading mw-heading4""><h4 id=""Duration"">Duration</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=10"" title=""Edit section: Duration""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAa4"><dt id="mwAa8">_____ minute(s)</dt><dd id="mwAbA">_____ nimisham (<i id="mwAbE">...</i>)</dd>
-<dt id="mwAbI">_____ hour(s)</dt><dd id="mwAbM">_____ mani (<i id="mwAbQ">...</i>)</dd>
-<dt id="mwAbU">_____ day(s)</dt><dd id="mwAbY">_____ naal(<i id="mwAbc">...</i>)</dd>
-<dt id="mwAbg">_____ week(s)</dt><dd id="mwAbk">_____ vaaram (<i id="mwAbo">...</i>)</dd>
-<dt id="mwAbs">_____ month(s)</dt><dd id="mwAbw">_____ maasam (<i id="mwAb0">...</i>)</dd>
-<dt id="mwAb4">_____ year(s)</dt><dd id="mwAb8">_____ varusham, aandu (<i id="mwAcA">...</i>)</dd></dl>
+<dl id=""mwAa4""><dt id=""mwAa8"">_____ minute(s)</dt><dd id=""mwAbA"">_____ nimisham (<i id=""mwAbE"">...</i>)</dd>
+<dt id=""mwAbI"">_____ hour(s)</dt><dd id=""mwAbM"">_____ mani (<i id=""mwAbQ"">...</i>)</dd>
+<dt id=""mwAbU"">_____ day(s)</dt><dd id=""mwAbY"">_____ naal(<i id=""mwAbc"">...</i>)</dd>
+<dt id=""mwAbg"">_____ week(s)</dt><dd id=""mwAbk"">_____ vaaram (<i id=""mwAbo"">...</i>)</dd>
+<dt id=""mwAbs"">_____ month(s)</dt><dd id=""mwAbw"">_____ maasam (<i id=""mwAb0"">...</i>)</dd>
+<dt id=""mwAb4"">_____ year(s)</dt><dd id=""mwAb8"">_____ varusham, aandu (<i id=""mwAcA"">...</i>)</dd></dl>
 
-</section><section data-mw-section-id="11" id="mwAcE" aria-labelledby="Days"><div class="mw-heading mw-heading4"><h4 id="Days">Days</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=11" title="Edit section: Days"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""11"" id=""mwAcE"" aria-labelledby=""Days""><div class=""mw-heading mw-heading4""><h4 id=""Days"">Days</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=11"" title=""Edit section: Days""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<dl id="mwAcI"><dt id="mwAcM">today</dt><dd id="mwAcQ">indru / innaikki</dd>
-<dt id="mwAcU">yesterday</dt><dd id="mwAcY">nEtru / nEtthaikki</dd>
-<dt id="mwAcc">tomorrow</dt><dd id="mwAcg">naalai / naalaikki</dd>
-<dt id="mwAck">this week</dt><dd id="mwAco">intha vaaram</dd>
-<dt id="mwAcs">last week</dt><dd id="mwAcw">pona vaaram</dd>
-<dt id="mwAc0">next week</dt><dd id="mwAc4">adutha vaaram</dd></dl>
+<dl id=""mwAcI""><dt id=""mwAcM"">today</dt><dd id=""mwAcQ"">indru / innaikki</dd>
+<dt id=""mwAcU"">yesterday</dt><dd id=""mwAcY"">nEtru / nEtthaikki</dd>
+<dt id=""mwAcc"">tomorrow</dt><dd id=""mwAcg"">naalai / naalaikki</dd>
+<dt id=""mwAck"">this week</dt><dd id=""mwAco"">intha vaaram</dd>
+<dt id=""mwAcs"">last week</dt><dd id=""mwAcw"">pona vaaram</dd>
+<dt id=""mwAc0"">next week</dt><dd id=""mwAc4"">adutha vaaram</dd></dl>
 
-<dl id="mwAc8"><dt id="mwAdA">Sunday</dt><dd id="mwAdE">nyaayiru</dd>
-<dt id="mwAdI">Monday</dt><dd id="mwAdM">thingGal</dd>
-<dt id="mwAdQ">Tuesday</dt><dd id="mwAdU">chevvaai</dd>
-<dt id="mwAdY">Wednesday</dt><dd id="mwAdc">pudhan</dd>
-<dt id="mwAdg">Thursday</dt><dd id="mwAdk">vyaazhan</dd>
-<dt id="mwAdo">Friday</dt><dd id="mwAds">velli</dd>
-<dt id="mwAdw">Saturday</dt><dd id="mwAd0">sani</dd></dl>
+<dl id=""mwAc8""><dt id=""mwAdA"">Sunday</dt><dd id=""mwAdE"">nyaayiru</dd>
+<dt id=""mwAdI"">Monday</dt><dd id=""mwAdM"">thingGal</dd>
+<dt id=""mwAdQ"">Tuesday</dt><dd id=""mwAdU"">chevvaai</dd>
+<dt id=""mwAdY"">Wednesday</dt><dd id=""mwAdc"">pudhan</dd>
+<dt id=""mwAdg"">Thursday</dt><dd id=""mwAdk"">vyaazhan</dd>
+<dt id=""mwAdo"">Friday</dt><dd id=""mwAds"">velli</dd>
+<dt id=""mwAdw"">Saturday</dt><dd id=""mwAd0"">sani</dd></dl>
 
-</section><section data-mw-section-id="12" id="mwAd4" aria-labelledby="Months"><div class="mw-heading mw-heading4"><h4 id="Months">Months</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=12" title="Edit section: Months"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""12"" id=""mwAd4"" aria-labelledby=""Months""><div class=""mw-heading mw-heading4""><h4 id=""Months"">Months</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=12"" title=""Edit section: Months""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<p id="mwAd8">All dates provided below are approximate, varying by one or two days in the Gregorian Calendar depending on adjustments made to the calendar each year, to bring it in alignment with astronomic observations.</p>
+<p id=""mwAd8"">All dates provided below are approximate, varying by one or two days in the Gregorian Calendar depending on adjustments made to the calendar each year, to bring it in alignment with astronomic observations.</p>
 
-<dl id="mwAeA"><dt id="mwAeE">January</dt><dd id="mwAeI">15th January to 15th February (<i id="mwAeM">Thai</i>)</dd>
-<dt id="mwAeQ">February</dt><dd id="mwAeU">15th February to 15th March (<i id="mwAeY">Maasi</i>)</dd>
-<dt id="mwAec">March</dt><dd id="mwAeg">15th March to 15th April (<i id="mwAek">Panguni</i>)</dd>
-<dt id="mwAeo">April</dt><dd id="mwAes">15th April to 15th May (<i id="mwAew">Chiththirai</i>)</dd>
-<dt id="mwAe0">May</dt><dd id="mwAe4">15th May to 15th June (<i id="mwAe8">Vaikasi</i>)</dd>
-<dt id="mwAfA">June</dt><dd id="mwAfE">15th June to 15th July (<i id="mwAfI">Aani</i>)</dd>
-<dt id="mwAfM">July</dt><dd id="mwAfQ">15th July to 15th August (<i id="mwAfU">Aadi</i>)</dd>
-<dt id="mwAfY">August</dt><dd id="mwAfc">15th August to 15th September (<i id="mwAfg">Aavani</i>)</dd>
-<dt id="mwAfk">September</dt><dd id="mwAfo">15th September to 15th October (<i id="mwAfs">Purattasi</i>)</dd>
-<dt id="mwAfw">October</dt><dd id="mwAf0">15th October to 15th November (<i id="mwAf4">Aippasi</i>)</dd>
-<dt id="mwAf8">November</dt><dd id="mwAgA">15th November to 15th December (<i id="mwAgE">Kaarthikai</i>)</dd>
-<dt id="mwAgI">December</dt><dd id="mwAgM">15th December to 15th January (<i id="mwAgQ">Margazhi</i>)</dd></dl>
+<dl id=""mwAeA""><dt id=""mwAeE"">January</dt><dd id=""mwAeI"">15th January to 15th February (<i id=""mwAeM"">Thai</i>)</dd>
+<dt id=""mwAeQ"">February</dt><dd id=""mwAeU"">15th February to 15th March (<i id=""mwAeY"">Maasi</i>)</dd>
+<dt id=""mwAec"">March</dt><dd id=""mwAeg"">15th March to 15th April (<i id=""mwAek"">Panguni</i>)</dd>
+<dt id=""mwAeo"">April</dt><dd id=""mwAes"">15th April to 15th May (<i id=""mwAew"">Chiththirai</i>)</dd>
+<dt id=""mwAe0"">May</dt><dd id=""mwAe4"">15th May to 15th June (<i id=""mwAe8"">Vaikasi</i>)</dd>
+<dt id=""mwAfA"">June</dt><dd id=""mwAfE"">15th June to 15th July (<i id=""mwAfI"">Aani</i>)</dd>
+<dt id=""mwAfM"">July</dt><dd id=""mwAfQ"">15th July to 15th August (<i id=""mwAfU"">Aadi</i>)</dd>
+<dt id=""mwAfY"">August</dt><dd id=""mwAfc"">15th August to 15th September (<i id=""mwAfg"">Aavani</i>)</dd>
+<dt id=""mwAfk"">September</dt><dd id=""mwAfo"">15th September to 15th October (<i id=""mwAfs"">Purattasi</i>)</dd>
+<dt id=""mwAfw"">October</dt><dd id=""mwAf0"">15th October to 15th November (<i id=""mwAf4"">Aippasi</i>)</dd>
+<dt id=""mwAf8"">November</dt><dd id=""mwAgA"">15th November to 15th December (<i id=""mwAgE"">Kaarthikai</i>)</dd>
+<dt id=""mwAgI"">December</dt><dd id=""mwAgM"">15th December to 15th January (<i id=""mwAgQ"">Margazhi</i>)</dd></dl>
 
-<p id="mwAgU">The year starts on the first day of the month of <i id="mwAgY">Chiththirai</i>, usually the 15th of April.</p>
+<p id=""mwAgU"">The year starts on the first day of the month of <i id=""mwAgY"">Chiththirai</i>, usually the 15th of April.</p>
 
-</section><section data-mw-section-id="13" id="mwAgc" aria-labelledby="Writing_time_and_date"><div class="mw-heading mw-heading4"><h4 id="Writing_time_and_date">Writing time and date</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=13" title="Edit section: Writing time and date"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<p id="mwAgg">Give some examples how to write clock times and dates if it differs from English.</p>
+</section><section data-mw-section-id=""13"" id=""mwAgc"" aria-labelledby=""Writing_time_and_date""><div class=""mw-heading mw-heading4""><h4 id=""Writing_time_and_date"">Writing time and date</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=13"" title=""Edit section: Writing time and date""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<p id=""mwAgg"">Give some examples how to write clock times and dates if it differs from English.</p>
 
-</section></section><section data-mw-section-id="14" id="mwAgk" aria-labelledby="Colors"><div class="mw-heading mw-heading3"><h3 id="Colors">Colors</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=14" title="Edit section: Colors"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAgo"><dt id="mwAgs">black</dt><dd id="mwAgw">karuppu (<i id="mwAg0">...</i>)</dd>
-<dt id="mwAg4">white</dt><dd id="mwAg8">vellai (<i id="mwAhA">...</i>)</dd>
-<dt id="mwAhE">gray</dt><dd id="mwAhI">saambal (<i id="mwAhM">...</i>)</dd>
-<dt id="mwAhQ">red</dt><dd id="mwAhU">sivappu (<i id="mwAhY">...</i>)</dd>
-<dt id="mwAhc">blue</dt><dd id="mwAhg">neelam (<i id="mwAhk">...</i>)</dd>
-<dt id="mwAho">yellow</dt><dd id="mwAhs">manchal (<i id="mwAhw">...</i>)</dd>
-<dt id="mwAh0">green</dt><dd id="mwAh4">pachai (<i id="mwAh8">...</i>)</dd>
-<dt id="mwAiA">orange</dt><dd id="mwAiE">narantam, semmanchal (<i id="mwAiI">...</i>)</dd>
-<dt id="mwAiM">purple</dt><dd id="mwAiQ">kathatipu, oodha (<i id="mwAiU">...</i>)</dd>
-<dt id="mwAiY">brown</dt><dd id="mwAic">manniram/pazhuppu (<i id="mwAig">...</i>)</dd></dl>
+</section></section><section data-mw-section-id=""14"" id=""mwAgk"" aria-labelledby=""Colors""><div class=""mw-heading mw-heading3""><h3 id=""Colors"">Colors</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=14"" title=""Edit section: Colors""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAgo""><dt id=""mwAgs"">black</dt><dd id=""mwAgw"">karuppu (<i id=""mwAg0"">...</i>)</dd>
+<dt id=""mwAg4"">white</dt><dd id=""mwAg8"">vellai (<i id=""mwAhA"">...</i>)</dd>
+<dt id=""mwAhE"">gray</dt><dd id=""mwAhI"">saambal (<i id=""mwAhM"">...</i>)</dd>
+<dt id=""mwAhQ"">red</dt><dd id=""mwAhU"">sivappu (<i id=""mwAhY"">...</i>)</dd>
+<dt id=""mwAhc"">blue</dt><dd id=""mwAhg"">neelam (<i id=""mwAhk"">...</i>)</dd>
+<dt id=""mwAho"">yellow</dt><dd id=""mwAhs"">manchal (<i id=""mwAhw"">...</i>)</dd>
+<dt id=""mwAh0"">green</dt><dd id=""mwAh4"">pachai (<i id=""mwAh8"">...</i>)</dd>
+<dt id=""mwAiA"">orange</dt><dd id=""mwAiE"">narantam, semmanchal (<i id=""mwAiI"">...</i>)</dd>
+<dt id=""mwAiM"">purple</dt><dd id=""mwAiQ"">kathatipu, oodha (<i id=""mwAiU"">...</i>)</dd>
+<dt id=""mwAiY"">brown</dt><dd id=""mwAic"">manniram/pazhuppu (<i id=""mwAig"">...</i>)</dd></dl>
 
-</section><section data-mw-section-id="15" id="mwAik" aria-labelledby="Transportation"><div class="mw-heading mw-heading3"><h3 id="Transportation">Transportation</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=15" title="Edit section: Transportation"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+</section><section data-mw-section-id=""15"" id=""mwAik"" aria-labelledby=""Transportation""><div class=""mw-heading mw-heading3""><h3 id=""Transportation"">Transportation</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=15"" title=""Edit section: Transportation""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
 
-<section data-mw-section-id="16" id="mwAio" aria-labelledby="Bus_and_train"><div class="mw-heading mw-heading4"><h4 id="Bus_and_train">Bus and train</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=16" title="Edit section: Bus and train"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAis"><dt id="mwAiw">How much is a ticket to _____?</dt><dd id="mwAi0">_____ ku ticket evlavu? (<i id="mwAi4">...</i>)</dd>
-<dt id="mwAi8">One ticket to _____, please.</dt><dd id="mwAjA">_____ ku oru ticket kudunga, please. (<i id="mwAjE">...</i>)</dd>
-<dt id="mwAjI">Where does this train/bus go?</dt><dd id="mwAjM">intha train/bus engae p'O'guthu? (<i id="mwAjQ">...</i>)</dd>
-<dt id="mwAjU">Where is the train/bus to _____?</dt><dd id="mwAjY">_____ ku train/bus engae? (<i id="mwAjc">...</i>)</dd>
-<dt id="mwAjg">Does this train/bus stop in _____?</dt><dd id="mwAjk">intha train/bus _____ la nikkumaa? (<i id="mwAjo">...</i>)</dd>
-<dt id="mwAjs">When does the train/bus for _____ leave?</dt><dd id="mwAjw">_____ ku train/bus epp'O' kelambum? (<i id="mwAj0">...</i>)</dd>
-<dt id="mwAj4">When will this train/bus arrive in _____?</dt><dd id="mwAj8">epp'O' train/bus _____ vanthu sErum? (<i id="mwAkA">...</i>)</dd>
-<dt id="mwAkE">let's embark on ship?</dt><dd id="mwAkI">kappalill earalama?</dd>
-<dt id="mwAkM">but let's -------- on bus?</dt><dd id="mwAkQ">buslill earalama? please everyone fill that one.</dd></dl>
-<p id="mwAkU">
-<br id="mwAkY"/></p>
-</section><section data-mw-section-id="17" id="mwAkc" aria-labelledby="Directions"><div class="mw-heading mw-heading4"><h4 id="Directions">Directions</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=17" title="Edit section: Directions"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<p id="mwAkg">how to go there<span typeof="mw:DisplaySpace" id="mwAkk"> </span>?<span typeof="mw:DisplaySpace" id="mwAko"> </span>: anga eppadi povathu<span typeof="mw:DisplaySpace" id="mwAks"> </span>?</p>
-<dl id="mwAkw"><dt id="mwAk0">How do I get to _____<span typeof="mw:DisplaySpace" id="mwAk4"> </span>?</dt><dd id="mwAk8">_____ ku eppadi pOvathu? (<i id="mwAlA">...</i>)</dd>
-<dt id="mwAlE">...the train station?</dt><dd id="mwAlI">...pugai vandi nilayam (<i id="mwAlM">...</i>)</dd>
-<dt id="mwAlQ">...the bus station?</dt><dd id="mwAlU">... paerunthu nilayam (<i id="mwAlY">...</i>)</dd>
-<dt id="mwAlc">...the airport?</dt><dd id="mwAlg">...vimaana nilayam (<i id="mwAlk">...</i>)</dd>
-<dt id="mwAlo">...downtown?</dt><dd id="mwAls">...downtown (<i id="mwAlw">...</i>)</dd>
-<dt id="mwAl0">...the youth hostel?</dt><dd id="mwAl4">...illaingar viduthi(<i id="mwAl8">...</i>)</dd>
-<dt id="mwAmA">...the _____ hotel?</dt><dd id="mwAmE">...thangum veduthi (<i id="mwAmI">...</i>)</dd>
-<dt id="mwAmM">...the American/Canadian/Australian/British consulate?</dt><dd id="mwAmQ">...the American/Canadian/Australian/British thootharagam(<i id="mwAmU">...</i>)</dd>
-<dt id="mwAmY">Where are there a lot of...</dt><dd id="mwAmc">enga niraiya... (<i id="mwAmg">...</i>) irukkum?</dd>
-<dt id="mwAmk">...hotels?</dt><dd id="mwAmo">thangum viduthi? (<i id="mwAms">...</i>)</dd>
-<dt id="mwAmw">...restaurants?</dt><dd id="mwAm0">unavagam (<i id="mwAm4">...</i>)</dd>
-<dt id="mwAm8">...bars?</dt><dd id="mwAnA">mathu arundhum idam (<i id="mwAnE">...</i>)</dd>
-<dt id="mwAnI">...sites to see?</dt><dd id="mwAnM">...paarkum idam? (<i id="mwAnQ">...</i>)</dd>
-<dt id="mwAnU">Can you show me on the map?</dt><dd id="mwAnY">Map la kaata mudiyumaa? (<i id="mwAnc">...</i>)</dd>
-<dt id="mwAng">street</dt><dd id="mwAnk">theru (<i id="mwAno">...</i>)</dd>
-<dt id="mwAns">Turn left.</dt><dd id="mwAnw">idathu pakkam thirumbungGa. (<i id="mwAn0">...</i>)</dd>
-<dt id="mwAn4">Turn right.</dt><dd id="mwAn8">valathu pakkam thirumbungGa. (<i id="mwAoA">...</i>)</dd>
-<dt id="mwAoE">left</dt><dd id="mwAoI">idam (<i id="mwAoM">...</i>)</dd>
-<dt id="mwAoQ">right</dt><dd id="mwAoU">valam (<i id="mwAoY">...</i>)</dd>
-<dt id="mwAoc">straight ahead</dt><dd id="mwAog">nEraa (<i id="mwAok">...</i>)</dd>
-<dt id="mwAoo">towards the _____</dt><dd id="mwAos">_____ pakkam (<i id="mwAow">...</i>)</dd>
-<dt id="mwAo0">past the _____</dt><dd id="mwAo4">_____ thaandi (<i id="mwAo8">...</i>)</dd>
-<dt id="mwApA">before the _____</dt><dd id="mwApE">_____ munnaadi (<i id="mwApI">...</i>)</dd>
-<dt id="mwApM">Watch for the _____.</dt><dd id="mwApQ">_____ ku paarunga. (<i id="mwApU">...</i>)</dd>
-<dt id="mwApY">intersection</dt><dd id="mwApc">intersection (<i id="mwApg">...</i>)</dd>
-<dt id="mwApk">north</dt><dd id="mwApo">vadakku (<i id="mwAps">...</i>)</dd>
-<dt id="mwApw">south</dt><dd id="mwAp0">therku (<i id="mwAp4">...</i>)</dd>
-<dt id="mwAp8">east</dt><dd id="mwAqA">kilakku (<i id="mwAqE">...</i>)</dd>
-<dt id="mwAqI">west</dt><dd id="mwAqM">mErku (<i id="mwAqQ">...</i>)</dd>
-<dt id="mwAqU">uphill</dt><dd id="mwAqY">mEdu (<i id="mwAqc">...</i>)</dd>
-<dt id="mwAqg">downhill</dt><dd id="mwAqk">pallam (<i id="mwAqo">...</i>)</dd></dl>
+<section data-mw-section-id=""16"" id=""mwAio"" aria-labelledby=""Bus_and_train""><div class=""mw-heading mw-heading4""><h4 id=""Bus_and_train"">Bus and train</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=16"" title=""Edit section: Bus and train""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAis""><dt id=""mwAiw"">How much is a ticket to _____?</dt><dd id=""mwAi0"">_____ ku ticket evlavu? (<i id=""mwAi4"">...</i>)</dd>
+<dt id=""mwAi8"">One ticket to _____, please.</dt><dd id=""mwAjA"">_____ ku oru ticket kudunga, please. (<i id=""mwAjE"">...</i>)</dd>
+<dt id=""mwAjI"">Where does this train/bus go?</dt><dd id=""mwAjM"">intha train/bus engae p'O'guthu? (<i id=""mwAjQ"">...</i>)</dd>
+<dt id=""mwAjU"">Where is the train/bus to _____?</dt><dd id=""mwAjY"">_____ ku train/bus engae? (<i id=""mwAjc"">...</i>)</dd>
+<dt id=""mwAjg"">Does this train/bus stop in _____?</dt><dd id=""mwAjk"">intha train/bus _____ la nikkumaa? (<i id=""mwAjo"">...</i>)</dd>
+<dt id=""mwAjs"">When does the train/bus for _____ leave?</dt><dd id=""mwAjw"">_____ ku train/bus epp'O' kelambum? (<i id=""mwAj0"">...</i>)</dd>
+<dt id=""mwAj4"">When will this train/bus arrive in _____?</dt><dd id=""mwAj8"">epp'O' train/bus _____ vanthu sErum? (<i id=""mwAkA"">...</i>)</dd>
+<dt id=""mwAkE"">let's embark on ship?</dt><dd id=""mwAkI"">kappalill earalama?</dd>
+<dt id=""mwAkM"">but let's -------- on bus?</dt><dd id=""mwAkQ"">buslill earalama? please everyone fill that one.</dd></dl>
+<p id=""mwAkU"">
+<br id=""mwAkY""/></p>
+</section><section data-mw-section-id=""17"" id=""mwAkc"" aria-labelledby=""Directions""><div class=""mw-heading mw-heading4""><h4 id=""Directions"">Directions</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=17"" title=""Edit section: Directions""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<p id=""mwAkg"">how to go there<span typeof=""mw:DisplaySpace"" id=""mwAkk""> </span>?<span typeof=""mw:DisplaySpace"" id=""mwAko""> </span>: anga eppadi povathu<span typeof=""mw:DisplaySpace"" id=""mwAks""> </span>?</p>
+<dl id=""mwAkw""><dt id=""mwAk0"">How do I get to _____<span typeof=""mw:DisplaySpace"" id=""mwAk4""> </span>?</dt><dd id=""mwAk8"">_____ ku eppadi pOvathu? (<i id=""mwAlA"">...</i>)</dd>
+<dt id=""mwAlE"">...the train station?</dt><dd id=""mwAlI"">...pugai vandi nilayam (<i id=""mwAlM"">...</i>)</dd>
+<dt id=""mwAlQ"">...the bus station?</dt><dd id=""mwAlU"">... paerunthu nilayam (<i id=""mwAlY"">...</i>)</dd>
+<dt id=""mwAlc"">...the airport?</dt><dd id=""mwAlg"">...vimaana nilayam (<i id=""mwAlk"">...</i>)</dd>
+<dt id=""mwAlo"">...downtown?</dt><dd id=""mwAls"">...downtown (<i id=""mwAlw"">...</i>)</dd>
+<dt id=""mwAl0"">...the youth hostel?</dt><dd id=""mwAl4"">...illaingar viduthi(<i id=""mwAl8"">...</i>)</dd>
+<dt id=""mwAmA"">...the _____ hotel?</dt><dd id=""mwAmE"">...thangum veduthi (<i id=""mwAmI"">...</i>)</dd>
+<dt id=""mwAmM"">...the American/Canadian/Australian/British consulate?</dt><dd id=""mwAmQ"">...the American/Canadian/Australian/British thootharagam(<i id=""mwAmU"">...</i>)</dd>
+<dt id=""mwAmY"">Where are there a lot of...</dt><dd id=""mwAmc"">enga niraiya... (<i id=""mwAmg"">...</i>) irukkum?</dd>
+<dt id=""mwAmk"">...hotels?</dt><dd id=""mwAmo"">thangum viduthi? (<i id=""mwAms"">...</i>)</dd>
+<dt id=""mwAmw"">...restaurants?</dt><dd id=""mwAm0"">unavagam (<i id=""mwAm4"">...</i>)</dd>
+<dt id=""mwAm8"">...bars?</dt><dd id=""mwAnA"">mathu arundhum idam (<i id=""mwAnE"">...</i>)</dd>
+<dt id=""mwAnI"">...sites to see?</dt><dd id=""mwAnM"">...paarkum idam? (<i id=""mwAnQ"">...</i>)</dd>
+<dt id=""mwAnU"">Can you show me on the map?</dt><dd id=""mwAnY"">Map la kaata mudiyumaa? (<i id=""mwAnc"">...</i>)</dd>
+<dt id=""mwAng"">street</dt><dd id=""mwAnk"">theru (<i id=""mwAno"">...</i>)</dd>
+<dt id=""mwAns"">Turn left.</dt><dd id=""mwAnw"">idathu pakkam thirumbungGa. (<i id=""mwAn0"">...</i>)</dd>
+<dt id=""mwAn4"">Turn right.</dt><dd id=""mwAn8"">valathu pakkam thirumbungGa. (<i id=""mwAoA"">...</i>)</dd>
+<dt id=""mwAoE"">left</dt><dd id=""mwAoI"">idam (<i id=""mwAoM"">...</i>)</dd>
+<dt id=""mwAoQ"">right</dt><dd id=""mwAoU"">valam (<i id=""mwAoY"">...</i>)</dd>
+<dt id=""mwAoc"">straight ahead</dt><dd id=""mwAog"">nEraa (<i id=""mwAok"">...</i>)</dd>
+<dt id=""mwAoo"">towards the _____</dt><dd id=""mwAos"">_____ pakkam (<i id=""mwAow"">...</i>)</dd>
+<dt id=""mwAo0"">past the _____</dt><dd id=""mwAo4"">_____ thaandi (<i id=""mwAo8"">...</i>)</dd>
+<dt id=""mwApA"">before the _____</dt><dd id=""mwApE"">_____ munnaadi (<i id=""mwApI"">...</i>)</dd>
+<dt id=""mwApM"">Watch for the _____.</dt><dd id=""mwApQ"">_____ ku paarunga. (<i id=""mwApU"">...</i>)</dd>
+<dt id=""mwApY"">intersection</dt><dd id=""mwApc"">intersection (<i id=""mwApg"">...</i>)</dd>
+<dt id=""mwApk"">north</dt><dd id=""mwApo"">vadakku (<i id=""mwAps"">...</i>)</dd>
+<dt id=""mwApw"">south</dt><dd id=""mwAp0"">therku (<i id=""mwAp4"">...</i>)</dd>
+<dt id=""mwAp8"">east</dt><dd id=""mwAqA"">kilakku (<i id=""mwAqE"">...</i>)</dd>
+<dt id=""mwAqI"">west</dt><dd id=""mwAqM"">mErku (<i id=""mwAqQ"">...</i>)</dd>
+<dt id=""mwAqU"">uphill</dt><dd id=""mwAqY"">mEdu (<i id=""mwAqc"">...</i>)</dd>
+<dt id=""mwAqg"">downhill</dt><dd id=""mwAqk"">pallam (<i id=""mwAqo"">...</i>)</dd></dl>
 
-</section><section data-mw-section-id="18" id="mwAqs" aria-labelledby="Taxi"><div class="mw-heading mw-heading4"><h4 id="Taxi">Taxi</h4><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=18" title="Edit section: Taxi"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAqw"><dt id="mwAq0">Taxi!</dt><dd id="mwAq4">Taxi! (<i id="mwAq8">...</i>)</dd>
-<dt id="mwArA">Take me to _____, please.</dt><dd id="mwArE">_____ ku kooti ponga, please. (<i id="mwArI">...</i>)</dd>
-<dt id="mwArM">How much does it cost to get to _____?</dt><dd id="mwArQ">_____ ku evalo aagum? (<i id="mwArU">...</i>)</dd>
-<dt id="mwArY">Take me there, please.</dt><dd id="mwArc">anga kooti ponga, please. (<i id="mwArg">...</i>)</dd></dl>
+</section><section data-mw-section-id=""18"" id=""mwAqs"" aria-labelledby=""Taxi""><div class=""mw-heading mw-heading4""><h4 id=""Taxi"">Taxi</h4><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=18"" title=""Edit section: Taxi""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAqw""><dt id=""mwAq0"">Taxi!</dt><dd id=""mwAq4"">Taxi! (<i id=""mwAq8"">...</i>)</dd>
+<dt id=""mwArA"">Take me to _____, please.</dt><dd id=""mwArE"">_____ ku kooti ponga, please. (<i id=""mwArI"">...</i>)</dd>
+<dt id=""mwArM"">How much does it cost to get to _____?</dt><dd id=""mwArQ"">_____ ku evalo aagum? (<i id=""mwArU"">...</i>)</dd>
+<dt id=""mwArY"">Take me there, please.</dt><dd id=""mwArc"">anga kooti ponga, please. (<i id=""mwArg"">...</i>)</dd></dl>
 
-</section></section><section data-mw-section-id="19" id="mwArk" aria-labelledby="Lodging"><div class="mw-heading mw-heading3"><h3 id="Lodging">Lodging</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=19" title="Edit section: Lodging"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAro"><dt id="mwArs">Do you have any rooms available?</dt><dd id="mwArw">Room irukkaa? (<i id="mwAr0">...</i>)</dd>
-<dt id="mwAr4">How much is a room for one person/two people?</dt><dd id="mwAr8">oru / rendu aalukku room evlavu aagum? (<i id="mwAsA">...</i>)</dd>
-<dt id="mwAsE">Does the room come with...</dt><dd id="mwAsI">... roomOda varumaa? (<i id="mwAsM">...</i>)</dd>
-<dt id="mwAsQ">...bedsheets?</dt><dd id="mwAsU">...pOrvai (<i id="mwAsY">...</i>)</dd>
-<dt id="mwAsc">...a bathroom?</dt><dd id="mwAsg">...kuliyalarai (<i id="mwAsk">...</i>)</dd>
-<dt id="mwAso">...a telephone?</dt><dd id="mwAss">...tholaipesi (<i id="mwAsw">...</i>)</dd>
-<dt id="mwAs0">...a TV?</dt><dd id="mwAs4">...tholaikaatchi (<i id="mwAs8">...</i>)</dd>
-<dt id="mwAtA">eg</dt><dd id="mwAtE">Does the room come with bedsheets?<span typeof="mw:DisplaySpace" id="mwAtI"> </span>; pOrvai roomOda varumaa?</dd>
-<dt id="mwAtM">May I see the room first?</dt><dd id="mwAtQ">muthalla rooma pakkalamaa? (<i id="mwAtU">...</i>)</dd>
-<dt id="mwAtY">Do you have anything ....?</dt><dd id="mwAtc">itha vida ..... vEra irukkaa? (<i id="mwAtg">...</i>)</dd>
-<dt id="mwAtk">...quieter?</dt><dd id="mwAto">...amaithiyaa (<i id="mwAts">...</i>)</dd>
-<dt id="mwAtw">...bigger?</dt><dd id="mwAt0">...perusaa (<i id="mwAt4">...</i>)</dd>
-<dt id="mwAt8">...cleaner?</dt><dd id="mwAuA">...sutthamaa (<i id="mwAuE">...</i>)</dd>
-<dt id="mwAuI">...cheaper?</dt><dd id="mwAuM">...kuraivaa (<i id="mwAuQ">...</i>)</dd>
-<dt id="mwAuU">OK, I'll take it.</dt><dd id="mwAuY">seri, eduthukarEn. (<i id="mwAuc">...</i>)</dd>
-<dt id="mwAug">I will stay for _____ night(s).</dt><dd id="mwAuk">_____ iravu(kal) thangGuvEn. (<i id="mwAuo">...</i>)</dd>
-<dt id="mwAus">Can you suggest another hotel?</dt><dd id="mwAuw">vEra hotel Ethaavathu sollunga? (<i id="mwAu0">...</i>)</dd>
-<dt id="mwAu4">Do you have a safe?</dt><dd id="mwAu8">locker irukkaa? (<i id="mwAvA">...</i>)</dd>
-<dt id="mwAvE">Is breakfast/supper included?</dt><dd id="mwAvI">kalai-tiffin/night-saapadu saEtthaa? (<i id="mwAvM">...</i>)</dd>
-<dt id="mwAvQ">What time is breakfast/supper?</dt><dd id="mwAvU">kalai-tiffin/night-saapadu eththanai manikku? (<i id="mwAvY">...</i>)</dd>
-<dt id="mwAvc">Please clean my room.</dt><dd id="mwAvg">Room suththam pannunga. (<i id="mwAvk">...</i>)</dd>
-<dt id="mwAvo">Can you wake me at _____?</dt><dd id="mwAvs">enna _____ maniku eluppi vida mudiyumaa? (<i id="mwAvw">...</i>)</dd>
-<dt id="mwAv0">I want to check out.</dt><dd id="mwAv4">Check out panrEn. (<i id="mwAv8">...</i>)</dd></dl>
+</section></section><section data-mw-section-id=""19"" id=""mwArk"" aria-labelledby=""Lodging""><div class=""mw-heading mw-heading3""><h3 id=""Lodging"">Lodging</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=19"" title=""Edit section: Lodging""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAro""><dt id=""mwArs"">Do you have any rooms available?</dt><dd id=""mwArw"">Room irukkaa? (<i id=""mwAr0"">...</i>)</dd>
+<dt id=""mwAr4"">How much is a room for one person/two people?</dt><dd id=""mwAr8"">oru / rendu aalukku room evlavu aagum? (<i id=""mwAsA"">...</i>)</dd>
+<dt id=""mwAsE"">Does the room come with...</dt><dd id=""mwAsI"">... roomOda varumaa? (<i id=""mwAsM"">...</i>)</dd>
+<dt id=""mwAsQ"">...bedsheets?</dt><dd id=""mwAsU"">...pOrvai (<i id=""mwAsY"">...</i>)</dd>
+<dt id=""mwAsc"">...a bathroom?</dt><dd id=""mwAsg"">...kuliyalarai (<i id=""mwAsk"">...</i>)</dd>
+<dt id=""mwAso"">...a telephone?</dt><dd id=""mwAss"">...tholaipesi (<i id=""mwAsw"">...</i>)</dd>
+<dt id=""mwAs0"">...a TV?</dt><dd id=""mwAs4"">...tholaikaatchi (<i id=""mwAs8"">...</i>)</dd>
+<dt id=""mwAtA"">eg</dt><dd id=""mwAtE"">Does the room come with bedsheets?<span typeof=""mw:DisplaySpace"" id=""mwAtI""> </span>; pOrvai roomOda varumaa?</dd>
+<dt id=""mwAtM"">May I see the room first?</dt><dd id=""mwAtQ"">muthalla rooma pakkalamaa? (<i id=""mwAtU"">...</i>)</dd>
+<dt id=""mwAtY"">Do you have anything ....?</dt><dd id=""mwAtc"">itha vida ..... vEra irukkaa? (<i id=""mwAtg"">...</i>)</dd>
+<dt id=""mwAtk"">...quieter?</dt><dd id=""mwAto"">...amaithiyaa (<i id=""mwAts"">...</i>)</dd>
+<dt id=""mwAtw"">...bigger?</dt><dd id=""mwAt0"">...perusaa (<i id=""mwAt4"">...</i>)</dd>
+<dt id=""mwAt8"">...cleaner?</dt><dd id=""mwAuA"">...sutthamaa (<i id=""mwAuE"">...</i>)</dd>
+<dt id=""mwAuI"">...cheaper?</dt><dd id=""mwAuM"">...kuraivaa (<i id=""mwAuQ"">...</i>)</dd>
+<dt id=""mwAuU"">OK, I'll take it.</dt><dd id=""mwAuY"">seri, eduthukarEn. (<i id=""mwAuc"">...</i>)</dd>
+<dt id=""mwAug"">I will stay for _____ night(s).</dt><dd id=""mwAuk"">_____ iravu(kal) thangGuvEn. (<i id=""mwAuo"">...</i>)</dd>
+<dt id=""mwAus"">Can you suggest another hotel?</dt><dd id=""mwAuw"">vEra hotel Ethaavathu sollunga? (<i id=""mwAu0"">...</i>)</dd>
+<dt id=""mwAu4"">Do you have a safe?</dt><dd id=""mwAu8"">locker irukkaa? (<i id=""mwAvA"">...</i>)</dd>
+<dt id=""mwAvE"">Is breakfast/supper included?</dt><dd id=""mwAvI"">kalai-tiffin/night-saapadu saEtthaa? (<i id=""mwAvM"">...</i>)</dd>
+<dt id=""mwAvQ"">What time is breakfast/supper?</dt><dd id=""mwAvU"">kalai-tiffin/night-saapadu eththanai manikku? (<i id=""mwAvY"">...</i>)</dd>
+<dt id=""mwAvc"">Please clean my room.</dt><dd id=""mwAvg"">Room suththam pannunga. (<i id=""mwAvk"">...</i>)</dd>
+<dt id=""mwAvo"">Can you wake me at _____?</dt><dd id=""mwAvs"">enna _____ maniku eluppi vida mudiyumaa? (<i id=""mwAvw"">...</i>)</dd>
+<dt id=""mwAv0"">I want to check out.</dt><dd id=""mwAv4"">Check out panrEn. (<i id=""mwAv8"">...</i>)</dd></dl>
 
-</section><section data-mw-section-id="20" id="mwAwA" aria-labelledby="Money"><div class="mw-heading mw-heading3"><h3 id="Money">Money</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=20" title="Edit section: Money"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAwE"><dt id="mwAwI">Do you accept American/Australian/Canadian dollars?</dt><dd id="mwAwM">Do you accept American/Australian/Canadian dollars? (<i id="mwAwQ">neengGa america/austhiralia/canadia naattu dollar-gala yEtrukkolveergalaa?</i>)</dd>
-<dt id="mwAwU">Do you accept British pounds?</dt><dd id="mwAwY">Do you accept British pounds? (<i id="mwAwc">neengGa british pounds-a yEtrukolveergalaa?...</i>)</dd>
-<dt id="mwAwg">Do you accept credit cards?</dt><dd id="mwAwk">Do you accept credit cards? (<i id="mwAwo">neengGa credit card-a yEtrukkolveergalaa?</i>)</dd>
-<dt id="mwAws">Can you change money for me?</dt><dd id="mwAww">Can you change money for me? (<i id="mwAw0">ennOda paNatthukku chillarai maatthi thara mudiyumaa?</i>)</dd>
-<dt id="mwAw4">Where can I get money changed?</dt><dd id="mwAw8">Where can I get money changed? (<i id="mwAxA">engGa enakku chillarai kadaikkum?</i>)</dd>
-<dt id="mwAxE">Can you change a traveler's check for me?</dt><dd id="mwAxI">Can you change a traveler's check for me? (<i id="mwAxM">neengGa yenakkaaga payanigal check-a maatthi thara mudiyyumaa?</i>)</dd>
-<dt id="mwAxQ">Where can I get a traveler's check changed?</dt><dd id="mwAxU">Where can I get a traveler's check changed? (<i id="mwAxY">payanikal check-a ennala engGa maattha mudiyum</i>)</dd>
-<dt id="mwAxc">What is the exchange rate?</dt><dd id="mwAxg">What is the exchange rate? (<i id="mwAxk">Exchange Rate yenna?</i>)</dd>
-<dt id="mwAxo">Where is an automatic teller machine (ATM) (nearby)?</dt><dd id="mwAxs">Where is an automatic teller machine (ATM)? (<i id="mwAxw">(pakkatthula) ATM enGa irukku?</i>)</dd></dl>
+</section><section data-mw-section-id=""20"" id=""mwAwA"" aria-labelledby=""Money""><div class=""mw-heading mw-heading3""><h3 id=""Money"">Money</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=20"" title=""Edit section: Money""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAwE""><dt id=""mwAwI"">Do you accept American/Australian/Canadian dollars?</dt><dd id=""mwAwM"">Do you accept American/Australian/Canadian dollars? (<i id=""mwAwQ"">neengGa america/austhiralia/canadia naattu dollar-gala yEtrukkolveergalaa?</i>)</dd>
+<dt id=""mwAwU"">Do you accept British pounds?</dt><dd id=""mwAwY"">Do you accept British pounds? (<i id=""mwAwc"">neengGa british pounds-a yEtrukolveergalaa?...</i>)</dd>
+<dt id=""mwAwg"">Do you accept credit cards?</dt><dd id=""mwAwk"">Do you accept credit cards? (<i id=""mwAwo"">neengGa credit card-a yEtrukkolveergalaa?</i>)</dd>
+<dt id=""mwAws"">Can you change money for me?</dt><dd id=""mwAww"">Can you change money for me? (<i id=""mwAw0"">ennOda paNatthukku chillarai maatthi thara mudiyumaa?</i>)</dd>
+<dt id=""mwAw4"">Where can I get money changed?</dt><dd id=""mwAw8"">Where can I get money changed? (<i id=""mwAxA"">engGa enakku chillarai kadaikkum?</i>)</dd>
+<dt id=""mwAxE"">Can you change a traveler's check for me?</dt><dd id=""mwAxI"">Can you change a traveler's check for me? (<i id=""mwAxM"">neengGa yenakkaaga payanigal check-a maatthi thara mudiyyumaa?</i>)</dd>
+<dt id=""mwAxQ"">Where can I get a traveler's check changed?</dt><dd id=""mwAxU"">Where can I get a traveler's check changed? (<i id=""mwAxY"">payanikal check-a ennala engGa maattha mudiyum</i>)</dd>
+<dt id=""mwAxc"">What is the exchange rate?</dt><dd id=""mwAxg"">What is the exchange rate? (<i id=""mwAxk"">Exchange Rate yenna?</i>)</dd>
+<dt id=""mwAxo"">Where is an automatic teller machine (ATM) (nearby)?</dt><dd id=""mwAxs"">Where is an automatic teller machine (ATM)? (<i id=""mwAxw"">(pakkatthula) ATM enGa irukku?</i>)</dd></dl>
 
-</section><section data-mw-section-id="21" id="mwAx0" aria-labelledby="Eating"><div class="mw-heading mw-heading3"><h3 id="Eating">Eating</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=21" title="Edit section: Eating"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwAx4"><dt id="mwAx8">A table for one person/two people, please.</dt><dd id="mwAyA"><i id="mwAyE">oru maejai oru nabarukku allathu irandu paerukku, thayavusaithu</i></dd>
-<dt id="mwAyI">Can I look at the menu, please?</dt><dd id="mwAyM"><i id="mwAyQ">naan intha menuvai parkkalama, thayavuseithu...</i></dd>
-<dt id="mwAyU">Can I look in the kitchen?</dt><dd id="mwAyY"><i id="mwAyc">intha samayyal arayyinai naan parkkalaamaa?...</i></dd>
-<dt id="mwAyg">Is there a house specialty?</dt><dd id="mwAyk"><i id="mwAyo">Ethavathu speciala irruka</i></dd>
-<dt id="mwAys">I'm a vegetarian.</dt><dd id="mwAyw"><i id="mwAy0">Naan saivam</i></dd>
-<dt id="mwAy4">I don't eat pork.</dt><dd id="mwAy8"><i id="mwAzA">Naan pork/panrikari sappida maattaen.</i></dd>
-<dt id="mwAzE">I don't eat beef.</dt><dd id="mwAzI"><i id="mwAzM">Naan beef/maattukkari sappida maattaen</i></dd>
-<dt id="mwAzQ">Can you make it "lite", please? (<i id="mwAzU">less oil/butter/lard</i>)</dt><dd id="mwAzY"><i id="mwAzc">Ennna koriva uthunga</i></dd>
-<dt id="mwAzg">fixed-price meal</dt><dd id="mwAzk"><i id="mwAzo">Allavu saapaadu</i></dd>
-<dt id="mwAzs">unlimited meal</dt><dd id="mwAzw"><i id="mwAz0">Mulu saapaadu</i></dd>
-<dt id="mwAz4">à la carte</dt><dd id="mwAz8">à la carte (<i id="mwA0A">...</i>)</dd>
-<dt id="mwA0E">breakfast</dt><dd id="mwA0I">breakfast/kaaLai saapaadu</dd>
-<dt id="mwA0M">lunch</dt><dd id="mwA0Q">lunch (<i id="mwA0U">madhiam saapaadu</i>)</dd>
-<dt id="mwA0Y">tea (<i id="mwA0c">meal</i>)</dt><dd id="mwA0g">tea (<i id="mwA0k">theyneer</i>)</dd>
-<dt id="mwA0o">supper</dt><dd id="mwA0s">supper (<i id="mwA0w">maalai unavu</i>)</dd>
-<dt id="mwA00">I want _____.</dt><dd id="mwA04"><i id="mwA08">Ennaku _____ vendum</i></dd>
-<dt id="mwA1A">I want a dish containing _____.</dt><dd id="mwA1E">I want a dish containing _____. (<i id="mwA1I">...</i>)</dd>
-<dt id="mwA1M">chicken</dt><dd id="mwA1Q">chicken (<i id="mwA1U">kozhi kunju</i>)</dd>
-<dt id="mwA1Y">beef</dt><dd id="mwA1c">beef (<i id="mwA1g">maatirachi</i>)</dd>
-<dt id="mwA1k">fish</dt><dd id="mwA1o">fish (<i id="mwA1s">meen</i>)</dd>
-<dt id="mwA1w">ham</dt><dd id="mwA10">ham (<i id="mwA14">...</i>)</dd>
-<dt id="mwA18">sausage</dt><dd id="mwA2A">sausage (<i id="mwA2E">...</i>)</dd>
-<dt id="mwA2I">cheese</dt><dd id="mwA2M">cheese (<i id="mwA2Q">Paalkatti</i>)</dd>
-<dt id="mwA2U">eggs</dt><dd id="mwA2Y">eggs (<i id="mwA2c">muttai</i>)</dd>
-<dt id="mwA2g">salad</dt><dd id="mwA2k">salad (<i id="mwA2o">pachai kaikari</i>)</dd>
-<dt id="mwA2s">(fresh) vegetables</dt><dd id="mwA2w"><i id="mwA20">pachai kaikari</i></dd>
-<dt id="mwA24">(fresh) fruit</dt><dd id="mwA28"><i id="mwA3A">pazham</i></dd>
-<dt id="mwA3E">bread</dt><dd id="mwA3I">bread (<i id="mwA3M">bannu</i>)</dd>
-<dt id="mwA3Q">toast</dt><dd id="mwA3U">toast (<i id="mwA3Y">muru murunu</i>)</dd>
-<dt id="mwA3c">noodles</dt><dd id="mwA3g">noodles (<i id="mwA3k">...</i>)</dd>
-<dt id="mwA3o">rice</dt><dd id="mwA3s"><i id="mwA3w">Soru</i></dd>
-<dt id="mwA30">beans</dt><dd id="mwA34">beans (<i id="mwA38">avarai</i>)</dd>
-<dt id="mwA4A">May I have a glass of _____?</dt><dd id="mwA4E"><i id="mwA4I">Ennakku oru glass ______ vennum.</i></dd>
-<dt id="mwA4M">May I have a cup of _____?</dt><dd id="mwA4Q"><i id="mwA4U">Ennakku oru cup ______ vennum.</i></dd>
-<dt id="mwA4Y">May I have a bottle of _____?</dt><dd id="mwA4c"><i id="mwA4g">Ennakku oru bottle ______ vennum.</i></dd>
-<dt id="mwA4k">coffee</dt><dd id="mwA4o">coffee (<i id="mwA4s">...</i>)</dd>
-<dt id="mwA4w">tea (<i id="mwA40">drink</i>)</dt><dd id="mwA44">teh / tea (<i id="mwA48">...</i>)</dd>
-<dt id="mwA5A">juice</dt><dd id="mwA5E">pazharasam / juice (<i id="mwA5I">...</i>)</dd>
-<dt id="mwA5M">(bubbly) water</dt><dd id="mwA5Q"><i id="mwA5U">thanni</i></dd>
-<dt id="mwA5Y">water</dt><dd id="mwA5c"><i id="mwA5g">thanni</i></dd>
-<dt id="mwA5k">beer</dt><dd id="mwA5o">beer (<i id="mwA5s">...</i>)</dd>
-<dt id="mwA5w">Toddy</dt><dd id="mwA50">"KALLU"</dd>
-<dt id="mwA54">red/white wine</dt><dd id="mwA58">red/white wine (<i id="mwA6A">...</i>)</dd>
-<dt id="mwA6E">May I have some _____?</dt><dd id="mwA6I">May I have some _____? (<i id="mwA6M">...</i>)</dd>
-<dt id="mwA6Q">salt</dt><dd id="mwA6U"><i id="mwA6Y">uppu</i></dd>
-<dt id="mwA6c">black pepper</dt><dd id="mwA6g"><i id="mwA6k">milagu</i></dd>
-<dt id="mwA6o">butter</dt><dd id="mwA6s"><i id="mwA6w">vennai</i> (This some times can be an insulting word.)</dd>
-<dt id="mwA60">Excuse me, waiter? (<i id="mwA64">getting attention of server</i>)</dt><dd id="mwA68">Excuse me, waiter? (<i id="mwA7A">...</i>)</dd>
-<dt id="mwA7E">I'm finished.</dt><dd id="mwA7I">I'm finished. (<i id="mwA7M">naan mudithu vitean</i>)</dd>
-<dt id="mwA7Q">It was delicious.</dt><dd id="mwA7U"><i id="mwA7Y">Rusiya irunthathu</i></dd>
-<dt id="mwA7c">Please clear the plates.</dt><dd id="mwA7g"><i id="mwA7k">Plate clear panirunga</i></dd>
-<dt id="mwA7o">The check, please.</dt><dd id="mwA7s">The check, please. (<i id="mwA7w">...</i>)</dd></dl>
+</section><section data-mw-section-id=""21"" id=""mwAx0"" aria-labelledby=""Eating""><div class=""mw-heading mw-heading3""><h3 id=""Eating"">Eating</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=21"" title=""Edit section: Eating""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwAx4""><dt id=""mwAx8"">A table for one person/two people, please.</dt><dd id=""mwAyA""><i id=""mwAyE"">oru maejai oru nabarukku allathu irandu paerukku, thayavusaithu</i></dd>
+<dt id=""mwAyI"">Can I look at the menu, please?</dt><dd id=""mwAyM""><i id=""mwAyQ"">naan intha menuvai parkkalama, thayavuseithu...</i></dd>
+<dt id=""mwAyU"">Can I look in the kitchen?</dt><dd id=""mwAyY""><i id=""mwAyc"">intha samayyal arayyinai naan parkkalaamaa?...</i></dd>
+<dt id=""mwAyg"">Is there a house specialty?</dt><dd id=""mwAyk""><i id=""mwAyo"">Ethavathu speciala irruka</i></dd>
+<dt id=""mwAys"">I'm a vegetarian.</dt><dd id=""mwAyw""><i id=""mwAy0"">Naan saivam</i></dd>
+<dt id=""mwAy4"">I don't eat pork.</dt><dd id=""mwAy8""><i id=""mwAzA"">Naan pork/panrikari sappida maattaen.</i></dd>
+<dt id=""mwAzE"">I don't eat beef.</dt><dd id=""mwAzI""><i id=""mwAzM"">Naan beef/maattukkari sappida maattaen</i></dd>
+<dt id=""mwAzQ"">Can you make it ""lite"", please? (<i id=""mwAzU"">less oil/butter/lard</i>)</dt><dd id=""mwAzY""><i id=""mwAzc"">Ennna koriva uthunga</i></dd>
+<dt id=""mwAzg"">fixed-price meal</dt><dd id=""mwAzk""><i id=""mwAzo"">Allavu saapaadu</i></dd>
+<dt id=""mwAzs"">unlimited meal</dt><dd id=""mwAzw""><i id=""mwAz0"">Mulu saapaadu</i></dd>
+<dt id=""mwAz4"">à la carte</dt><dd id=""mwAz8"">à la carte (<i id=""mwA0A"">...</i>)</dd>
+<dt id=""mwA0E"">breakfast</dt><dd id=""mwA0I"">breakfast/kaaLai saapaadu</dd>
+<dt id=""mwA0M"">lunch</dt><dd id=""mwA0Q"">lunch (<i id=""mwA0U"">madhiam saapaadu</i>)</dd>
+<dt id=""mwA0Y"">tea (<i id=""mwA0c"">meal</i>)</dt><dd id=""mwA0g"">tea (<i id=""mwA0k"">theyneer</i>)</dd>
+<dt id=""mwA0o"">supper</dt><dd id=""mwA0s"">supper (<i id=""mwA0w"">maalai unavu</i>)</dd>
+<dt id=""mwA00"">I want _____.</dt><dd id=""mwA04""><i id=""mwA08"">Ennaku _____ vendum</i></dd>
+<dt id=""mwA1A"">I want a dish containing _____.</dt><dd id=""mwA1E"">I want a dish containing _____. (<i id=""mwA1I"">...</i>)</dd>
+<dt id=""mwA1M"">chicken</dt><dd id=""mwA1Q"">chicken (<i id=""mwA1U"">kozhi kunju</i>)</dd>
+<dt id=""mwA1Y"">beef</dt><dd id=""mwA1c"">beef (<i id=""mwA1g"">maatirachi</i>)</dd>
+<dt id=""mwA1k"">fish</dt><dd id=""mwA1o"">fish (<i id=""mwA1s"">meen</i>)</dd>
+<dt id=""mwA1w"">ham</dt><dd id=""mwA10"">ham (<i id=""mwA14"">...</i>)</dd>
+<dt id=""mwA18"">sausage</dt><dd id=""mwA2A"">sausage (<i id=""mwA2E"">...</i>)</dd>
+<dt id=""mwA2I"">cheese</dt><dd id=""mwA2M"">cheese (<i id=""mwA2Q"">Paalkatti</i>)</dd>
+<dt id=""mwA2U"">eggs</dt><dd id=""mwA2Y"">eggs (<i id=""mwA2c"">muttai</i>)</dd>
+<dt id=""mwA2g"">salad</dt><dd id=""mwA2k"">salad (<i id=""mwA2o"">pachai kaikari</i>)</dd>
+<dt id=""mwA2s"">(fresh) vegetables</dt><dd id=""mwA2w""><i id=""mwA20"">pachai kaikari</i></dd>
+<dt id=""mwA24"">(fresh) fruit</dt><dd id=""mwA28""><i id=""mwA3A"">pazham</i></dd>
+<dt id=""mwA3E"">bread</dt><dd id=""mwA3I"">bread (<i id=""mwA3M"">bannu</i>)</dd>
+<dt id=""mwA3Q"">toast</dt><dd id=""mwA3U"">toast (<i id=""mwA3Y"">muru murunu</i>)</dd>
+<dt id=""mwA3c"">noodles</dt><dd id=""mwA3g"">noodles (<i id=""mwA3k"">...</i>)</dd>
+<dt id=""mwA3o"">rice</dt><dd id=""mwA3s""><i id=""mwA3w"">Soru</i></dd>
+<dt id=""mwA30"">beans</dt><dd id=""mwA34"">beans (<i id=""mwA38"">avarai</i>)</dd>
+<dt id=""mwA4A"">May I have a glass of _____?</dt><dd id=""mwA4E""><i id=""mwA4I"">Ennakku oru glass ______ vennum.</i></dd>
+<dt id=""mwA4M"">May I have a cup of _____?</dt><dd id=""mwA4Q""><i id=""mwA4U"">Ennakku oru cup ______ vennum.</i></dd>
+<dt id=""mwA4Y"">May I have a bottle of _____?</dt><dd id=""mwA4c""><i id=""mwA4g"">Ennakku oru bottle ______ vennum.</i></dd>
+<dt id=""mwA4k"">coffee</dt><dd id=""mwA4o"">coffee (<i id=""mwA4s"">...</i>)</dd>
+<dt id=""mwA4w"">tea (<i id=""mwA40"">drink</i>)</dt><dd id=""mwA44"">teh / tea (<i id=""mwA48"">...</i>)</dd>
+<dt id=""mwA5A"">juice</dt><dd id=""mwA5E"">pazharasam / juice (<i id=""mwA5I"">...</i>)</dd>
+<dt id=""mwA5M"">(bubbly) water</dt><dd id=""mwA5Q""><i id=""mwA5U"">thanni</i></dd>
+<dt id=""mwA5Y"">water</dt><dd id=""mwA5c""><i id=""mwA5g"">thanni</i></dd>
+<dt id=""mwA5k"">beer</dt><dd id=""mwA5o"">beer (<i id=""mwA5s"">...</i>)</dd>
+<dt id=""mwA5w"">Toddy</dt><dd id=""mwA50"">""KALLU""</dd>
+<dt id=""mwA54"">red/white wine</dt><dd id=""mwA58"">red/white wine (<i id=""mwA6A"">...</i>)</dd>
+<dt id=""mwA6E"">May I have some _____?</dt><dd id=""mwA6I"">May I have some _____? (<i id=""mwA6M"">...</i>)</dd>
+<dt id=""mwA6Q"">salt</dt><dd id=""mwA6U""><i id=""mwA6Y"">uppu</i></dd>
+<dt id=""mwA6c"">black pepper</dt><dd id=""mwA6g""><i id=""mwA6k"">milagu</i></dd>
+<dt id=""mwA6o"">butter</dt><dd id=""mwA6s""><i id=""mwA6w"">vennai</i> (This some times can be an insulting word.)</dd>
+<dt id=""mwA60"">Excuse me, waiter? (<i id=""mwA64"">getting attention of server</i>)</dt><dd id=""mwA68"">Excuse me, waiter? (<i id=""mwA7A"">...</i>)</dd>
+<dt id=""mwA7E"">I'm finished.</dt><dd id=""mwA7I"">I'm finished. (<i id=""mwA7M"">naan mudithu vitean</i>)</dd>
+<dt id=""mwA7Q"">It was delicious.</dt><dd id=""mwA7U""><i id=""mwA7Y"">Rusiya irunthathu</i></dd>
+<dt id=""mwA7c"">Please clear the plates.</dt><dd id=""mwA7g""><i id=""mwA7k"">Plate clear panirunga</i></dd>
+<dt id=""mwA7o"">The check, please.</dt><dd id=""mwA7s"">The check, please. (<i id=""mwA7w"">...</i>)</dd></dl>
 
-</section><section data-mw-section-id="22" id="mwA70" aria-labelledby="Bars"><div class="mw-heading mw-heading3"><h3 id="Bars">Bars</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=22" title="Edit section: Bars"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwA74"><dt id="mwA78">Do you serve alcohol?</dt><dd id="mwA8A">(<i id="mwA8E">madhu inga kidaikkuma?</i>)</dd>
-<dt id="mwA8I">Is there any table servicer?</dt><dd id="mwA8M">(<i id="mwA8Q">YaravaDhu table servicer irukaanGala?</i>)</dd>
-<dt id="mwA8U">A beer/two beers, please.</dt><dd id="mwA8Y">(<i id="mwA8c">oru beer/rendu beers, dhayavu seidhu.</i>)</dd>
-<dt id="mwA8g">A glass of red/white wine, please.</dt><dd id="mwA8k">(<i id="mwA8o">oru glass sivappu/vellai wine, dhayavu seidhu.</i>)</dd>
-<dt id="mwA8s">A pint, please.</dt><dd id="mwA8w">(<i id="mwA80">oru pint, dhayavu seidhu.</i>)</dd>
-<dt id="mwA84">A bottle, please.</dt><dd id="mwA88">(<i id="mwA9A">oru bottle, dhayavu seidhu. </i>)</dd>
-<dt id="mwA9E">_____ (<i id="mwA9I">hard liquor</i>) and _____ (<i id="mwA9M">mixer</i>), please.</dt><dd id="mwA9Q">(<i id="mwA9U">_____ matrum _____, dhayavu seidhu.</i>)</dd>
-<dt id="mwA9Y">whiskey</dt><dd id="mwA9c">whiskey (<i id="mwA9g">...</i>)</dd>
-<dt id="mwA9k">rum</dt><dd id="mwA9o">rum ("...")</dd>
-<dt id="mwA9s">water</dt><dd id="mwA9w">("thanni")</dd>
-<dt id="mwA90">club soda</dt><dd id="mwA94">club soda (<i id="mwA98">...</i>)</dd>
-<dt id="mwA-A">tonic water</dt><dd id="mwA-E">tonic water (<i id="mwA-I">...</i>)</dd>
-<dt id="mwA-M">orange juice</dt><dd id="mwA-Q">orange juice (<i id="mwA-U">...</i>)</dd>
-<dt id="mwA-Y">Coke (<i id="mwA-c">soda</i>)</dt><dd id="mwA-g">Coke (<i id="mwA-k">...</i>)</dd>
-<dt id="mwA-o">Do you have any bar snacks?</dt><dd id="mwA-s">Do you have any bar snacks? ('inga snacks irukka thanni adikka')</dd>
-<dt id="mwA-w">One more, please.</dt><dd id="mwA-0"><i id="mwA-4">innumonu, dhayavu seidhu</i></dd>
-<dt id="mwA-8">please,one more</dt><dd id="mwA_A"><i id="mwA_E">dhayavu seidhu,innumonu</i></dd>
-<dt id="mwA_I">Another round, please.</dt><dd id="mwA_M">(<i id="mwA_Q">innum oru round, dhayavu seidhu </i>)</dd>
-<dt id="mwA_U">When is the closing time?</dt><dd id="mwA_Y">(<i id="mwA_c">entha manikku muduvinga? (or) mudum neram enna?</i>)</dd></dl>
+</section><section data-mw-section-id=""22"" id=""mwA70"" aria-labelledby=""Bars""><div class=""mw-heading mw-heading3""><h3 id=""Bars"">Bars</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=22"" title=""Edit section: Bars""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwA74""><dt id=""mwA78"">Do you serve alcohol?</dt><dd id=""mwA8A"">(<i id=""mwA8E"">madhu inga kidaikkuma?</i>)</dd>
+<dt id=""mwA8I"">Is there any table servicer?</dt><dd id=""mwA8M"">(<i id=""mwA8Q"">YaravaDhu table servicer irukaanGala?</i>)</dd>
+<dt id=""mwA8U"">A beer/two beers, please.</dt><dd id=""mwA8Y"">(<i id=""mwA8c"">oru beer/rendu beers, dhayavu seidhu.</i>)</dd>
+<dt id=""mwA8g"">A glass of red/white wine, please.</dt><dd id=""mwA8k"">(<i id=""mwA8o"">oru glass sivappu/vellai wine, dhayavu seidhu.</i>)</dd>
+<dt id=""mwA8s"">A pint, please.</dt><dd id=""mwA8w"">(<i id=""mwA80"">oru pint, dhayavu seidhu.</i>)</dd>
+<dt id=""mwA84"">A bottle, please.</dt><dd id=""mwA88"">(<i id=""mwA9A"">oru bottle, dhayavu seidhu. </i>)</dd>
+<dt id=""mwA9E"">_____ (<i id=""mwA9I"">hard liquor</i>) and _____ (<i id=""mwA9M"">mixer</i>), please.</dt><dd id=""mwA9Q"">(<i id=""mwA9U"">_____ matrum _____, dhayavu seidhu.</i>)</dd>
+<dt id=""mwA9Y"">whiskey</dt><dd id=""mwA9c"">whiskey (<i id=""mwA9g"">...</i>)</dd>
+<dt id=""mwA9k"">rum</dt><dd id=""mwA9o"">rum (""..."")</dd>
+<dt id=""mwA9s"">water</dt><dd id=""mwA9w"">(""thanni"")</dd>
+<dt id=""mwA90"">club soda</dt><dd id=""mwA94"">club soda (<i id=""mwA98"">...</i>)</dd>
+<dt id=""mwA-A"">tonic water</dt><dd id=""mwA-E"">tonic water (<i id=""mwA-I"">...</i>)</dd>
+<dt id=""mwA-M"">orange juice</dt><dd id=""mwA-Q"">orange juice (<i id=""mwA-U"">...</i>)</dd>
+<dt id=""mwA-Y"">Coke (<i id=""mwA-c"">soda</i>)</dt><dd id=""mwA-g"">Coke (<i id=""mwA-k"">...</i>)</dd>
+<dt id=""mwA-o"">Do you have any bar snacks?</dt><dd id=""mwA-s"">Do you have any bar snacks? ('inga snacks irukka thanni adikka')</dd>
+<dt id=""mwA-w"">One more, please.</dt><dd id=""mwA-0""><i id=""mwA-4"">innumonu, dhayavu seidhu</i></dd>
+<dt id=""mwA-8"">please,one more</dt><dd id=""mwA_A""><i id=""mwA_E"">dhayavu seidhu,innumonu</i></dd>
+<dt id=""mwA_I"">Another round, please.</dt><dd id=""mwA_M"">(<i id=""mwA_Q"">innum oru round, dhayavu seidhu </i>)</dd>
+<dt id=""mwA_U"">When is the closing time?</dt><dd id=""mwA_Y"">(<i id=""mwA_c"">entha manikku muduvinga? (or) mudum neram enna?</i>)</dd></dl>
 
-</section><section data-mw-section-id="23" id="mwA_g" aria-labelledby="Shopping"><div class="mw-heading mw-heading3"><h3 id="Shopping">Shopping</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=23" title="Edit section: Shopping"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwA_k"><dt id="mwA_o">Do you have this in my size?</dt><dd id="mwA_s">(<i id="mwA_w">Unga kitta indha madhiri en size/aalavu iruka</i>)</dd>
-<dt id="mwA_0">How much is this?</dt><dd id="mwA_4">(<i id="mwA_8">idhu yevalavu? (or) idhu/idhan vilai enna/yevalavu</i>)</dd>
-<dt id="mwBAA">That's too expensive.</dt><dd id="mwBAE">aadhu romba vilai athigam.</dd>
-<dt id="mwBAI">Would you take _____?</dt><dd id="mwBAM">_____ nengal eduppingala?</dd>
-<dt id="mwBAQ">expensive</dt><dd id="mwBAU">athigam</dd>
-<dt id="mwBAY">cheap</dt><dd id="mwBAc">koranjadhu</dd>
-<dt id="mwBAg">I can't afford it.</dt><dd id="mwBAk">naan kuduka mudiyadhu.</dd>
-<dt id="mwBAo">I don't want it.</dt><dd id="mwBAs">ennaku idhu vendaam.</dd>
-<dt id="mwBAw">You're cheating me.</dt><dd id="mwBA0">nee ennai yemathikkitu irrukirai.</dd>
-<dt id="mwBA4">I'm not interested.</dt><dd id="mwBA8">enakku viruppam illai.</dd>
-<dt id="mwBBA">OK, I'll take it.</dt><dd id="mwBBE">sari, naan idhai eduthu kolgiren.</dd>
-<dt id="mwBBI">Can I have a bag?</dt><dd id="mwBBM">ennaku oru pai thara mudiyuma.</dd>
-<dt id="mwBBQ">Do you ship (overseas)?</dt><dd id="mwBBU">neengal kadal kadanthu payanippavara.</dd>
-<dt id="mwBBY">I need...</dt><dd id="mwBBc">ennaku theyvai</dd>
-<dt id="mwBBg">...toothpaste.</dt><dd id="mwBBk">pal podi</dd>
-<dt id="mwBBo">...a toothbrush.</dt><dd id="mwBBs">...a toothbrush. (<i id="mwBBw">...</i>)</dd>
-<dt id="mwBB0">...tampons.</dt><dd id="mwBB4">...tampons. (<i id="mwBB8">...</i>)</dd>
-<dt id="mwBCA">...soap.</dt><dd id="mwBCE">...soap. (<i id="mwBCI">...</i>)</dd>
-<dt id="mwBCM">...shampoo.</dt><dd id="mwBCQ">...shampoo. (<i id="mwBCU">...</i>)</dd>
-<dt id="mwBCY">...pain reliever. (<i id="mwBCc">e.g., aspirin or ibuprofen</i>)</dt><dd id="mwBCg">vali nivarani marundhu.</dd>
-<dt id="mwBCk">...cold medicine.</dt><dd id="mwBCo">...Jalathosha marunthu. (<i id="mwBCs">...</i>)</dd>
-<dt id="mwBCw">...stomach medicine.</dt><dd id="mwBC0">vayiru vali marundhu.</dd>
-<dt id="mwBC4">...a razor.</dt><dd id="mwBC8">...a razor. (<i id="mwBDA">...</i>)</dd>
-<dt id="mwBDE">...an umbrella.</dt><dd id="mwBDI">kudai. (<i id="mwBDM">...</i>)</dd>
-<dt id="mwBDQ">...sunblock lotion.</dt><dd id="mwBDU">...sunblock lotion. (<i id="mwBDY">...</i>)</dd>
-<dt id="mwBDc">...a postcard.</dt><dd id="mwBDg">...oru Anjal Attai. (<i id="mwBDk">...</i>)</dd>
-<dt id="mwBDo">...postage stamps.</dt><dd id="mwBDs">...postage Anjal Thalai. (<i id="mwBDw">...</i>)</dd>
-<dt id="mwBD0">...batteries.</dt><dd id="mwBD4">...batteries. (<i id="mwBD8">...</i>)</dd>
-<dt id="mwBEA">...writing paper.</dt><dd id="mwBEE">Ezhuthum thaal.</dd>
-<dt id="mwBEI">...a pen.</dt><dd id="mwBEM">Ezhuthukol.</dd>
-<dt id="mwBEQ">...English-language books.</dt><dd id="mwBEU">...aangila putthagam.</dd>
-<dt id="mwBEY">...English-language magazines.</dt><dd id="mwBEc">aangila ithaz</dd>
-<dt id="mwBEg">...an English-language newspaper.</dt><dd id="mwBEk">aangila Seydhithaal.</dd>
-<dt id="mwBEo">...an English-English dictionary.</dt><dd id="mwBEs">aangila-angilam agaraadhi.</dd></dl>
+</section><section data-mw-section-id=""23"" id=""mwA_g"" aria-labelledby=""Shopping""><div class=""mw-heading mw-heading3""><h3 id=""Shopping"">Shopping</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=23"" title=""Edit section: Shopping""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwA_k""><dt id=""mwA_o"">Do you have this in my size?</dt><dd id=""mwA_s"">(<i id=""mwA_w"">Unga kitta indha madhiri en size/aalavu iruka</i>)</dd>
+<dt id=""mwA_0"">How much is this?</dt><dd id=""mwA_4"">(<i id=""mwA_8"">idhu yevalavu? (or) idhu/idhan vilai enna/yevalavu</i>)</dd>
+<dt id=""mwBAA"">That's too expensive.</dt><dd id=""mwBAE"">aadhu romba vilai athigam.</dd>
+<dt id=""mwBAI"">Would you take _____?</dt><dd id=""mwBAM"">_____ nengal eduppingala?</dd>
+<dt id=""mwBAQ"">expensive</dt><dd id=""mwBAU"">athigam</dd>
+<dt id=""mwBAY"">cheap</dt><dd id=""mwBAc"">koranjadhu</dd>
+<dt id=""mwBAg"">I can't afford it.</dt><dd id=""mwBAk"">naan kuduka mudiyadhu.</dd>
+<dt id=""mwBAo"">I don't want it.</dt><dd id=""mwBAs"">ennaku idhu vendaam.</dd>
+<dt id=""mwBAw"">You're cheating me.</dt><dd id=""mwBA0"">nee ennai yemathikkitu irrukirai.</dd>
+<dt id=""mwBA4"">I'm not interested.</dt><dd id=""mwBA8"">enakku viruppam illai.</dd>
+<dt id=""mwBBA"">OK, I'll take it.</dt><dd id=""mwBBE"">sari, naan idhai eduthu kolgiren.</dd>
+<dt id=""mwBBI"">Can I have a bag?</dt><dd id=""mwBBM"">ennaku oru pai thara mudiyuma.</dd>
+<dt id=""mwBBQ"">Do you ship (overseas)?</dt><dd id=""mwBBU"">neengal kadal kadanthu payanippavara.</dd>
+<dt id=""mwBBY"">I need...</dt><dd id=""mwBBc"">ennaku theyvai</dd>
+<dt id=""mwBBg"">...toothpaste.</dt><dd id=""mwBBk"">pal podi</dd>
+<dt id=""mwBBo"">...a toothbrush.</dt><dd id=""mwBBs"">...a toothbrush. (<i id=""mwBBw"">...</i>)</dd>
+<dt id=""mwBB0"">...tampons.</dt><dd id=""mwBB4"">...tampons. (<i id=""mwBB8"">...</i>)</dd>
+<dt id=""mwBCA"">...soap.</dt><dd id=""mwBCE"">...soap. (<i id=""mwBCI"">...</i>)</dd>
+<dt id=""mwBCM"">...shampoo.</dt><dd id=""mwBCQ"">...shampoo. (<i id=""mwBCU"">...</i>)</dd>
+<dt id=""mwBCY"">...pain reliever. (<i id=""mwBCc"">e.g., aspirin or ibuprofen</i>)</dt><dd id=""mwBCg"">vali nivarani marundhu.</dd>
+<dt id=""mwBCk"">...cold medicine.</dt><dd id=""mwBCo"">...Jalathosha marunthu. (<i id=""mwBCs"">...</i>)</dd>
+<dt id=""mwBCw"">...stomach medicine.</dt><dd id=""mwBC0"">vayiru vali marundhu.</dd>
+<dt id=""mwBC4"">...a razor.</dt><dd id=""mwBC8"">...a razor. (<i id=""mwBDA"">...</i>)</dd>
+<dt id=""mwBDE"">...an umbrella.</dt><dd id=""mwBDI"">kudai. (<i id=""mwBDM"">...</i>)</dd>
+<dt id=""mwBDQ"">...sunblock lotion.</dt><dd id=""mwBDU"">...sunblock lotion. (<i id=""mwBDY"">...</i>)</dd>
+<dt id=""mwBDc"">...a postcard.</dt><dd id=""mwBDg"">...oru Anjal Attai. (<i id=""mwBDk"">...</i>)</dd>
+<dt id=""mwBDo"">...postage stamps.</dt><dd id=""mwBDs"">...postage Anjal Thalai. (<i id=""mwBDw"">...</i>)</dd>
+<dt id=""mwBD0"">...batteries.</dt><dd id=""mwBD4"">...batteries. (<i id=""mwBD8"">...</i>)</dd>
+<dt id=""mwBEA"">...writing paper.</dt><dd id=""mwBEE"">Ezhuthum thaal.</dd>
+<dt id=""mwBEI"">...a pen.</dt><dd id=""mwBEM"">Ezhuthukol.</dd>
+<dt id=""mwBEQ"">...English-language books.</dt><dd id=""mwBEU"">...aangila putthagam.</dd>
+<dt id=""mwBEY"">...English-language magazines.</dt><dd id=""mwBEc"">aangila ithaz</dd>
+<dt id=""mwBEg"">...an English-language newspaper.</dt><dd id=""mwBEk"">aangila Seydhithaal.</dd>
+<dt id=""mwBEo"">...an English-English dictionary.</dt><dd id=""mwBEs"">aangila-angilam agaraadhi.</dd></dl>
 
-</section><section data-mw-section-id="24" id="mwBEw" aria-labelledby="Driving"><div class="mw-heading mw-heading3"><h3 id="Driving">Driving</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=24" title="Edit section: Driving"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div> 
-<dl id="mwBE0"><dt id="mwBE4">I want to rent a car.</dt><dd id="mwBE8">Vaadagaikku oru car venum. (<i id="mwBFA">...</i>)</dd>
-<dt id="mwBFE">Can I get insurance?</dt><dd id="mwBFI">Enakku kaapidu kidaikumA? (<i id="mwBFM">...</i>)</dd>
-<dt id="mwBFQ">stop (<i id="mwBFU">on a street sign</i>)</dt><dd id="mwBFY">Nillu (<i id="mwBFc">...</i>)</dd>
-<dt id="mwBFg">one way</dt><dd id="mwBFk">oru vazhi paadhai (<i id="mwBFo">...</i>)</dd>
-<dt id="mwBFs">yield</dt><dd id="mwBFw">vilaichal(<i id="mwBF0">...</i>)</dd>
-<dt id="mwBF4">no parking</dt><dd id="mwBF8">vaaganam nirkka thadai(<i id="mwBGA">...</i>)</dd>
-<dt id="mwBGE">speed limit</dt><dd id="mwBGI">vega thadai (<i id="mwBGM">...</i>)</dd>
-<dt id="mwBGQ">gas (<i id="mwBGU">petrol</i>) station</dt><dd id="mwBGY">erivayu nilayam (<i id="mwBGc">...</i>)</dd>
-<dt id="mwBGg">petrol</dt><dd id="mwBGk">petrol (<i id="mwBGo">...</i>)</dd>
-<dt id="mwBGs">diesel</dt><dd id="mwBGw">diesel (<i id="mwBG0">Diesel is the name who found Diesel...so it should be same in Tamil too</i>)</dd></dl>
+</section><section data-mw-section-id=""24"" id=""mwBEw"" aria-labelledby=""Driving""><div class=""mw-heading mw-heading3""><h3 id=""Driving"">Driving</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=24"" title=""Edit section: Driving""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div> 
+<dl id=""mwBE0""><dt id=""mwBE4"">I want to rent a car.</dt><dd id=""mwBE8"">Vaadagaikku oru car venum. (<i id=""mwBFA"">...</i>)</dd>
+<dt id=""mwBFE"">Can I get insurance?</dt><dd id=""mwBFI"">Enakku kaapidu kidaikumA? (<i id=""mwBFM"">...</i>)</dd>
+<dt id=""mwBFQ"">stop (<i id=""mwBFU"">on a street sign</i>)</dt><dd id=""mwBFY"">Nillu (<i id=""mwBFc"">...</i>)</dd>
+<dt id=""mwBFg"">one way</dt><dd id=""mwBFk"">oru vazhi paadhai (<i id=""mwBFo"">...</i>)</dd>
+<dt id=""mwBFs"">yield</dt><dd id=""mwBFw"">vilaichal(<i id=""mwBF0"">...</i>)</dd>
+<dt id=""mwBF4"">no parking</dt><dd id=""mwBF8"">vaaganam nirkka thadai(<i id=""mwBGA"">...</i>)</dd>
+<dt id=""mwBGE"">speed limit</dt><dd id=""mwBGI"">vega thadai (<i id=""mwBGM"">...</i>)</dd>
+<dt id=""mwBGQ"">gas (<i id=""mwBGU"">petrol</i>) station</dt><dd id=""mwBGY"">erivayu nilayam (<i id=""mwBGc"">...</i>)</dd>
+<dt id=""mwBGg"">petrol</dt><dd id=""mwBGk"">petrol (<i id=""mwBGo"">...</i>)</dd>
+<dt id=""mwBGs"">diesel</dt><dd id=""mwBGw"">diesel (<i id=""mwBG0"">Diesel is the name who found Diesel...so it should be same in Tamil too</i>)</dd></dl>
 
-</section><section data-mw-section-id="25" id="mwBG4" aria-labelledby="Authority"><div class="mw-heading mw-heading3"><h3 id="Authority">Authority</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=25" title="Edit section: Authority"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
-<dl id="mwBG8"><dt id="mwBHA">I haven't done anything wrong.</dt><dd id="mwBHE">Naan oru thappum seyya villai</dd>
-<dt id="mwBHI">It was a misunderstanding.</dt><dd id="mwBHM">Neenga thappa ninachuteenga. (<i id="mwBHQ">...</i>)</dd>
-<dt id="mwBHU">Where are you taking me?</dt><dd id="mwBHY">Ennai enga kootikittu poreenga</dd>
-<dt id="mwBHc">Am I under arrest?</dt><dd id="mwBHg">Ennai kaithu seyringala'</dd>
-<dt id="mwBHk">I am an American/Australian/British/Canadian citizen.</dt><dd id="mwBHo">naan oru America/Australia/British/Canadia kudimagan. (<i id="mwBHs">...</i>)</dd>
-<dt id="mwBHw">I want to talk to the American/Australian/British/Canadian embassy/consulate.</dt><dd id="mwBH0">naan America/Australia/British/Canadia embassy/consulate kitta pesanum. (<i id="mwBH4">...</i>)</dd>
-<dt id="mwBH8">I want to talk to a lawyer.</dt><dd id="mwBIA">Naan valakaringarodu pesa vendum</dd>
-<dt id="mwBIE">Can I just pay a fine now?</dt><dd id="mwBII">Naan ippothu abaratham kattalaama?</dd></dl>
+</section><section data-mw-section-id=""25"" id=""mwBG4"" aria-labelledby=""Authority""><div class=""mw-heading mw-heading3""><h3 id=""Authority"">Authority</h3><span class=""mw-editsection""><span class=""mw-editsection-bracket"">[</span><a href=""/w/index.php?title=Tamil_phrasebook&amp;action=edit&amp;section=25"" title=""Edit section: Authority""><span>edit</span></a><span class=""mw-editsection-bracket"">]</span></span></div>
+<dl id=""mwBG8""><dt id=""mwBHA"">I haven't done anything wrong.</dt><dd id=""mwBHE"">Naan oru thappum seyya villai</dd>
+<dt id=""mwBHI"">It was a misunderstanding.</dt><dd id=""mwBHM"">Neenga thappa ninachuteenga. (<i id=""mwBHQ"">...</i>)</dd>
+<dt id=""mwBHU"">Where are you taking me?</dt><dd id=""mwBHY"">Ennai enga kootikittu poreenga</dd>
+<dt id=""mwBHc"">Am I under arrest?</dt><dd id=""mwBHg"">Ennai kaithu seyringala'</dd>
+<dt id=""mwBHk"">I am an American/Australian/British/Canadian citizen.</dt><dd id=""mwBHo"">naan oru America/Australia/British/Canadia kudimagan. (<i id=""mwBHs"">...</i>)</dd>
+<dt id=""mwBHw"">I want to talk to the American/Australian/British/Canadian embassy/consulate.</dt><dd id=""mwBH0"">naan America/Australia/British/Canadia embassy/consulate kitta pesanum. (<i id=""mwBH4"">...</i>)</dd>
+<dt id=""mwBH8"">I want to talk to a lawyer.</dt><dd id=""mwBIA"">Naan valakaringarodu pesa vendum</dd>
+<dt id=""mwBIE"">Can I just pay a fine now?</dt><dd id=""mwBII"">Naan ippothu abaratham kattalaama?</dd></dl>
