@@ -1,3 +1,29 @@
+"Introduction (Wikivoyage Phrasebook Polish)"|"<p>This deck has taken words outlined in the Polish Phrasebook of the <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage Phrasebook</a> pages and put them into a form which can be easily learnt/revised using <a href=""https://apps.ankiweb.net/"">Anki</a> a cross platform app specifically designed for long term knowledge retention.</p>
+<h2>Notes</h2>
+<p>Please note the modifications which have been made &amp; where you can find updates.</p>
+<ol align=""left"">
+<li>All the vocabulary from each language has been arranged in a way that can be easily learnt from Anki, separated into decks for each language</li>
+<li>Any updates, corrections or translations to the deck will be available at <a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards""></a><a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards"">https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards</a> so do return periodically to check if you have the latest version.</li>
+<li>Modifications from the original work includes typo correction, card merging &amp; consistency consolidation (see the commit history for the specific changes)</li>
+</ol>
+<p>Feel free to share the deck and give the repository a star so more people are likely to see this work and can get the most out of it.</p>
+<h2>Usage</h2>
+<p>If you want to just learn the words, download <a href=""https://apps.ankiweb.net/"">Anki</a> on your device of choice and open the .apkg file to add it into your collection. You can choose to download the whole texbook as a single deck or you can download it a language at a time from the individual language files in the ""APKG"" folder for the relevant language. If you wish to build the deck from scratch you will need to import the .txt file via the desktop with HTML enabled and the separator to be ""|"".</p>
+<p>Watch our video on an Introduction to Anki for a complete overview -&gt; <a href=""https://www.youtube.com/watch?v=Dji_h7PILrw"">https://www.youtube.com/watch?v=Dji_h7PILrw</a></p>
+<h2>License</h2>
+<p>Unless otherwise specified, everything in this repository is covered by the following licence:</p>
+<p>This work was based on the work <em><strong>Phrasebooks</strong></em> by <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage</a>, licensed under a <a href=""https://creativecommons.org/licenses/by-sa/4.0/"">Creative Commons Attribution-ShareAlike License</a>.</p>
+<p>To see this work in full go to <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">https://en.wikivoyage.org/wiki/Phrasebooks</a></p>
+<hr>
+<b>
+<div align=""center"">
+    The creation, maintenance and continued development of this project is made possible
+    <br>
+    thanks to our <a href=""http://patreon.com/darigovresearch"">Patreon</a> and <a href=""https://www.darigovresearch.com/donate"">Direct</a> supporters!
+    <br>
+    Consider joining them if you think this project has earned it!
+</div>
+</b>"
 <b id=""mwBg"">Polish</b> (<i id=""mwBw"">polski</i>) is the official language of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Poland"" title=""Poland"" id=""mwCA"">Poland</a>, a country of 38.5 million people and is also used by some of the 10 million Polish diaspora around the world. It is understood and can be used for communication in the western parts of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Ukraine"" title=""Ukraine"" id=""mwCQ"">Ukraine</a>, <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Belarus"" title=""Belarus"" id=""mwCg"">Belarus</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Lithuania"" title=""Lithuania"" id=""mwCw"">Lithuania</a>. Polish is a West Slavic language and the closest similar languages are those of Poland's neighbours: <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Czech_phrasebook"" title=""Czech phrasebook"" id=""mwDA"">Czech</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Slovak_phrasebook"" title=""Slovak phrasebook"" id=""mwDQ"">Slovak</a>. The Polish language has also strongly influenced the East Slavic <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Ukrainian_phrasebook"" title=""Ukrainian phrasebook"" id=""mwDg"">Ukrainian</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Belarusian_phrasebook"" title=""Belarusian phrasebook"" id=""mwDw"">Belarusian</a> languages. </p>
 
 <p id=""mwEA"">The language is unique in that it retains the nasal sounds lost in other Slavic languages and uses a unique diacritic mark, an ogonek (a ""little tail"") attached to a and e to express them. It is also noted for its consonant clusters with similar-sounding affricates and fricatives, some of which may cause some serious pronunciation difficulties. On the other hand, there are only 8 vowels in Polish, (a, e, i, o, u, y + nasals ą, ę) as compared to some 20 in RP English and the pronunciation follows a set of rules, so it can be read from the spelling of a word.</p>
