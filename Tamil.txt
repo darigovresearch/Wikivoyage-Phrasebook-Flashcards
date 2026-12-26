@@ -1,3 +1,29 @@
+"Introduction (Wikivoyage Phrasebook Tamil)"|"<p>This deck has taken words outlined in the Tamil Phrasebook of the <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage Phrasebook</a> pages and put them into a form which can be easily learnt/revised using <a href=""https://apps.ankiweb.net/"">Anki</a> a cross platform app specifically designed for long term knowledge retention.</p>
+<h2>Notes</h2>
+<p>Please note the modifications which have been made &amp; where you can find updates.</p>
+<ol align=""left"">
+<li>All the vocabulary from each language has been arranged in a way that can be easily learnt from Anki, separated into decks for each language</li>
+<li>Any updates, corrections or translations to the deck will be available at <a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards""></a><a href=""https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards"">https://github.com/darigovresearch/Wikivoyage-Phrasebook-Flashcards</a> so do return periodically to check if you have the latest version.</li>
+<li>Modifications from the original work includes typo correction, card merging &amp; consistency consolidation (see the commit history for the specific changes)</li>
+</ol>
+<p>Feel free to share the deck and give the repository a star so more people are likely to see this work and can get the most out of it.</p>
+<h2>Usage</h2>
+<p>If you want to just learn the words, download <a href=""https://apps.ankiweb.net/"">Anki</a> on your device of choice and open the .apkg file to add it into your collection. You can choose to download the whole texbook as a single deck or you can download it a language at a time from the individual language files in the ""APKG"" folder for the relevant language. If you wish to build the deck from scratch you will need to import the .txt file via the desktop with HTML enabled and the separator to be ""|"".</p>
+<p>Watch our video on an Introduction to Anki for a complete overview -&gt; <a href=""https://www.youtube.com/watch?v=Dji_h7PILrw"">https://www.youtube.com/watch?v=Dji_h7PILrw</a></p>
+<h2>License</h2>
+<p>Unless otherwise specified, everything in this repository is covered by the following licence:</p>
+<p>This work was based on the work <em><strong>Phrasebooks</strong></em> by <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">Wikivoyage</a>, licensed under a <a href=""https://creativecommons.org/licenses/by-sa/4.0/"">Creative Commons Attribution-ShareAlike License</a>.</p>
+<p>To see this work in full go to <a href=""https://en.wikivoyage.org/wiki/Phrasebooks"">https://en.wikivoyage.org/wiki/Phrasebooks</a></p>
+<hr>
+<b>
+<div align=""center"">
+    The creation, maintenance and continued development of this project is made possible
+    <br>
+    thanks to our <a href=""http://patreon.com/darigovresearch"">Patreon</a> and <a href=""https://www.darigovresearch.com/donate"">Direct</a> supporters!
+    <br>
+    Consider joining them if you think this project has earned it!
+</div>
+</b>"
 <b id=""mwBg"">Tamil</b> (தமிழ் tamiḻ) is the language closest to Proto-Dravidian among the Dravidian language family. Spoken predominantly by Tamils in India, Sri Lanka, Malaysia, and Singapore, it has smaller communities of speakers in many other countries. As of 1996, it was the eighteenth most spoken language, with over 74 million speakers worldwide. It is one of the official languages of <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/India"" title=""India"" id=""mwBw"">India</a>, <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Singapore"" title=""Singapore"" id=""mwCA"">Singapore</a> and <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Sri_Lanka"" title=""Sri Lanka"" id=""mwCQ"">Sri Lanka</a>.</p>
 <figure class=""mw-default-size"" typeof=""mw:File/Thumb"" id=""mwCg""><a href=""https://en.wikivoyage.org/wiki/File:Idioma_tamil.png"" class=""mw-file-description"" id=""mwCw""><img resource=""https://en.wikivoyage.org/wiki/File:Idioma_tamil.png"" src=""//thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Idioma_tamil.png/250px-Idioma_tamil.png?utm_source=en.wikivoyage.org&amp;utm_campaign=parser&amp;utm_content=thumbnail"" decoding=""async"" loading=""lazy"" srcset=""//upload.wikimedia.org/wikipedia/commons/3/31/Idioma_tamil.png?utm_source=en.wikivoyage.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled 2x"" data-file-width=""399"" data-file-height=""344"" data-file-type=""bitmap"" height=""216"" width=""250"" class=""mw-file-element"" id=""mwDA""/></a><figcaption id=""mwDQ"">Distribution of Tamil speakers (Majority language in dark blue, minority language in light blue).</figcaption></figure>
 <p id=""mwDg"">Tamil is one of the longest surviving classical languages in the world. It has been described as ""the only language of contemporary India which is recognizably continuous with a classical past"" and having ""one of the richest literatures in the world"". Tamil literature has existed for over 2000 years. The earliest epigraphic records found on rock edicts and hero stones date from around the 3rd century BCE. The earliest period of Tamil literature, Sangam literature, is dated from ca. 300 BCE – 300 CE. Tamil language inscriptions written c. 1st century BCE and 2nd century CE have been discovered in Egypt, Sri Lanka and Thailand. The two earliest manuscripts from India, to be acknowledged and registered by UNESCO Memory of the World register in 1997 and 2005 were in Tamil. More than 55% of the epigraphical inscriptions (about 55,000) found by the Archaeological Survey of India are in the Tamil language. According to a 2001 survey, there were 1,863 newspapers published in Tamil, of which 353 were dailies. It has the oldest extant literature amongst other Dravidian languages. The variety and quality of classical Tamil literature has led to its being described as ""one of the great classical traditions and literatures of the world.""</p>
