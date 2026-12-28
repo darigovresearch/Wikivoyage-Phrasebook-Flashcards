@@ -189,209 +189,209 @@ What should you know about pronounciation in Romanian?|"<p id=""mw0Q"">Romanian 
 
 <p id=""mw1Q"">Questions in Romanian that end with a verb often use a rising tone on the last syllable or two.</p>
 "
-"<dt id=""mw2A"">a</dt>"|"<dd id=""mw2Q"">somewhat like l<b id=""mw2g"">o</b>t or a p<b id=""mw2w"">a</b>lm <span about=""#mwt5"" typeof=""mw:Transclusion"" id=""mw3A"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ä""}},""i"":0}}]}'>(</span><small about=""#mwt5""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt5""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt5"">ä</span><span about=""#mwt5"">)</span></dd>"
-"<dt id=""mw3Q"">e</dt>"|"<dd id=""mw3g"">in between dr<b id=""mw3w"">e</b>ss and f<b id=""mw4A"">a</b>ce <span about=""#mwt6"" typeof=""mw:Transclusion"" id=""mw4Q"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""e̞""}},""i"":0}}]}'>(</span><small about=""#mwt6""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt6""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt6"">e̞</span><span about=""#mwt6"">)</span>. However, it is not a diphthong like the vowel in ""face"" is in most accents of English.<br id=""mw4g""/>When the word begins with an 'e' and it is a form of ""a fi"" (to be) or a pronoun, it is like <b id=""mw4w"">ye</b>ll <span about=""#mwt7"" typeof=""mw:Transclusion"" id=""mw5A"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""je̞""}},""i"":0}}]}'>(</span><small about=""#mwt7""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt7""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt7"">je̞</span><span about=""#mwt7"">)</span></dd>"
-"<dt id=""mw5Q"">i</dt>"|"<dd id=""mw5g"">like b<b id=""mw5w"">ee</b>p when in the middle or start of a word <span about=""#mwt8"" typeof=""mw:Transclusion"" id=""mw6A"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""i""}},""i"":0}}]}'>(</span><small about=""#mwt8""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt8""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt8"">i</span><span about=""#mwt8"">)</span>.<br id=""mw6Q""/>When at the end, it is barely sounded - for example, in the word <i id=""mw6g"">Bucure<span typeof=""mw:Entity"" id=""mw6w"">ş</span>ti</i>, it is pronounced <i id=""mw7A"">Boo-KOO-resht</i> with a very short and slight <i id=""mw7Q"">i</i> - never pronounce it as <i id=""mw7g"">Boo-KOO-reshtee</i>. The terminal ""i"" causes a slight ""softening"" of the preceding consonant <span about=""#mwt9"" typeof=""mw:Transclusion"" id=""mw7w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ʲ""}},""i"":0}}]}'>(</span><small about=""#mwt9""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt9""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt9"">ʲ</span><span about=""#mwt9"">)</span>. (If this is too difficult, don't pronounce the i at all.)  The few Romanian words with a very strong terminal ""i"" sound are spelled with a double ""i"" (""ii"").</dd>"
-"<dt id=""mw8A"">o</dt>"|"<dd id=""mw8Q"">like a p<b id=""mw8g"">o</b>rt <span about=""#mwt10"" typeof=""mw:Transclusion"" id=""mw8w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""o̞""}},""i"":0}}]}'>(</span><small about=""#mwt10""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt10""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt10"">o̞</span><span about=""#mwt10"">)</span></dd>"
-"<dt id=""mw9A"">u</dt>"|"<dd id=""mw9Q"">like a g<b id=""mw9g"">oo</b>se <span about=""#mwt11"" typeof=""mw:Transclusion"" id=""mw9w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""u""}},""i"":0}}]}'>(</span><small about=""#mwt11""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt11""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt11"">u</span><span about=""#mwt11"">)</span></dd>"
-"<dt id=""mw-A"">ă</dt>"|"<dd id=""mw-Q"">like <b id=""mw-g"">a</b>bout <span about=""#mwt12"" typeof=""mw:Transclusion"" id=""mw-w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ə""}},""i"":0}}]}'>(</span><small about=""#mwt12""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt12""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt12"">ə</span><span about=""#mwt12"">)</span></dd>"
-"<dt id=""mw_A"">â, î</dt>"|"<dd id=""mw_Q"">somewhat like ros<b id=""mw_g"">e</b>s <span about=""#mwt13"" typeof=""mw:Transclusion"" id=""mw_w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ɨ""}},""i"":0}}]}'>(</span><small about=""#mwt13""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt13""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt13"">ɨ</span><span about=""#mwt13"">)</span>. <b id=""mwAQA"">î</b> is used at the beginning and at the end of words, <b id=""mwAQE"">â</b> in all other cases.</dd>"
-<dt id=""mwAQQ"">b</dt>|"<dd id=""mwAQU"">like 'b' in ""bed"" <span about=""#mwt14"" typeof=""mw:Transclusion"" id=""mwAQY"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""b""}},""i"":0}}]}'>(</span><small about=""#mwt14""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt14""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt14"">b</span><span about=""#mwt14"">)</span></dd>"
-<dt id=""mwAQc"">c</dt>|"<dd id=""mwAQg"">like 'ch' in ""cheese"" (like Italian 'c') when followed by 'e' or 'i', otherwise like 'k' <span about=""#mwt15"" typeof=""mw:Transclusion"" id=""mwAQk"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""tʃ""}},""i"":0}}]}'>(</span><small about=""#mwt15""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt15""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt15"">tʃ</span><span about=""#mwt15"">)</span></dd>"
-<dt id=""mwAQo"">d</dt>|"<dd id=""mwAQs"">like 'd' in ""dog"" <span about=""#mwt16"" typeof=""mw:Transclusion"" id=""mwAQw"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""d""}},""i"":0}}]}'>(</span><small about=""#mwt16""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt16""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt16"">d</span><span about=""#mwt16"">)</span></dd>"
-<dt id=""mwAQ0"">f</dt>|"<dd id=""mwAQ4"">like 'f' in ""federation"" <span about=""#mwt17"" typeof=""mw:Transclusion"" id=""mwAQ8"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""f""}},""i"":0}}]}'>(</span><small about=""#mwt17""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt17""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt17"">f</span><span about=""#mwt17"">)</span></dd>"
-<dt id=""mwARA"">g</dt>|"<dd id=""mwARE"">like 'g' in ""gym"" when followed by 'e' or 'i', otherwise like 'g' in ""gear"" <span about=""#mwt18"" typeof=""mw:Transclusion"" id=""mwARI"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ɡ""}},""i"":0}}]}'>(</span><small about=""#mwt18""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt18""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt18"">ɡ</span><span about=""#mwt18"">)</span></dd>"
-<dt id=""mwARM"">h</dt>|"<dd id=""mwARQ"">like 'h' in ""help"" (never silent in Romanian) <span about=""#mwt19"" typeof=""mw:Transclusion"" id=""mwARU"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""h""}},""i"":0}}]}'>(</span><small about=""#mwt19""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt19""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt19"">h</span><span about=""#mwt19"">)</span></dd>"
-<dt id=""mwARY"">j</dt>|"<dd id=""mwARc"">like the French 'j' in ""Bonjour"" - English equivalent is the ""s"" in ""pleasure"" <span about=""#mwt20"" typeof=""mw:Transclusion"" id=""mwARg"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ʒ""}},""i"":0}}]}'>(</span><small about=""#mwt20""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt20""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt20"">ʒ</span><span about=""#mwt20"">)</span></dd>"
-<dt id=""mwARk"">k</dt>|"<dd id=""mwARo"">like 'c' in ""chord"" <span about=""#mwt21"" typeof=""mw:Transclusion"" id=""mwARs"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""k""}},""i"":0}}]}'>(</span><small about=""#mwt21""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt21""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt21"">k</span><span about=""#mwt21"">)</span></dd>"
-<dt id=""mwARw"">l</dt>|"<dd id=""mwAR0"">like 'l' in ""love"" <span about=""#mwt22"" typeof=""mw:Transclusion"" id=""mwAR4"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""l""}},""i"":0}}]}'>(</span><small about=""#mwt22""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt22""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt22"">l</span><span about=""#mwt22"">)</span></dd>"
-<dt id=""mwAR8"">m</dt>|"<dd id=""mwASA"">like 'm' in ""mother"" <span about=""#mwt23"" typeof=""mw:Transclusion"" id=""mwASE"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""m""}},""i"":0}}]}'>(</span><small about=""#mwt23""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt23""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt23"">m</span><span about=""#mwt23"">)</span></dd>"
-<dt id=""mwASI"">n</dt>|"<dd id=""mwASM"">like 'n' in ""nice"" <span about=""#mwt24"" typeof=""mw:Transclusion"" id=""mwASQ"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""n""}},""i"":0}}]}'>(</span><small about=""#mwt24""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt24""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt24"">n</span><span about=""#mwt24"">)</span></dd>"
-<dt id=""mwASU"">p</dt>|"<dd id=""mwASY"">like 'p' in ""spit"" <span about=""#mwt25"" typeof=""mw:Transclusion"" id=""mwASc"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""p""}},""i"":0}}]}'>(</span><small about=""#mwt25""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt25""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt25"">p</span><span about=""#mwt25"">)</span></dd>"
-<dt id=""mwASg"">q</dt>|"<dd id=""mwASk"">like 'k' in ""sketch"" (this letter is rarely used in Romanian)</dd>"
-<dt id=""mwASo"">r</dt>|"<dd id=""mwASs"">like 'r' in ""Roma"" <span about=""#mwt26"" typeof=""mw:Transclusion"" id=""mwASw"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""r""}},""i"":0}}]}'>(</span><small about=""#mwt26""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt26""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt26"">r</span><span about=""#mwt26"">)</span></dd>"
-<dt id=""mwAS0"">s</dt>|"<dd id=""mwAS4"">like 's' in ""snake"" <span about=""#mwt27"" typeof=""mw:Transclusion"" id=""mwAS8"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""s""}},""i"":0}}]}'>(</span><small about=""#mwt27""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt27""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt27"">s</span><span about=""#mwt27"">)</span></dd>"
-<dt id=""mwATA"">ș</dt>|"<dd id=""mwATE"">like 'sh' in ""lush"" <span about=""#mwt28"" typeof=""mw:Transclusion"" id=""mwATI"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ʃ""}},""i"":0}}]}'>(</span><small about=""#mwt28""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt28""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt28"">ʃ</span><span about=""#mwt28"">)</span></dd>"
-<dt id=""mwATM"">ț</dt>|"<dd id=""mwATQ"">similar to 'ts' in ""cats"" <span about=""#mwt29"" typeof=""mw:Transclusion"" id=""mwATU"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ts""}},""i"":0}}]}'>(</span><small about=""#mwt29""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt29""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt29"">ts</span><span about=""#mwt29"">)</span></dd>"
-<dt id=""mwATY"">t</dt>|"<dd id=""mwATc"">like 't' in ""stand"" <span about=""#mwt30"" typeof=""mw:Transclusion"" id=""mwATg"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""t""}},""i"":0}}]}'>(</span><small about=""#mwt30""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt30""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt30"">t</span><span about=""#mwt30"">)</span></dd>"
-<dt id=""mwATk"">v</dt>|"<dd id=""mwATo"">like 'v' in ""very"" <span about=""#mwt31"" typeof=""mw:Transclusion"" id=""mwATs"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""v""}},""i"":0}}]}'>(</span><small about=""#mwt31""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt31""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt31"">v</span><span about=""#mwt31"">)</span></dd>"
-<dt id=""mwATw"">w</dt>|"<dd id=""mwAT0"">like 'v' in ""very"" <span about=""#mwt32"" typeof=""mw:Transclusion"" id=""mwAT4"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""v""}},""i"":0}}]}'>(</span><small about=""#mwt32""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt32""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt32"">v</span><span about=""#mwt32"">)</span> or ""w"" in English loanwords</dd>"
-<dt id=""mwAT8"">x</dt>|"<dd id=""mwAUA"">like 'cks' in ""picks"", sometimes 'gs' in ""pigs""</dd>"
-<dt id=""mwAUE"">y</dt>|"<dd id=""mwAUI"">like 'i' in ""dip""</dd>"
-<dt id=""mwAUM"">z</dt>|"<dd id=""mwAUQ"">like 'z' in ""fizz"" <span about=""#mwt33"" typeof=""mw:Transclusion"" id=""mwAUU"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""z""}},""i"":0}}]}'>(</span><small about=""#mwt33""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt33""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt33"">z</span><span about=""#mwt33"">)</span></dd>"
+a|"somewhat like l<b id=""mw2g"">o</b>t or a p<b id=""mw2w"">a</b>lm <span about=""#mwt5"" typeof=""mw:Transclusion"" id=""mw3A"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ä""}},""i"":0}}]}'>(</span><small about=""#mwt5""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt5""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt5"">ä</span><span about=""#mwt5"">)</span>"
+e|"in between dr<b id=""mw3w"">e</b>ss and f<b id=""mw4A"">a</b>ce <span about=""#mwt6"" typeof=""mw:Transclusion"" id=""mw4Q"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""e̞""}},""i"":0}}]}'>(</span><small about=""#mwt6""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt6""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt6"">e̞</span><span about=""#mwt6"">)</span>. However, it is not a diphthong like the vowel in ""face"" is in most accents of English.<br id=""mw4g""/>When the word begins with an 'e' and it is a form of ""a fi"" (to be) or a pronoun, it is like <b id=""mw4w"">ye</b>ll <span about=""#mwt7"" typeof=""mw:Transclusion"" id=""mw5A"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""je̞""}},""i"":0}}]}'>(</span><small about=""#mwt7""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt7""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt7"">je̞</span><span about=""#mwt7"">)</span>"
+i|"like b<b id=""mw5w"">ee</b>p when in the middle or start of a word <span about=""#mwt8"" typeof=""mw:Transclusion"" id=""mw6A"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""i""}},""i"":0}}]}'>(</span><small about=""#mwt8""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt8""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt8"">i</span><span about=""#mwt8"">)</span>.<br id=""mw6Q""/>When at the end, it is barely sounded - for example, in the word <i id=""mw6g"">Bucure<span typeof=""mw:Entity"" id=""mw6w"">ş</span>ti</i>, it is pronounced <i id=""mw7A"">Boo-KOO-resht</i> with a very short and slight <i id=""mw7Q"">i</i> - never pronounce it as <i id=""mw7g"">Boo-KOO-reshtee</i>. The terminal ""i"" causes a slight ""softening"" of the preceding consonant <span about=""#mwt9"" typeof=""mw:Transclusion"" id=""mw7w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ʲ""}},""i"":0}}]}'>(</span><small about=""#mwt9""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt9""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt9"">ʲ</span><span about=""#mwt9"">)</span>. (If this is too difficult, don't pronounce the i at all.)  The few Romanian words with a very strong terminal ""i"" sound are spelled with a double ""i"" (""ii"")."
+o|"like a p<b id=""mw8g"">o</b>rt <span about=""#mwt10"" typeof=""mw:Transclusion"" id=""mw8w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""o̞""}},""i"":0}}]}'>(</span><small about=""#mwt10""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt10""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt10"">o̞</span><span about=""#mwt10"">)</span>"
+u|"like a g<b id=""mw9g"">oo</b>se <span about=""#mwt11"" typeof=""mw:Transclusion"" id=""mw9w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""u""}},""i"":0}}]}'>(</span><small about=""#mwt11""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt11""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt11"">u</span><span about=""#mwt11"">)</span>"
+ă|"like <b id=""mw-g"">a</b>bout <span about=""#mwt12"" typeof=""mw:Transclusion"" id=""mw-w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ə""}},""i"":0}}]}'>(</span><small about=""#mwt12""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt12""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt12"">ə</span><span about=""#mwt12"">)</span>"
+â, î|"somewhat like ros<b id=""mw_g"">e</b>s <span about=""#mwt13"" typeof=""mw:Transclusion"" id=""mw_w"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ɨ""}},""i"":0}}]}'>(</span><small about=""#mwt13""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt13""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt13"">ɨ</span><span about=""#mwt13"">)</span>. <b id=""mwAQA"">î</b> is used at the beginning and at the end of words, <b id=""mwAQE"">â</b> in all other cases."
+b|"like 'b' in ""bed"" <span about=""#mwt14"" typeof=""mw:Transclusion"" id=""mwAQY"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""b""}},""i"":0}}]}'>(</span><small about=""#mwt14""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt14""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt14"">b</span><span about=""#mwt14"">)</span>"
+c|"like 'ch' in ""cheese"" (like Italian 'c') when followed by 'e' or 'i', otherwise like 'k' <span about=""#mwt15"" typeof=""mw:Transclusion"" id=""mwAQk"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""tʃ""}},""i"":0}}]}'>(</span><small about=""#mwt15""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt15""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt15"">tʃ</span><span about=""#mwt15"">)</span>"
+d|"like 'd' in ""dog"" <span about=""#mwt16"" typeof=""mw:Transclusion"" id=""mwAQw"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""d""}},""i"":0}}]}'>(</span><small about=""#mwt16""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt16""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt16"">d</span><span about=""#mwt16"">)</span>"
+f|"like 'f' in ""federation"" <span about=""#mwt17"" typeof=""mw:Transclusion"" id=""mwAQ8"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""f""}},""i"":0}}]}'>(</span><small about=""#mwt17""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt17""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt17"">f</span><span about=""#mwt17"">)</span>"
+g|"like 'g' in ""gym"" when followed by 'e' or 'i', otherwise like 'g' in ""gear"" <span about=""#mwt18"" typeof=""mw:Transclusion"" id=""mwARI"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ɡ""}},""i"":0}}]}'>(</span><small about=""#mwt18""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt18""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt18"">ɡ</span><span about=""#mwt18"">)</span>"
+h|"like 'h' in ""help"" (never silent in Romanian) <span about=""#mwt19"" typeof=""mw:Transclusion"" id=""mwARU"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""h""}},""i"":0}}]}'>(</span><small about=""#mwt19""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt19""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt19"">h</span><span about=""#mwt19"">)</span>"
+j|"like the French 'j' in ""Bonjour"" - English equivalent is the ""s"" in ""pleasure"" <span about=""#mwt20"" typeof=""mw:Transclusion"" id=""mwARg"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ʒ""}},""i"":0}}]}'>(</span><small about=""#mwt20""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt20""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt20"">ʒ</span><span about=""#mwt20"">)</span>"
+k|"like 'c' in ""chord"" <span about=""#mwt21"" typeof=""mw:Transclusion"" id=""mwARs"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""k""}},""i"":0}}]}'>(</span><small about=""#mwt21""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt21""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt21"">k</span><span about=""#mwt21"">)</span>"
+l|"like 'l' in ""love"" <span about=""#mwt22"" typeof=""mw:Transclusion"" id=""mwAR4"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""l""}},""i"":0}}]}'>(</span><small about=""#mwt22""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt22""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt22"">l</span><span about=""#mwt22"">)</span>"
+m|"like 'm' in ""mother"" <span about=""#mwt23"" typeof=""mw:Transclusion"" id=""mwASE"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""m""}},""i"":0}}]}'>(</span><small about=""#mwt23""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt23""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt23"">m</span><span about=""#mwt23"">)</span>"
+n|"like 'n' in ""nice"" <span about=""#mwt24"" typeof=""mw:Transclusion"" id=""mwASQ"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""n""}},""i"":0}}]}'>(</span><small about=""#mwt24""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt24""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt24"">n</span><span about=""#mwt24"">)</span>"
+p|"like 'p' in ""spit"" <span about=""#mwt25"" typeof=""mw:Transclusion"" id=""mwASc"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""p""}},""i"":0}}]}'>(</span><small about=""#mwt25""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt25""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt25"">p</span><span about=""#mwt25"">)</span>"
+q|"like 'k' in ""sketch"" (this letter is rarely used in Romanian)"
+r|"like 'r' in ""Roma"" <span about=""#mwt26"" typeof=""mw:Transclusion"" id=""mwASw"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""r""}},""i"":0}}]}'>(</span><small about=""#mwt26""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt26""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt26"">r</span><span about=""#mwt26"">)</span>"
+s|"like 's' in ""snake"" <span about=""#mwt27"" typeof=""mw:Transclusion"" id=""mwAS8"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""s""}},""i"":0}}]}'>(</span><small about=""#mwt27""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt27""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt27"">s</span><span about=""#mwt27"">)</span>"
+ș|"like 'sh' in ""lush"" <span about=""#mwt28"" typeof=""mw:Transclusion"" id=""mwATI"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ʃ""}},""i"":0}}]}'>(</span><small about=""#mwt28""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt28""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt28"">ʃ</span><span about=""#mwt28"">)</span>"
+ț|"similar to 'ts' in ""cats"" <span about=""#mwt29"" typeof=""mw:Transclusion"" id=""mwATU"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""ts""}},""i"":0}}]}'>(</span><small about=""#mwt29""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt29""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt29"">ts</span><span about=""#mwt29"">)</span>"
+t|"like 't' in ""stand"" <span about=""#mwt30"" typeof=""mw:Transclusion"" id=""mwATg"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""t""}},""i"":0}}]}'>(</span><small about=""#mwt30""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt30""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt30"">t</span><span about=""#mwt30"">)</span>"
+v|"like 'v' in ""very"" <span about=""#mwt31"" typeof=""mw:Transclusion"" id=""mwATs"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""v""}},""i"":0}}]}'>(</span><small about=""#mwt31""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt31""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt31"">v</span><span about=""#mwt31"">)</span>"
+w|"like 'v' in ""very"" <span about=""#mwt32"" typeof=""mw:Transclusion"" id=""mwAT4"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""v""}},""i"":0}}]}'>(</span><small about=""#mwt32""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt32""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt32"">v</span><span about=""#mwt32"">)</span> or ""w"" in English loanwords"
+x|"like 'cks' in ""picks"", sometimes 'gs' in ""pigs"""
+y|"like 'i' in ""dip"""
+z|"like 'z' in ""fizz"" <span about=""#mwt33"" typeof=""mw:Transclusion"" id=""mwAUU"" data-mw='{""parts"":[{""template"":{""target"":{""wt"":""IPA"",""href"":""./Template:IPA""},""params"":{""1"":{""wt"":""z""}},""i"":0}}]}'>(</span><small about=""#mwt33""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikipedia.org/wiki/International%20Phonetic%20Alphabet"" title=""wikipedia:International Phonetic Alphabet"" class=""extiw"">IPA</a>:</small><span about=""#mwt33""> </span><span title=""This is an IPA transcription of pronunciation. See “International Phonetic Alphabet”."" class=""IPA"" style=""white-space:nowrap; font-family:'DejaVu Sans', 'Lucida Sans Unicode', 'Code2000', 'Chrysanthi Unicode', 'Doulos SIL', 'Gentium', 'GentiumAlt', 'TITUS Cyberbit Basic', 'Bitstream Vera', 'Bitstream Cyberbit', 'Hiragino Kaku Gothic Pro', 'Segoe UI', 'Lucida Grande', 'Arial Unicode MS'; font-family  :inherit; text-decoration:none!important"" about=""#mwt33"">z</span><span about=""#mwt33"">)</span>"
 What are some common dipthongs in Romanian?|oi, ea & oa
-<dt id=""mwAUg"">oi</dt>|"<dd id=""mwAUk"">like 'oy' in ""boy""</dd>"
-<dt id=""mwAUo"">ea</dt>|"<dd id=""mwAUs"">diphthong beginning with a short Romanian ""e"" sound and ending with the Romanian ""a"" sound.  These two sounds are pronounced smoothly and quickly together as one syllable.  However, this letter pair is not <i id=""mwAUw"">always</i> a diphthong.</dd>"
-<dt id=""mwAU0"">oa</dt>|"<dd id=""mwAU4"">diphthong beginning with a short Romanian ""o"" sound and ending with the Romanian ""a sound.  These two sounds are pronounced smoothly and quickly together as one syllable.</dd>"
+oi|"like 'oy' in ""boy"""
+ea|"diphthong beginning with a short Romanian ""e"" sound and ending with the Romanian ""a"" sound.  These two sounds are pronounced smoothly and quickly together as one syllable.  However, this letter pair is not <i id=""mwAUw"">always</i> a diphthong."
+oa|"diphthong beginning with a short Romanian ""o"" sound and ending with the Romanian ""a sound.  These two sounds are pronounced smoothly and quickly together as one syllable."
 What are some common digraphs in Romanian?|ch, gh & gn
-<dt id=""mwAVE"">ch</dt>|"<dd id=""mwAVI"">like 'c' in ""collar"" (hard sound). This is always followed by an <b id=""mwAVM"">e</b> or <b id=""mwAVQ"">i</b></dd>"
-<dt id=""mwAVU"">gh</dt>|"<dd id=""mwAVY"">like 'g' in ""giving"". Can only be used before an <b id=""mwAVc"">e</b> or <b id=""mwAVg"">i</b></dd>"
-<dt id=""mwAVk"">gn</dt>|"<dd id=""mwAVo"">like 'ni' in ""onion""</dd>"
+ch|"like 'c' in ""collar"" (hard sound). This is always followed by an <b id=""mwAVM"">e</b> or <b id=""mwAVQ"">i</b>"
+gh|"like 'g' in ""giving"". Can only be used before an <b id=""mwAVc"">e</b> or <b id=""mwAVg"">i</b>"
+gn|"like 'ni' in ""onion"""
 What should you note about the Romanian phraselist?|"<p id=""mwAVw"">NOTE: The pronunciation guides in brackets beside each word only act as guides, due to the fact that they will make the Romanian word have a strong English accent. To get a better pronunciation, it is generally better to look at the Pronunciation Guide above and learn the right pronunciation for each letter (this is easier than it sounds). Throughout the following, ""ooh"" is pronounced roughly as in ""oo"" in ""book""; ""oo"" without the ""h"" is as in ""boot"".</p>"
-<dd>Deschis</dd>|<dt>OPEN</dt>
-<dd>Închis</dd>|<dt>CLOSED</dt>
-<dd>Intrare</dd>|<dt>ENTRANCE</dt>
-<dd>Ieșire</dd>|<dt>EXIT</dt>
-<dd>Împinge</dd>|<dt>PUSH</dt>
-<dd>Trage</dd>|<dt>PULL</dt>
-<dd>Toaletă</dd>|<dt>TOILET</dt>
-<dd>Bărbați</dd>|<dt>MEN</dt>
-<dd>Femei</dd>|<dt>WOMEN</dt>
-<dd>Interzis</dd>|<dt>FORBIDDEN</dt>
-"<dd id=""mwAWE"">""Salut.""</dd>"|<dt id=""mwAWA"">Hello. (<i id=""mwAWI"">sah-LOOT</i>)</dt>
-"<dd id=""mwAWU"">""Ceau.""</dd>"|<dt id=""mwAWM"">Hello. (<i id=""mwAWQ"">informal</i>) (<i id=""mwAWY"">CHOW</i>)</dt>
-"<dd id=""mwAWg"">""Ce mai faci?""</dd>"|<dt id=""mwAWc"">How are you? (<i id=""mwAWk"">cheh my FAHTCH)</i></dt>
-"<dd id=""mwAWs"">""Mulțumesc, bine.""</dd>"|<dt id=""mwAWo"">Fine, thank you. (<i id=""mwAWw"">mool-tzu-MESK BEE-nay</i>).</dt>
-"<dd id=""mwAW4"">""Cum v<span typeof=""mw:Entity"" id=""mwAW8"">ă</span> numiți?</dd>"|"<dt id=""mwAW0"">What is your name? (formal) (<i id=""mwAXA"">coom vuh noo-MEETZ</i>)</dt>"
-"<dd id=""mwAXI"">""Cum te cheam<span typeof=""mw:Entity"" id=""mwAXM"">ă</span>? </dd>"|"<dt id=""mwAXE"">What's your name? (informal) (<i id=""mwAXQ"">coom teh KYAHM-ah</i>)</dt>"
-"<dd id=""mwAXY"">""Ce faci?"" </dd>"|"<dt id=""mwAXU"">What are you up to? (informal) (<i id=""mwAXc"">cheh FAHTCH</i>)</dt>"
-"<dd id=""mwAXk"">""Numele meu e ______.""</dd>"|"<dt id=""mwAXg"">My name is ______. (<i id=""mwAXo"">NOO-meh-leh MEH-oo yeh ______.</i>)</dt>"
-"<dd id=""mwAXw"">""<span typeof=""mw:Entity"" id=""mwAX0"">Î</span>ncântat"" or ""Îmi pare bine"" </dd>"|"<dt id=""mwAXs"">Nice to meet you. (<i id=""mwAX4"">oohn-koohn-taht</i>) or (<i id=""mwAX8"">OOHM pah-reh BEE-neh</i>)</dt>"
-"<dd id=""mwAYE"">""V<span typeof=""mw:Entity"" id=""mwAYI"">ă</span> rog""</dd>"|"<dt id=""mwAYA"">Please (<i id=""mwAYM"">vuh ROHG</i>; usually <i id=""mwAYQ"">follows</i> the request.)</dt>"
-"<dd id=""mwAYY"">""Mulțumesc"". ""Mersi"" is also popularly used.</dd>"|"<dt id=""mwAYU"">Thank you (<i id=""mwAYc"">mool-tzoo-MESK</i>)</dt>"
-"<dd id=""mwAYk"">""Mulțumesc mult.""</dd>"|"<dt id=""mwAYg"">Thank you very much (<i id=""mwAYo"">mool-tzoo-MESK moolt</i>)</dt>"
-"<dd id=""mwAYw"">""Cu plăcere""</dd>"|"<dt id=""mwAYs"">You're welcome (<i id=""mwAY0"">koo pluh-CHAIR-eh</i>)</dt>"
-"<dd id=""mwAY8"">""Da""</dd>"|"<dt id=""mwAY4"">Yes (<i id=""mwAZA"">DAH</i>)</dt>"
-"<dd id=""mwAZI"">""Nu""</dd>"|"<dt id=""mwAZE"">No (<i id=""mwAZM"">NOO</i>)</dt>"
-"<dd id=""mwAZU"">""Pardon""  or ""V<span typeof=""mw:Entity"" id=""mwAZc"">ă</span> rog"" </dd>"|"<dt id=""mwAZQ"">Excuse me. (Getting attention) (<i id=""mwAZY"">pahr-DOHN</i>) or (<i id=""mwAZg"">vuh ROHG</i>)</dt>"
-"<dd id=""mwAZo"">""Pardon""</dd>"|"<dt id=""mwAZk"">Excuse me. (begging pardon, moving through crowd) (<i id=""mwAZs"">pahr-DOHN</i>)</dt>"
-"<dd id=""mwAZ0"">""Îmi pare r<span typeof=""mw:Entity"" id=""mwAZ4"">ă</span>u""</dd>"|"<dt id=""mwAZw"">I'm sorry (<i id=""mwAZ8"">oohm pah-reh RUH-OH</i>)</dt>"
-"<dd id=""mwAaE"">""La revedere""</dd>"|"<dt id=""mwAaA"">Goodbye (<i id=""mwAaI"">lah reh-veh-DEH-reh</i>)</dt>"
-"<dd id=""mwAaU"">""Pa""; in informal occasions in <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Transylvania"" title=""Transylvania"" id=""mwAac"">Transylvania</a> - ""Servus"" )</dd>"|"<dt id=""mwAaM"">Goodbye (<i id=""mwAaQ"">informal</i>) (<i id=""mwAaY"">PAH</i>); [<i id=""mwAag"">sehr-VOOS</i>]</dt>"
-"<dd id=""mwAao"">""Pe curând""</dd>"|"<dt id=""mwAak"">See you soon (""peh cur-OOHND"")</dt>"
-"<dd id=""mwAaw"">""Nu vorbesc [bine] românește.""</dd>"|"<dt id=""mwAas"">I can't speak Romanian [well]. (<i id=""mwAa0"">NOO vor-BESC [BEE-nay] Roh-moohn-ESH-teh</i>)</dt>"
-"<dd id=""mwAa8"">""Vorbiți engleză?""</dd>"|"<dt id=""mwAa4"">Do you speak English? (vor-BEETZ eng-LEH-zuh)</dt>"
-"<dd id=""mwAbE"">""Vorbește cineva aici engleză?""</dd>"|"<dt id=""mwAbA"">Is there someone here who speaks English? (<i id=""mwAbI"">vor-BESH-teh CHEEH-neh-vah AY-eetch eng-LEH-zuh</i>)</dt>"
-"<dd id=""mwAbQ"">""Ajutor!""</dd>"|"<dt id=""mwAbM"">Help! (<i id=""mwAbU"">ah-zhoo-TOR</i>)</dt>"
-"<dd id=""mwAbc"">""Atenție""</dd>"|"<dt id=""mwAbY"">Look out! (<i id=""mwAbg"">ah-TEN-tzee-eh</i>)</dt>"
-"<dd id=""mwAbo"">""Bună dimineața""</dd>"|"<dt id=""mwAbk"">Good morning (<i id=""mwAbs"">BOO-nuh dee-mee-NYAH-tzuh</i>)</dt>"
-"<dd id=""mwAb0"">""Bună ziua""</dd>"|"<dt id=""mwAbw"">Good day (<i id=""mwAb4"">BOO-nuh zee-wah</i>)</dt>"
-"<dd id=""mwAcA"">""Bună seara""</dd>"|"<dt id=""mwAb8"">Good evening (<i id=""mwAcE"">BOO-nuh syah-ruh</i>)</dt>"
-"<dd id=""mwAcQ"">""Noapte bună""</dd>"|"<dt id=""mwAcI"">Good night <i id=""mwAcM"">(to sleep)</i> (<i id=""mwAcU"">NWAHP-teh BOO-nuh</i>)</dt>"
-"<dd id=""mwAcc"">""Mi-e foame""</dd>"|"<dt id=""mwAcY"">I'm hungry (<i id=""mwAcg"">Me-ae fo-ah-may</i>)</dt>"
-"<dd id=""mwAco"">""Mi-e sete""</dd>"|"<dt id=""mwAck"">I'm thirsty (<i id=""mwAcs"">Me-ae set-te</i>)</dt>"
-"<dd id=""mwAc0"">""Mi-e somn""</dd>"|"<dt id=""mwAcw"">I'm tired (<i id=""mwAc4"">Me-ae sohm</i>)</dt>"
-"<dd id=""mwAdA"">""Mi-e frică""</dd>"|"<dt id=""mwAc8"">I'm scared (<i id=""mwAdE"">Me-ae free-cah</i>)</dt>"
-"<dd id=""mwAdM"">""Nu înțeleg"" </dd>"|"<dt id=""mwAdI"">I don't understand (<i id=""mwAdQ"">NOO oohn-tzeh-LEG</i>)</dt>"
-"<dd id=""mwAdY"">""Unde e toaleta?"" </dd>"|"<dt id=""mwAdU"">Where is the toilet? (<i id=""mwAdc"">OON-deh yeh twah-LEH-tah</i>)</dt>"
-"<dd id=""mwAd4"">""Lasă-mă în pace.""</dd>"|"<dt id=""mwAd0"">Leave me alone. (<i id=""mwAd8"">LAH-suh muh oohn PAH-cheh</i>)</dt>"
-"<dd id=""mwAeE"">""Nu mă atinge!""</dd>"|"<dt id=""mwAeA"">Don't touch me! (<i id=""mwAeI"">NOO muh ah-TIN-jeh</i>)</dt>"
-"<dd id=""mwAeQ"">""Chem poliția.""</dd>"|"<dt id=""mwAeM"">I'll call the police. (<i id=""mwAeU"">kem poh-LEE-tzee-ah</i>)</dt>"
-"<dd id=""mwAec"">""Poliția!""</dd>"|"<dt id=""mwAeY"">Police! (<i id=""mwAeg"">po-LEE-tzee-ah!</i>)</dt>"
-"<dd id=""mwAeo"">""Stai! Opriți hoțul!""</dd>"|"<dt id=""mwAek"">Stop! Thief! (<i id=""mwAes"">STAAY! Oh-preetz hoh-tzul!</i>)</dt>"
-"<dd id=""mwAe0"">""Am nevoie de ajutorul dumneavoastra""</dd>"|"<dt id=""mwAew"">I need your help (formal ""your""). (<i id=""mwAe4"">AHM neh-VOY-eh deh ah-ZHOO-tohr-ool doom-nyah-VWAH-strah</i>)</dt>"
-"<dd id=""mwAfA"">""Am nevoie de ajutorul tău""</dd>"|"<dt id=""mwAe8"">I need your help (informal ""your""). (<i id=""mwAfE"">AHM neh-VOY-eh deh ah-ZHOO-tor-ool tuh-oo</i>)</dt>"
-"<dd id=""mwAfM"">""E o urgență""</dd>"|"<dt id=""mwAfI"">It's an emergency. (<i id=""mwAfQ"">YEH oh oor-JEHN-tzuh</i>)</dt>"
-"<dd id=""mwAfY"">""M-am rătăcit""</dd>"|"<dt id=""mwAfU"">I'm lost. (<i id=""mwAfc"">mahm ruh-tuh-CHEET</i>)</dt>"
-"<dd id=""mwAfk"">""Mi-am pierdut valiza""</dd>"|"<dt id=""mwAfg"">I lost my bag. (<i id=""mwAfo"">mee-AHM pee-ehr-DOOT vah-LEE-zah</i>)</dt>"
-"<dd id=""mwAfw"">""Mi-am pierdut portmoneul/portofelul.""</dd>"|"<dt id=""mwAfs"">I lost my wallet. (<i id=""mwAf0"">mee-AHM pee-ehr-DOOT POHRT-mohn-eh-ool/POHRT-o-FEH-Loo</i>)</dt>"
-"<dd id=""mwAf8"">""Sunt bolnav.""</dd>"|"<dt id=""mwAf4"">I'm sick. (<i id=""mwAgA"">SOONT bohl-NAHV</i>)</dt>"
-"<dd id=""mwAgI"">""M-am accidentat.""</dd>"|"<dt id=""mwAgE"">I'm injured. (<i id=""mwAgM"">Mahm ahk-chee-dehn-TAHT</i>)</dt>"
-"<dd id=""mwAgU"">""Am nevoie de un doctor""</dd>"|"<dt id=""mwAgQ"">I need a doctor. (<i id=""mwAgY"">AHM neh-VOY-eh deh dohk-TOHR</i>)</dt>"
-"<dd id=""mwAgg"">""Îmi dați voie să vă folosesc telefonul?""</dd>"|"<dt id=""mwAgc"">Can I use your phone? (formal you) (<i id=""mwAgk"">ihm DAHTS VOH-yeh suh vuh foh-loh-SEHSK teh-leh-FOH-nool</i>)</dt>"
-"<dd id=""mwAgo""><b id=""mwAgs"">""Îmi dai voie să îți folosesc telefonul?""</dd>"|"<dd id=""mwAg0"">Informal alternative</b>: <b id=""mwAg4"">Note</b>: literally closer to ""<i id=""mwAg8"">Do you give me permission to use your phone?</i>"", but is closer to a standard everyday request in Romanian (<i id=""mwAgw"">ihm DIGH VOH-yeh suh ihts foh-loh-SEHSK teh-leh-FOH-nool</i>)</dd>"
-<dd id=""mwAhM"">unu</dd>|<dt id=""mwAhI"">1 (<i id=""mwAhQ"">OO-noo</i>)</dt>
-<dd id=""mwAhY"">doi</dd>|<dt id=""mwAhU"">2 (<i id=""mwAhc"">doy</i>)</dt>
-<dd id=""mwAhk"">trei</dd>|<dt id=""mwAhg"">3 (<i id=""mwAho"">tray</i>)</dt>
-<dd id=""mwAhw"">patru</dd>|<dt id=""mwAhs"">4 (<i id=""mwAh0"">PAH-troo</i>)</dt>
-<dd id=""mwAh8"">cinci</dd>|<dt id=""mwAh4"">5 (<i id=""mwAiA"">cheench</i>)</dt>
-<dd id=""mwAiI"">șase</dd>|<dt id=""mwAiE"">6 (<i id=""mwAiM"">SHAH-seh</i>)</dt>
-<dd id=""mwAiU"">șapte</dd>|<dt id=""mwAiQ"">7 (<i id=""mwAiY"">SHAHP-teh</i>)</dt>
-<dd id=""mwAig"">opt</dd>|<dt id=""mwAic"">8 (<i id=""mwAik"">ohpt</i>)</dt>
-<dd id=""mwAis"">nouă</dd>|<dt id=""mwAio"">9 (<i id=""mwAiw"">NOH-uh</i>)</dt>
-<dd id=""mwAi4"">zece</dd>|<dt id=""mwAi0"">10 (<i id=""mwAi8"">ZEH-cheh</i>)</dt>
-<dd id=""mwAjE"">unsprezece (usually shortened to just unșpe, even in formal speech; similarly, for all numbers up to 19)</dd>|<dt id=""mwAjA"">11 (<i id=""mwAjI"">OON-spreh-zeh-cheh</i>, <i id=""mwAjM"">OON-shpeh</i>)</dt>
-<dd id=""mwAjU"">doisprezece</dd>|<dt id=""mwAjQ"">12 (<i id=""mwAjY"">DOY-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAjg"">treisprezece</dd>|<dt id=""mwAjc"">13 (<i id=""mwAjk"">TRAY-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAjs"">paisprezece</dd>|<dt id=""mwAjo"">14 (<i id=""mwAjw"">PIE-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAj4"">cincisprezece</dd>|<dt id=""mwAj0"">15 (<i id=""mwAj8"">CHEENCH-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAkE"">șaisprezece</dd>|<dt id=""mwAkA"">16 (<i id=""mwAkI"">SHY-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAkQ"">șaptesprezece</dd>|<dt id=""mwAkM"">17 (<i id=""mwAkU"">SHAHP-teh-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAkc"">optsprezece</dd>|<dt id=""mwAkY"">18 (<i id=""mwAkg"">OPT-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAko"">nouăsprezece</dd>|<dt id=""mwAkk"">19 (<i id=""mwAks"">NO-uh-spreh-zeh-cheh</i>)</dt>
-<dd id=""mwAk0"">douăzeci</dd>|<dt id=""mwAkw"">20 (<i id=""mwAk4"">DOH-uh ZETCH</i>)</dt>
-<dd id=""mwAlA"">douăzeci și unu</dd>|<dt id=""mwAk8"">21 (<i id=""mwAlE"">DOH-uh ZETCH shee OO-nu</i>)</dt>
-<dd id=""mwAlM"">douăzeci și doi</dd>|<dt id=""mwAlI"">22 (<i id=""mwAlQ"">DOH-uh ZETCH shee DOY</i>)</dt>
-<dd id=""mwAlY"">douăzeci și trei</dd>|<dt id=""mwAlU"">23 (<i id=""mwAlc"">DOH-uh ZETCH shee TRAY</i>)</dt>
-<dd id=""mwAlk"">treizeci</dd>|<dt id=""mwAlg"">30 (<i id=""mwAlo"">TRAY ZETCH</i>)</dt>
-<dd id=""mwAlw"">patruzeci</dd>|<dt id=""mwAls"">40 (<i id=""mwAl0"">PAH-troo ZETCH</i>)</dt>
-<dd id=""mwAl8"">cincizeci</dd>|<dt id=""mwAl4"">50 (<i id=""mwAmA"">CHEENCH ZETCH</i>, but often more like <i id=""mwAmE"">CHEEN-zetch</i>)</dt>
-<dd id=""mwAmM"">șaizeci</dd>|<dt id=""mwAmI"">60 (<i id=""mwAmQ"">SHAH-ee ZETCH</i>)</dt>
-<dd id=""mwAmY"">șaptezeci</dd>|<dt id=""mwAmU"">70 (<i id=""mwAmc"">SHAHP-teh ZETCH</i>)</dt>
-<dd id=""mwAmk"">optzeci</dd>|<dt id=""mwAmg"">80 (<i id=""mwAmo"">OHPT zetch</i>)</dt>
-<dd id=""mwAmw"">nouăzeci</dd>|<dt id=""mwAms"">90 (<i id=""mwAm0"">NO-uh ZETCH</i>)</dt>
-<dd id=""mwAm8"">o sută</dd>|<dt id=""mwAm4"">100 (<i id=""mwAnA"">OH SOO-tuh</i>)</dt>
-<dd id=""mwAnI"">o sută cinci</dd>|<dt id=""mwAnE"">105 (OH SOO-teh CHEENCH)</dt>
-<dd id=""mwAnQ"">două sute</dd>|<dt id=""mwAnM"">200 (<i id=""mwAnU"">DOH-uh SOO-teh</i>)</dt>
-<dd id=""mwAnc"">trei sute</dd>|<dt id=""mwAnY"">300 (<i id=""mwAng"">TRAY SOO-teh</i>)</dt>
-<dd id=""mwAno"">patru sute</dd>|<dt id=""mwAnk"">400 (<i id=""mwAns"">PAH-troo SOO-teh</i>)</dt>
-<dd id=""mwAn0"">cinci sute</dd>|<dt id=""mwAnw"">500 (<i id=""mwAn4"">CHEENCH SOO-teh</i>)</dt>
-<dd id=""mwAoA"">șase sute</dd>|<dt id=""mwAn8"">600 (<i id=""mwAoE"">SHAH-seh SOO-teh</i>)</dt>
-<dd id=""mwAoM"">șapte sute</dd>|<dt id=""mwAoI"">700 (<i id=""mwAoQ"">SHAHP-teh SOO-teh</i>)</dt>
-<dd id=""mwAoY"">opt sute</dd>|<dt id=""mwAoU"">800 (<i id=""mwAoc"">OHPT SOO-teh</i>)</dt>
-<dd id=""mwAok"">nouă sute</dd>|<dt id=""mwAog"">900 (<i id=""mwAoo"">NOH-uh SOO-teh</i>)</dt>
-<dd id=""mwAow"">o mie</dd>|<dt id=""mwAos"">1000 (<i id=""mwAo0"">oh MEE-eh</i>)</dt>
-<dd id=""mwAo8"">două mii</dd>|<dt id=""mwAo4"">2000 (<i id=""mwApA"">DOH-uh MEE</i>)</dt>
-<dd id=""mwApI"">un milion</dd>|<dt id=""mwApE"">1,000,000 (<i id=""mwApM"">OON mee-LEE-ohn</i>)</dt>
-<dd id=""mwApY"">numărul _____</dd>|<dt id=""mwApQ"">number _____ (<i id=""mwApU"">train, bus, etc.</i>) (<i id=""mwApc"">nu-MUH-rool</i>)</dt>
-<dd id=""mwApk"">jumătate</dd>|<dt id=""mwApg"">half (<i id=""mwApo"">joo-muh-TAH-teh</i>, often shortened to <i id=""mwAps"">joo-MAH-teh</i>)</dt>
-<dd id=""mwAp0"">mai puțin</dd>|<dt id=""mwApw"">less (<i id=""mwAp4"">MY poo-TZEEN</i>)</dt>
-<dd id=""mwAqA"">mai mult</dd>|<dt id=""mwAp8"">more (<i id=""mwAqE"">my moolt</i>)</dt>
-<dd id=""mwAqU"">acum</dd>|<dt id=""mwAqQ"">now (<i id=""mwAqY"">ah-COOM</i>)</dt>
-<dd id=""mwAqg"">mai târziu</dd>|<dt id=""mwAqc"">later (<i id=""mwAqk"">my toohr-ZEE-oo</i>)</dt>
-<dd id=""mwAqs"">înainte de </dd>|<dt id=""mwAqo"">before (<i id=""mwAqw"">oohn-I-een-teh deh</i>)</dt>
-<dd id=""mwAq4"">dimineață</dd>|<dt id=""mwAq0"">morning (<i id=""mwAq8"">dee-mee-NYAH-tzuh</i>)</dt>
-<dd id=""mwArE"">după amiază</dd>|<dt id=""mwArA"">afternoon (<i id=""mwArI"">DOO-puh ah-MYA-zuh</i>)</dt>
-<dd id=""mwArQ"">seară</dd>|<dt id=""mwArM"">evening (<i id=""mwArU"">SYAH-ruh</i>)</dt>
-<dd id=""mwArc"">noapte</dd>|<dt id=""mwArY"">night (<i id=""mwArg"">NWAHP-teh</i>)</dt>
+Deschis|OPEN
+Închis|CLOSED
+Intrare|ENTRANCE
+Ieșire|EXIT
+Împinge|PUSH
+Trage|PULL
+Toaletă|TOILET
+Bărbați|MEN
+Femei|WOMEN
+Interzis|FORBIDDEN
+Salut.|Hello. (<i id=""mwAWI"">sah-LOOT</i>)
+Ceau.|Hello. (<i id=""mwAWQ"">informal</i>) (<i id=""mwAWY"">CHOW</i>)
+Ce mai faci?|How are you? (<i id=""mwAWk"">cheh my FAHTCH)</i>
+Mulțumesc, bine.|Fine, thank you. (<i id=""mwAWw"">mool-tzu-MESK BEE-nay</i>).
+"Cum v<span typeof=""mw:Entity"" id=""mwAW8"">ă</span> numiți?"|"What is your name? (formal) (<i id=""mwAXA"">coom vuh noo-MEETZ</i>)"
+"Cum te cheam<span typeof=""mw:Entity"" id=""mwAXM"">ă</span>?"|"What's your name? (informal) (<i id=""mwAXQ"">coom teh KYAHM-ah</i>)"
+"Ce faci?"|"What are you up to? (informal) (<i id=""mwAXc"">cheh FAHTCH</i>)"
+Numele meu e ______.|"My name is ______. (<i id=""mwAXo"">NOO-meh-leh MEH-oo yeh ______.</i>)"
+"""<span typeof=""mw:Entity"" id=""mwAX0"">Î</span>ncântat"" or ""Îmi pare bine"""|"Nice to meet you. (<i id=""mwAX4"">oohn-koohn-taht</i>) or (<i id=""mwAX8"">OOHM pah-reh BEE-neh</i>)"
+"V<span typeof=""mw:Entity"" id=""mwAYI"">ă</span> rog"|"Please (<i id=""mwAYM"">vuh ROHG</i>; usually <i id=""mwAYQ"">follows</i> the request.)"
+"""Mulțumesc"". ""Mersi"" is also popularly used"|"Thank you (<i id=""mwAYc"">mool-tzoo-MESK</i>)"
+Mulțumesc mult.|"Thank you very much (<i id=""mwAYo"">mool-tzoo-MESK moolt</i>)"
+Cu plăcere|"You're welcome (<i id=""mwAY0"">koo pluh-CHAIR-eh</i>)"
+Da|"Yes (<i id=""mwAZA"">DAH</i>)"
+Nu|"No (<i id=""mwAZM"">NOO</i>)"
+"""Pardon""  or ""V<span typeof=""mw:Entity"" id=""mwAZc"">ă</span> rog"""|"Excuse me. (Getting attention) (<i id=""mwAZY"">pahr-DOHN</i>) or (<i id=""mwAZg"">vuh ROHG</i>)"
+Pardon|"Excuse me. (begging pardon, moving through crowd) (<i id=""mwAZs"">pahr-DOHN</i>)"
+Îmi pare r<span typeof=""mw:Entity"" id=""mwAZ4"">ă</span>u|"I'm sorry (<i id=""mwAZ8"">oohm pah-reh RUH-OH</i>)"
+La revedere|"Goodbye (<i id=""mwAaI"">lah reh-veh-DEH-reh</i>)"
+"""Pa""; in informal occasions in <a rel=""mw:WikiLink"" href=""https://en.wikivoyage.org/wiki/Transylvania"" title=""Transylvania"" id=""mwAac"">Transylvania</a> - ""Servus"" "|"Goodbye (<i id=""mwAaQ"">informal</i>) (<i id=""mwAaY"">PAH</i>); [<i id=""mwAag"">sehr-VOOS</i>]"
+Pe curând|"See you soon (""peh cur-OOHND"")"
+Nu vorbesc [bine] românește.|"I can't speak Romanian [well]. (<i id=""mwAa0"">NOO vor-BESC [BEE-nay] Roh-moohn-ESH-teh</i>)"
+Vorbiți engleză?|"Do you speak English? (vor-BEETZ eng-LEH-zuh)"
+Vorbește cineva aici engleză?|"Is there someone here who speaks English? (<i id=""mwAbI"">vor-BESH-teh CHEEH-neh-vah AY-eetch eng-LEH-zuh</i>)"
+Ajutor!|"Help! (<i id=""mwAbU"">ah-zhoo-TOR</i>)"
+Atenție|"Look out! (<i id=""mwAbg"">ah-TEN-tzee-eh</i>)"
+Bună dimineața|"Good morning (<i id=""mwAbs"">BOO-nuh dee-mee-NYAH-tzuh</i>)"
+Bună ziua|"Good day (<i id=""mwAb4"">BOO-nuh zee-wah</i>)"
+Bună seara|"Good evening (<i id=""mwAcE"">BOO-nuh syah-ruh</i>)"
+Noapte bună|"Good night <i id=""mwAcM"">(to sleep)</i> (<i id=""mwAcU"">NWAHP-teh BOO-nuh</i>)"
+Mi-e foame|"I'm hungry (<i id=""mwAcg"">Me-ae fo-ah-may</i>)"
+Mi-e sete|"I'm thirsty (<i id=""mwAcs"">Me-ae set-te</i>)"
+Mi-e somn|"I'm tired (<i id=""mwAc4"">Me-ae sohm</i>)"
+Mi-e frică|"I'm scared (<i id=""mwAdE"">Me-ae free-cah</i>)"
+"""Nu înțeleg"""|"I don't understand (<i id=""mwAdQ"">NOO oohn-tzeh-LEG</i>)"
+"""Unde e toaleta?"""|"Where is the toilet? (<i id=""mwAdc"">OON-deh yeh twah-LEH-tah</i>)"
+Lasă-mă în pace.|"Leave me alone. (<i id=""mwAd8"">LAH-suh muh oohn PAH-cheh</i>)"
+Nu mă atinge!|"Don't touch me! (<i id=""mwAeI"">NOO muh ah-TIN-jeh</i>)"
+Chem poliția.|"I'll call the police. (<i id=""mwAeU"">kem poh-LEE-tzee-ah</i>)"
+Poliția!|"Police! (<i id=""mwAeg"">po-LEE-tzee-ah!</i>)"
+Stai! Opriți hoțul!|"Stop! Thief! (<i id=""mwAes"">STAAY! Oh-preetz hoh-tzul!</i>)"
+Am nevoie de ajutorul dumneavoastra|"I need your help (formal ""your""). (<i id=""mwAe4"">AHM neh-VOY-eh deh ah-ZHOO-tohr-ool doom-nyah-VWAH-strah</i>)"
+Am nevoie de ajutorul tău|"I need your help (informal ""your""). (<i id=""mwAfE"">AHM neh-VOY-eh deh ah-ZHOO-tor-ool tuh-oo</i>)"
+E o urgență|"It's an emergency. (<i id=""mwAfQ"">YEH oh oor-JEHN-tzuh</i>)"
+M-am rătăcit|"I'm lost. (<i id=""mwAfc"">mahm ruh-tuh-CHEET</i>)"
+Mi-am pierdut valiza|"I lost my bag. (<i id=""mwAfo"">mee-AHM pee-ehr-DOOT vah-LEE-zah</i>)"
+Mi-am pierdut portmoneul/portofelul.|"I lost my wallet. (<i id=""mwAf0"">mee-AHM pee-ehr-DOOT POHRT-mohn-eh-ool/POHRT-o-FEH-Loo</i>)"
+Sunt bolnav.|"I'm sick. (<i id=""mwAgA"">SOONT bohl-NAHV</i>)"
+M-am accidentat.|"I'm injured. (<i id=""mwAgM"">Mahm ahk-chee-dehn-TAHT</i>)"
+Am nevoie de un doctor|"I need a doctor. (<i id=""mwAgY"">AHM neh-VOY-eh deh dohk-TOHR</i>)"
+Îmi dați voie să vă folosesc telefonul?|"Can I use your phone? (formal you) (<i id=""mwAgk"">ihm DAHTS VOH-yeh suh vuh foh-loh-SEHSK teh-leh-FOH-nool</i>)"
+"""Îmi dai voie să îți folosesc telefonul?"""|"Informal alternative</b>: <b id=""mwAg4"">Note</b>: literally closer to ""<i id=""mwAg8"">Do you give me permission to use your phone?</i>"", but is closer to a standard everyday request in Romanian (<i id=""mwAgw"">ihm DIGH VOH-yeh suh ihts foh-loh-SEHSK teh-leh-FOH-nool</i>)"
+unu|1 (<i id=""mwAhQ"">OO-noo</i>)
+doi|2 (<i id=""mwAhc"">doy</i>)
+trei|3 (<i id=""mwAho"">tray</i>)
+patru|4 (<i id=""mwAh0"">PAH-troo</i>)
+cinci|5 (<i id=""mwAiA"">cheench</i>)
+șase|6 (<i id=""mwAiM"">SHAH-seh</i>)
+șapte|7 (<i id=""mwAiY"">SHAHP-teh</i>)
+opt|8 (<i id=""mwAik"">ohpt</i>)
+nouă|9 (<i id=""mwAiw"">NOH-uh</i>)
+zece|10 (<i id=""mwAi8"">ZEH-cheh</i>)
+unsprezece (usually shortened to just unșpe, even in formal speech; similarly, for all numbers up to 19)|11 (<i id=""mwAjI"">OON-spreh-zeh-cheh</i>, <i id=""mwAjM"">OON-shpeh</i>)
+doisprezece|12 (<i id=""mwAjY"">DOY-spreh-zeh-cheh</i>)
+treisprezece|13 (<i id=""mwAjk"">TRAY-spreh-zeh-cheh</i>)
+paisprezece|14 (<i id=""mwAjw"">PIE-spreh-zeh-cheh</i>)
+cincisprezece|15 (<i id=""mwAj8"">CHEENCH-spreh-zeh-cheh</i>)
+șaisprezece|16 (<i id=""mwAkI"">SHY-spreh-zeh-cheh</i>)
+șaptesprezece|17 (<i id=""mwAkU"">SHAHP-teh-spreh-zeh-cheh</i>)
+optsprezece|18 (<i id=""mwAkg"">OPT-spreh-zeh-cheh</i>)
+nouăsprezece|19 (<i id=""mwAks"">NO-uh-spreh-zeh-cheh</i>)
+douăzeci|20 (<i id=""mwAk4"">DOH-uh ZETCH</i>)
+douăzeci și unu|21 (<i id=""mwAlE"">DOH-uh ZETCH shee OO-nu</i>)
+douăzeci și doi|22 (<i id=""mwAlQ"">DOH-uh ZETCH shee DOY</i>)
+douăzeci și trei|23 (<i id=""mwAlc"">DOH-uh ZETCH shee TRAY</i>)
+treizeci|30 (<i id=""mwAlo"">TRAY ZETCH</i>)
+patruzeci|40 (<i id=""mwAl0"">PAH-troo ZETCH</i>)
+cincizeci|50 (<i id=""mwAmA"">CHEENCH ZETCH</i>, but often more like <i id=""mwAmE"">CHEEN-zetch</i>)
+șaizeci|60 (<i id=""mwAmQ"">SHAH-ee ZETCH</i>)
+șaptezeci|70 (<i id=""mwAmc"">SHAHP-teh ZETCH</i>)
+optzeci|80 (<i id=""mwAmo"">OHPT zetch</i>)
+nouăzeci|90 (<i id=""mwAm0"">NO-uh ZETCH</i>)
+o sută|100 (<i id=""mwAnA"">OH SOO-tuh</i>)
+o sută cinci|105 (OH SOO-teh CHEENCH)
+două sute|200 (<i id=""mwAnU"">DOH-uh SOO-teh</i>)
+trei sute|300 (<i id=""mwAng"">TRAY SOO-teh</i>)
+patru sute|400 (<i id=""mwAns"">PAH-troo SOO-teh</i>)
+cinci sute|500 (<i id=""mwAn4"">CHEENCH SOO-teh</i>)
+șase sute|600 (<i id=""mwAoE"">SHAH-seh SOO-teh</i>)
+șapte sute|700 (<i id=""mwAoQ"">SHAHP-teh SOO-teh</i>)
+opt sute|800 (<i id=""mwAoc"">OHPT SOO-teh</i>)
+nouă sute|900 (<i id=""mwAoo"">NOH-uh SOO-teh</i>)
+o mie|1000 (<i id=""mwAo0"">oh MEE-eh</i>)
+două mii|2000 (<i id=""mwApA"">DOH-uh MEE</i>)
+un milion|1,000,000 (<i id=""mwApM"">OON mee-LEE-ohn</i>)
+numărul _____|number _____ (<i id=""mwApU"">train, bus, etc.</i>) (<i id=""mwApc"">nu-MUH-rool</i>)
+jumătate|half (<i id=""mwApo"">joo-muh-TAH-teh</i>, often shortened to <i id=""mwAps"">joo-MAH-teh</i>)
+mai puțin|less (<i id=""mwAp4"">MY poo-TZEEN</i>)
+mai mult|more (<i id=""mwAqE"">my moolt</i>)
+acum|now (<i id=""mwAqY"">ah-COOM</i>)
+mai târziu|later (<i id=""mwAqk"">my toohr-ZEE-oo</i>)
+înainte de |before (<i id=""mwAqw"">oohn-I-een-teh deh</i>)
+dimineață|morning (<i id=""mwAq8"">dee-mee-NYAH-tzuh</i>)
+după amiază|afternoon (<i id=""mwArI"">DOO-puh ah-MYA-zuh</i>)
+seară|evening (<i id=""mwArU"">SYAH-ruh</i>)
+noapte|night (<i id=""mwArg"">NWAHP-teh</i>)
 What should you know about times in Romanian?|"<p id=""mwAro"">Although 12-hour clocks are common in Romania, time is almost always stated according to the 24-hour clock. </p>
 <p id=""mwAs4"">Normally, to say ""at"" a time, one precedes the same form given above with ""la""</p>"
-<dd id=""mwAr0"">ora unu</dd>|<dt id=""mwArw"">one o'clock AM (<i id=""mwAr4"">OHR-ah OO-noo</i>)</dt>
-<dd id=""mwAsA"">ora două</dd>|<dt id=""mwAr8"">two o'clock AM (<i id=""mwAsE"">OHR-ah DOH-wuh</i>)</dt>
-<dd id=""mwAsM"">prânz</dd>|<dt id=""mwAsI"">noon (<i id=""mwAsQ"">proohnz</i>)</dt>
-<dd id=""mwAsY"">treisprezece/treișpe ore</dd>|<dt id=""mwAsU"">one o'clock PM (<i id=""mwAsc"">TRAY-spreh-zeh-cheh OHR-eh; TRAY-shpeh</i>)</dt>
-<dd id=""mwAsk"">patrusprezece/paișpe ore</dd>|<dt id=""mwAsg"">two o'clock PM (<i id=""mwAso"">...</i>)</dt>
-<dd id=""mwAsw"">miezul nopții</dd>|<dt id=""mwAss"">midnight (<i id=""mwAs0"">mee-EHZ-ool NOHP-tzee</i>)</dt>
-<dd id=""mwAtE"">la prânz</dd>|<dt id=""mwAtA"">at noon (<i id=""mwAtI"">lah PROOHNZ</i>)</dt>
-<dd id=""mwAtQ"">la treisprezece/treișpe ore (....) - still, you'll find used more often ""la unu după amiază""</dd>|<dt id=""mwAtM"">one o'clock PM (<i id=""mwAtU"">lah OO-noo DOO-puh ah-mee-AH-zuh</i>)</dt>
-<dd id=""mwAtc"">la miezul nopții</dd>|<dt id=""mwAtY"">at midnight (<i id=""mwAtg"">lah mee-EZ-ool NOHP-tzee</i>)</dt>
-<dd id=""mwAtw"">un minut</dd>|<dt id=""mwAts"">one minute (<i id=""mwAt0"">oon meen-OOT</i>)</dt>
-<dd id=""mwAt8"">_____ minute</dd>|<dt id=""mwAt4"">_____ minutes (<i id=""mwAuA"">_____ meen-OOT-eh</i>)</dt>
-<dd id=""mwAuM"">o oră</dd>|<dt id=""mwAuI"">one hour (<i id=""mwAuQ"">OH OHR-uh</i>)</dt>
-<dd id=""mwAuY"">_____ ore</dd>|<dt id=""mwAuU"">_____ hours (<i id=""mwAuc"">OHR-eh</i>)</dt>
-<dd id=""mwAuo"">o zi</dd>|<dt id=""mwAuk"">one day (<i id=""mwAus"">OH ZEE</i>)</dt>
-<dd id=""mwAu0"">_____ zile</dd>|<dt id=""mwAuw"">_____ days (<i id=""mwAu4"">_____ ZEE-leh</i>)</dt>
-<dd id=""mwAvE"">o săptămână</dd>|<dt id=""mwAvA"">one week (<i id=""mwAvI"">OH suhp-tuh-MOOHN-uh</i>)</dt>
-<dd id=""mwAvQ"">_____ săptămâni</dd>|<dt id=""mwAvM"">_____ weeks (<i id=""mwAvU"">_____ suhp-tuh-MOOHN</i>)</dt>
-<dd id=""mwAvg"">o lună</dd>|<dt id=""mwAvc"">one month (<i id=""mwAvk"">OH LOO-nuh</i>)</dt>
-<dd id=""mwAvs"">_____ luni</dd>|<dt id=""mwAvo"">_____ months (<i id=""mwAvw"">LOON</i>; the last syllable almost vanishes)</dt>
-<dd id=""mwAv8"">un an</dd>|<dt id=""mwAv4"">one year (<i id=""mwAwA"">oon AHN</i>)</dt>
-<dd id=""mwAwI"">_____ ani</dd>|<dt id=""mwAwE"">_____ years (<i id=""mwAwM"">AHN</i>; the last syllable almost vanishes)</dt>
-<dd id=""mwAwc"">astăzi</dd>|<dt id=""mwAwY"">today (<i id=""mwAwg"">ah-STUHZ</i>)</dt>
-<dd id=""mwAwo"">ieri</dd>|<dt id=""mwAwk"">yesterday (<i id=""mwAws"">yehr</i>)</dt>
-<dd id=""mwAw0"">mâine</dd>|<dt id=""mwAww"">tomorrow (<i id=""mwAw4"">MUY-neh</i>)</dt>
-<dd id=""mwAxA"">săptămâna asta</dd>|<dt id=""mwAw8"">this week (<i id=""mwAxE"">suhp-tuh-MOOHN-ah AH-stah</i>)</dt>
-<dd id=""mwAxM"">săptămâna trecută</dd>|<dt id=""mwAxI"">last week (<i id=""mwAxQ"">suhp-tueh-MOOHN-ah treh-COOT-uh</i>)</dt>
-<dd id=""mwAxY"">săptămâna viitoare</dd>|<dt id=""mwAxU"">next week (<i id=""mwAxc"">suhp-tuh-MOOHN-ah vee-TWAH-reh</i>)</dt>
-<dd id=""mwAxo"">duminică</dd>|<dt id=""mwAxk"">Sunday (<i id=""mwAxs"">doo-MEEN-ee-kuh</i>)</dt>
-<dd id=""mwAx0"">luni</dd>|<dt id=""mwAxw"">Monday (<i id=""mwAx4"">loohn</i>)</dt>
-<dd id=""mwAyA"">marți</dd>|<dt id=""mwAx8"">Tuesday (<i id=""mwAyE"">mahrtz</i>)</dt>
-<dd id=""mwAyM"">miercuri</dd>|<dt id=""mwAyI"">Wednesday (<i id=""mwAyQ"">mee-EHR-coor</i>)</dt>
-<dd id=""mwAyY"">joi</dd>|<dt id=""mwAyU"">Thursday (<i id=""mwAyc"">zhoy</i>)</dt>
-<dd id=""mwAyk"">vineri</dd>|<dt id=""mwAyg"">Friday (<i id=""mwAyo"">vee-NEHR</i>)</dt>
-<dd id=""mwAyw"">sâmbătă</dd>|<dt id=""mwAys"">Saturday (<i id=""mwAy0"">SUHM-bah-tah</i>)</dt>
-<dd id=""mwAzE"">ianuarie</dd>|<dt id=""mwAzA"">January (<i id=""mwAzI"">ya-NWAH-ree-eh</i>)</dt>
-<dd id=""mwAzQ"">februarie</dd>|<dt id=""mwAzM"">February (<i id=""mwAzU"">FEB-RWAH-ree-eh</i>)</dt>
-<dd id=""mwAzc"">martie</dd>|<dt id=""mwAzY"">March (<i id=""mwAzg"">MAR-tee-eh</i>)</dt>
-<dd id=""mwAzo"">aprilie</dd>|<dt id=""mwAzk"">April (<i id=""mwAzs"">ah-PREEL-ee-eh</i>)</dt>
-<dd id=""mwAz0"">mai</dd>|<dt id=""mwAzw"">May (<i id=""mwAz4"">my</i>)</dt>
-<dd id=""mwA0A"">iunie</dd>|<dt id=""mwAz8"">June (<i id=""mwA0E"">YOO-nee-eh</i>)</dt>
-<dd id=""mwA0M"">iulie</dd>|<dt id=""mwA0I"">July (<i id=""mwA0Q"">YOO-lee-eh</i>)</dt>
-<dd id=""mwA0Y"">august</dd>|<dt id=""mwA0U"">August (<i id=""mwA0c"">ow-GOOST</i>)</dt>
-<dd id=""mwA0k"">septembrie</dd>|<dt id=""mwA0g"">September (<i id=""mwA0o"">sehp-TEHM-bree-eh</i>)</dt>
-<dd id=""mwA0w"">octombrie</dd>|<dt id=""mwA0s"">October (<i id=""mwA00"">ohk-TOHM-bree-eh</i>)</dt>
-<dd id=""mwA08"">noiembrie; alt. novembrie</dd>|<dt id=""mwA04"">November (<i id=""mwA1A"">noy-EHM-bree-eh</i>) alt. (no-VEHM-bryeh)</dt>
-<dd id=""mwA1I"">decembrie</dd>|<dt id=""mwA1E"">December (<i id=""mwA1M"">deh-CHEHM-bree-eh</i>)</dt>
+ora unu|one o'clock AM (<i id=""mwAr4"">OHR-ah OO-noo</i>)
+ora două|two o'clock AM (<i id=""mwAsE"">OHR-ah DOH-wuh</i>)
+prânz|noon (<i id=""mwAsQ"">proohnz</i>)
+treisprezece/treișpe ore|one o'clock PM (<i id=""mwAsc"">TRAY-spreh-zeh-cheh OHR-eh; TRAY-shpeh</i>)
+patrusprezece/paișpe ore|two o'clock PM (<i id=""mwAso"">...</i>)
+miezul nopții|midnight (<i id=""mwAs0"">mee-EHZ-ool NOHP-tzee</i>)
+la prânz|at noon (<i id=""mwAtI"">lah PROOHNZ</i>)
+"la treisprezece/treișpe ore (....) - still, you'll find used more often ""la unu după amiază"""|one o'clock PM (<i id=""mwAtU"">lah OO-noo DOO-puh ah-mee-AH-zuh</i>)
+la miezul nopții|at midnight (<i id=""mwAtg"">lah mee-EZ-ool NOHP-tzee</i>)
+un minut|one minute (<i id=""mwAt0"">oon meen-OOT</i>)
+_____ minute|_____ minutes (<i id=""mwAuA"">_____ meen-OOT-eh</i>)
+o oră|one hour (<i id=""mwAuQ"">OH OHR-uh</i>)
+_____ ore|_____ hours (<i id=""mwAuc"">OHR-eh</i>)
+o zi|one day (<i id=""mwAus"">OH ZEE</i>)
+_____ zile|_____ days (<i id=""mwAu4"">_____ ZEE-leh</i>)
+o săptămână|one week (<i id=""mwAvI"">OH suhp-tuh-MOOHN-uh</i>)
+_____ săptămâni|_____ weeks (<i id=""mwAvU"">_____ suhp-tuh-MOOHN</i>)
+o lună|one month (<i id=""mwAvk"">OH LOO-nuh</i>)
+_____ luni|_____ months (<i id=""mwAvw"">LOON</i>; the last syllable almost vanishes)
+un an|one year (<i id=""mwAwA"">oon AHN</i>)
+_____ ani|_____ years (<i id=""mwAwM"">AHN</i>; the last syllable almost vanishes)
+astăzi|today (<i id=""mwAwg"">ah-STUHZ</i>)
+ieri|yesterday (<i id=""mwAws"">yehr</i>)
+mâine|tomorrow (<i id=""mwAw4"">MUY-neh</i>)
+săptămâna asta|this week (<i id=""mwAxE"">suhp-tuh-MOOHN-ah AH-stah</i>)
+săptămâna trecută|last week (<i id=""mwAxQ"">suhp-tueh-MOOHN-ah treh-COOT-uh</i>)
+săptămâna viitoare|next week (<i id=""mwAxc"">suhp-tuh-MOOHN-ah vee-TWAH-reh</i>)
+duminică|Sunday (<i id=""mwAxs"">doo-MEEN-ee-kuh</i>)
+luni|Monday (<i id=""mwAx4"">loohn</i>)
+marți|Tuesday (<i id=""mwAyE"">mahrtz</i>)
+miercuri|Wednesday (<i id=""mwAyQ"">mee-EHR-coor</i>)
+joi|Thursday (<i id=""mwAyc"">zhoy</i>)
+vineri|Friday (<i id=""mwAyo"">vee-NEHR</i>)
+sâmbătă|Saturday (<i id=""mwAy0"">SUHM-bah-tah</i>)
+ianuarie|January (<i id=""mwAzI"">ya-NWAH-ree-eh</i>)
+februarie|February (<i id=""mwAzU"">FEB-RWAH-ree-eh</i>)
+martie|March (<i id=""mwAzg"">MAR-tee-eh</i>)
+aprilie|April (<i id=""mwAzs"">ah-PREEL-ee-eh</i>)
+mai|May (<i id=""mwAz4"">my</i>)
+iunie|June (<i id=""mwA0E"">YOO-nee-eh</i>)
+iulie|July (<i id=""mwA0Q"">YOO-lee-eh</i>)
+august|August (<i id=""mwA0c"">ow-GOOST</i>)
+septembrie|September (<i id=""mwA0o"">sehp-TEHM-bree-eh</i>)
+octombrie|October (<i id=""mwA00"">ohk-TOHM-bree-eh</i>)
+noiembrie; alt. novembrie|November (<i id=""mwA1A"">noy-EHM-bree-eh</i>) alt. (no-VEHM-bryeh)
+decembrie|December (<i id=""mwA1M"">deh-CHEHM-bree-eh</i>)
 How do you write the date and time in Romanian?|"
 <ul id=""mwA1U""><li id=""mwA1Y"">16 Jan 2004 3:30 <i id=""mwA1c"">or</i> 16 (șaisprezece/șaișpe) ianuarie 2004 3:30).
 <ul id=""mwA1g""><li id=""mwA1k""><i id=""mwA1o"">date may also be written</i> 16/01/04 <i id=""mwA1s"">or</i> 16-01-04.</li></ul></li>
@@ -401,229 +401,229 @@ How do you write the date and time in Romanian?|"
 <p id=""mwA2I""><i id=""mwA2M"">Note:</i> The first day of the month is called <i id=""mwA2Q"">întâi</i> (<i id=""mwA2U"">oon-tooee</i>) not <i id=""mwA2Y"">one</i> nor <i id=""mwA2c"">first</i>. For example <i id=""mwA2g"">the first of August</i> is <i id=""mwA2k"">întâi August</i> (lit. ""the beginning of August"").</p>
 "
 What should you know about pronounciation for colours in Romanian?|"<p id=""mwA2s"">NOTE: <i id=""mwA2w"">ah</i> in English represents the sound 'a' as in ""father""</p>"
-<dd id=""mwA28"">negru</dd>|<dt id=""mwA24"">black (<i id=""mwA3A"">NEH-groo</i>)</dt>
-<dd id=""mwA3I"">alb</dd>|<dt id=""mwA3E"">white (<i id=""mwA3M"">ahlb</i>)</dt>
-<dd id=""mwA3U"">gri</dd>|<dt id=""mwA3Q"">gray (<i id=""mwA3Y"">gree</i>)</dt>
-<dd id=""mwA3g"">roșu</dd>|<dt id=""mwA3c"">red (<i id=""mwA3k"">ROH-shoo</i>)</dt>
-<dd id=""mwA3s"">albastru</dd>|<dt id=""mwA3o"">blue (<i id=""mwA3w"">ahl-BAH-stroo</i>)</dt>
-<dd id=""mwA34"">galben</dd>|<dt id=""mwA30"">yellow (<i id=""mwA38"">GAHL-behn</i>)</dt>
-<dd id=""mwA4E"">verde</dd>|<dt id=""mwA4A"">green (<i id=""mwA4I"">VEHR-deh</i>)</dt>
-<dd id=""mwA4Q"">portocaliu; oranj</dd>|<dt id=""mwA4M"">orange (<i id=""mwA4U"">pohr-toh-KAH-lee-oo</i>); (oh-RANZH)</dt>
-<dd id=""mwA4c"">mov or purpurie</dd>|<dt id=""mwA4Y"">purple (<i id=""mwA4g"">mohv</i>) or (poor-POOH-ryeh)</dt>
-<dd id=""mwA4o"">maro; also brun or cafeniu</dd>|<dt id=""mwA4k"">brown (<i id=""mwA4s"">mah-ROH</i>); also (broohn) or (kah-feh-NEE-ooh)</dt>
-<dd id=""mwA40"">roz</dd>|<dt id=""mwA4w"">pink (<i id=""mwA44"">roh-zz</i>)</dt>
-<dd id=""mwA5A"">lila</dd>|<dt id=""mwA48"">lilac (<i id=""mwA5E"">lee-LAH</i>)</dt>
-<dd id=""mwA5M"">violet</dd>|<dt id=""mwA5I"">violet (vee-oh-LEHT)</dt>
-<dd id=""mwA5g"">Cât costa un bilet până la _____?</dd>|<dt id=""mwA5c"">How much is a ticket to _____? (<i id=""mwA5k"">COOHT KOHS-tah OOHN bee-LEHT POOHN-uh LAH _____?</i>)</dt>
-<dd id=""mwA5s"">Un bilet până la _____, vă rog.</dd>|<dt id=""mwA5o"">One ticket to _____, please. (<i id=""mwA5w"">OON bee-LEHT POOHN-uh LAH _____, vuh ROHG</i>)</dt>
-<dd id=""mwA54"">Unde merge trenul/autobuzul ăsta?</dd>|<dt id=""mwA50"">Where does this train/bus go? (<i id=""mwA58"">OON-deh MEHR-jeh TREHN-ool/OW-toh-BOOZ-ool UH-stah?</i>)</dt>
-<dd id=""mwA6E"">Unde este trenul/autobuzul pentru _____?</dd>|<dt id=""mwA6A"">Where is the train/bus to _____? (<i id=""mwA6I"">OON-deh YES-teh TREHN-ool/OW-toh-BOOZ-ool PEHN-troo _____?</i>)</dt>
-<dd id=""mwA6Q"">Trenul/autobuzul ăsta oprește la _____?</dd>|<dt id=""mwA6M"">Does this train/bus stop in _____? (<i id=""mwA6U"">TREHN-ool/OW-toh-BOOZ-ool UH-stah OH-presh-teh lah _____?</i>)</dt>
-<dd id=""mwA6c"">Când pleacă trenul/autobuzul spre _____<span typeof=""mw:DisplaySpace"" id=""mwA6g""> </span>?</dd>|<dt id=""mwA6Y"">When does the train/bus for _____ leave? (<i id=""mwA6k"">COOHND PLYAH-kuh TREHN-ool/OW-toh-BOOZ-ool SPREH _____</i>)</dt>
-<dd id=""mwA6s"">Când ajunge trenul/autobuzul ăsta la _____?</dd>|<dt id=""mwA6o"">When will this train/bus arrive in _____? (<i id=""mwA6w"">COOHND ah-ZHOON-jeh TREHN-ool/OW-toh-BOOZ-ool UH-stah lah _____?</i>)</dt>
-<dd id=""mwA7A"">Aeroportul Internațional</dd>|<dt id=""mwA68"">International airport</dt>
-<dd id=""mwA7I"">Sosiri</dd>|<dt id=""mwA7E"">Arrivals</dt>
-<dd id=""mwA7Q"">Plecări</dd>|<dt id=""mwA7M"">Departures</dt>
-<dd id=""mwA7Y"">Întârziat</dd>|<dt id=""mwA7U"">Delayed</dt>
-<dd id=""mwA7g"">Anulat</dd>|<dt id=""mwA7c"">Cancelled</dt>
-<dd id=""mwA70"">Cum ajung la _____<span typeof=""mw:DisplaySpace"" id=""mwA74""> </span>?</dd>|<dt id=""mwA7s"">How do I get to _____<span typeof=""mw:DisplaySpace"" id=""mwA7w""> </span>? (<i id=""mwA78"">COOM ah-ZHOONG lah _____<span typeof=""mw:DisplaySpace"" id=""mwA8A""> </span>?</i>)</dt>
-<dd id=""mwA8I"">... gară?</dd>|<dt id=""mwA8E"">...the train station? (<i id=""mwA8M"">GAH-ruh</i>)</dt>
-<dd id=""mwA8U"">...stația de autobuz?</dd>|<dt id=""mwA8Q"">...the bus station? (<i id=""mwA8Y"">STAH-tzee-ah deh OW-toe-booz</i>)</dt>
-<dd id=""mwA8g"">...aeroport?</dd>|<dt id=""mwA8c"">...the airport? (<i id=""mwA8k"">AH-yeh-roh-pohrt</i>)</dt>
-<dd id=""mwA8s"">centrul orașului...?</dd>|<dt id=""mwA8o"">...downtown? (<i id=""mwA8w"">CHEHN-trool oh-RAHSH-oo-loo-wee</i>)</dt>
-<dd id=""mwA84"">caminul de tineret?</dd>|<dt id=""mwA80"">...the youth hostel? (<i id=""mwA88"">kah-mee-nool deh TEE-nehr-eht</i>)</dt>
-<dd id=""mwA9E"">...hotelul _____<span typeof=""mw:DisplaySpace"" id=""mwA9I""> </span>?</dd>|<dt id=""mwA9A"">...the _____ hotel? (<i id=""mwA9M"">hoh-TEHL-ool _____</i>)</dt>
-<dd id=""mwA9U"">...consulatul american/canadian/australian/britanic?</dd>|<dt id=""mwA9Q"">...the American/Canadian/Australian/British consulate? (<i id=""mwA9Y"">COHN-soo-LAH-tool ah-meh-ree-KAHN/kah-nah-dee-AHN/OW-strah-lee-AHN/bree-TAH-nik</i>)</dt>
-<dd id=""mwA9g"">Unde sunt multe _____</dd>|<dt id=""mwA9c"">Where are there a lot of _____ (<i id=""mwA9k"">OON-deh SOONT MOOLT-eh</i>)</dt>
-<dd id=""mwA9s"">...hoteluri?</dd>|<dt id=""mwA9o"">...hotels? (<i id=""mwA9w"">ho-TEHL-oor</i>)</dt>
-<dd id=""mwA94"">restaurante?</dd>|<dt id=""mwA90"">...restaurants? (<i id=""mwA98"">reh-stow-RAHN-teh</i>)</dt>
-<dd id=""mwA-E"">...baruri?</dd>|<dt id=""mwA-A"">...bars? (<i id=""mwA-I"">BAHR-oor</i>)</dt>
-<dd id=""mwA-Q"">locuri turistice?</dd>|<dt id=""mwA-M"">...sites to see? (<i id=""mwA-U"">loh-koor too-REE-stee-cheh</i>)</dt>
-<dd id=""mwA-c"">Puteți să-mi arătați pe hartă?</dd>|<dt id=""mwA-Y"">Can you show me on the map? (formal/polite) (<i id=""mwA-g"">poo-TEHTZ suhm ah-RUH-tahtz peh HAHR-tuh?</i>)</dt>
-<dd id=""mwA-o"">stradă</dd>|<dt id=""mwA-k"">street (<i id=""mwA-s"">STRAH-duh</i>)</dt>
-<dd id=""mwA-0"">luați-o la stânga.</dd>|<dt id=""mwA-w"">Turn left. (formal/polite) (<i id=""mwA-4"">loo-ah-tzee-oh lah stoohn-gah</i>)</dt>
-<dd id=""mwA_A"">luați-o la dreapta.</dd>|<dt id=""mwA-8"">(formal/polite)<span typeof=""mw:DisplaySpace"" id=""mwA_E""> </span>: Turn right. (<i id=""mwA_I"">loo-ah-tzee-oh lah DRYAP-tah</i>)</dt>
-<dd id=""mwA_Q"">stânga</dd>|<dt id=""mwA_M"">left (<i id=""mwA_U"">STOOHN-gah</i>)</dt>
-<dd id=""mwA_c"">dreapta</dd>|<dt id=""mwA_Y"">right (<i id=""mwA_g"">DRYAP-tah</i>)</dt>
-<dd id=""mwA_o"">drept înainte</dd>|<dt id=""mwA_k"">straight ahead (<i id=""mwA_s"">DREHPT oohn-ay-EEN-teh</i>)</dt>
-<dd id=""mwA_0"">spre _____</dd>|<dt id=""mwA_w"">towards the _____ (<i id=""mwA_4"">spreh _____</i>)</dt>
-<dd id=""mwBAA"">după _____</dd>|<dt id=""mwA_8"">past the _____ (<i id=""mwBAE"">doo-puh</i>)</dt>
-<dd id=""mwBAM"">înainte de_____</dd>|<dt id=""mwBAI"">before the _____ (<i id=""mwBAQ"">oohn-ay-EEN-teh deh</i>)</dt>
-"<dd id=""mwBAY"">(formal/polite) Așteptați _____. informally, ""Așteaptă  _____.""</dd>"|"<dt id=""mwBAU"">Watch for the _____. (<i id=""mwBAc"">ahsh-tehp-TAHTZ  _____.</i>), (<i id=""mwBAg"">ahsh-TYAHP-tuh</i>)</dt>"
-<dd id=""mwBAo"">intersecție</dd>|<dt id=""mwBAk"">intersection (<i id=""mwBAs"">EEN-tehr-sehk-tzee-eh</i>)</dt>
-<dd id=""mwBA0"">nord</dd>|<dt id=""mwBAw"">north (<i id=""mwBA4"">NOHRD</i>)</dt>
-<dd id=""mwBBA"">sud</dd>|<dt id=""mwBA8"">south (<i id=""mwBBE"">SOOD</i>)</dt>
-<dd id=""mwBBM"">est</dd>|<dt id=""mwBBI"">east (<i id=""mwBBQ"">EHST</i>)</dt>
-<dd id=""mwBBY"">vest</dd>|<dt id=""mwBBU"">west (<i id=""mwBBc"">VEHST</i>)</dt>
-<dd id=""mwBBk"">sus</dd>|<dt id=""mwBBg"">uphill (<i id=""mwBBo"">SOOS</i>)</dt>
-<dd id=""mwBBw"">jos</dd>|<dt id=""mwBBs"">downhill (<i id=""mwBB0"">ZHOHS</i>)</dt>
-<dd id=""mwBCE"">Taxi!</dd>|<dt id=""mwBCA"">Taxi! (<i id=""mwBCI"">TAH-ksee</i>)</dt>
-<dd id=""mwBCQ"">Conduceți-mă la _____, vă rog.</dd>|<dt id=""mwBCM"">Take me to _____, please. (<i id=""mwBCU"">CON-doo-cheh-tzee-muh lah _____, vuh ROHG</i>)</dt>
-<dd id=""mwBCc"">Cât costă pentru a ajunge la _____?</dd>|<dt id=""mwBCY"">How much does it cost to get to _____? (<i id=""mwBCg"">COOHT COH-stah PEHN-troo ah ah-ZHOON-jeh lah _____?</i>)</dt>
-<dd id=""mwBCo"">Conduceți-mă acolo, vă rog..</dd>|<dt id=""mwBCk"">Take me there, please. (<i id=""mwBCs"">CON-doo-cheh-tzee-muh ah-KOH-loh, vuh ROHG</i>)</dt>
-<dd id=""mwBC8"">Aveți camere libere?</dd>|<dt id=""mwBC4"">Do you have any rooms available? (<i id=""mwBDA"">ah-VEHTZ KAH-meh-reh LEE-beh-reh</i>)</dt>
-<dd id=""mwBDI"">Cât costa o cameră pentru o persoană / pentru doua persoane? </dd>|<dt id=""mwBDE"">How much is a room for one person/two people? (<i id=""mwBDM"">COOHT KOH-stah oh KAH-meh-ruh pehn-troo OH pehr-SWAH-nuh... / pehn-troo DOH-wuh pehr-SWAH-neh</i>)</dt>
-<dd id=""mwBDU"">Exista in camere...</dd>|<dt id=""mwBDQ"">Does the room come with... (<i id=""mwBDY"">ex-EES-tuh oon come-ereh...</i>)</dt>
-<dd id=""mwBDg"">...așternuturi? (<i</dd>|<dt id=""mwBDc"">...bedsheets? id=""mwBDk"">ahsh-tehr-NOO-toor</i>)</dt>
-<dd id=""mwBDs"">...încă o patură</dd>|<dt id=""mwBDo"">...another blanket? (<i id=""mwBDw"">OOHN-cuh oh PAH-too-ruh</i>)</dt>
-<dd id=""mwBD4"">...baie?</dd>|<dt id=""mwBD0"">...a bathroom? (<i id=""mwBD8"">BAY-yeh</i>)</dt>
-<dd id=""mwBEE"">...telefon?</dd>|<dt id=""mwBEA"">...a telephone? (<i id=""mwBEI"">teh-leh-FOHN</i>)</dt>
-<dd id=""mwBEQ"">...televizor?</dd>|<dt id=""mwBEM"">...a TV? (<i id=""mwBEU"">teh-leh-vee-ZOHR</i>)</dt>
-<dd id=""mwBEc"">Pot să văd camera întâi?</dd>|<dt id=""mwBEY"">May I see the room first? (<i id=""mwBEg"">poht suh VUHD CAH-meh-rah oohn-TOOH-ee</i>)</dt>
-<dd id=""mwBEo"">Aveți ceva mai liniștit?</dd>|<dt id=""mwBEk"">Do you have anything quieter? (<i id=""mwBEs"">ah-VEHTZ CHEH-vah MAY LEE-nee-SHTEET</i>)</dt>
-<dd id=""mwBE0"">...mai mare?</dd>|<dt id=""mwBEw"">...bigger? (<i id=""mwBE4"">MAY MAH-reh</i>)</dt>
-<dd id=""mwBFA"">...mai curat?</dd>|<dt id=""mwBE8"">...cleaner? (<i id=""mwBFE"">MAY koo-RAHT</i>)</dt>
-<dd id=""mwBFM"">...mai ieftin?</dd>|<dt id=""mwBFI"">...cheaper? (<i id=""mwBFQ"">MAY yef-TEEN</i>)</dt>
-<dd id=""mwBFY"">Bine. Vreau camera.</dd>|<dt id=""mwBFU"">OK, I'll take the room. (<i id=""mwBFc"">BEEN-eh. VRYOW KAH-meh-rah</i>)</dt>
-<dd id=""mwBFk"">Eu rămân pentru o noapte.</dd>|<dt id=""mwBFg"">I will stay for one night. (<i id=""mwBFo"">Yeh-oo ruh-MOOHN PEHN-troo oh NWAHP-teh</i>)</dt>
-<dd id=""mwBFw"">Eu rămân ______ nopți.</dd>|<dt id=""mwBFs"">I will stay for _____ nights. (<i id=""mwBF0"">YEH-oo ruh-MOOHN _____ NOHPTZ</i></dt>
-<dd id=""mwBF8"">Puteți recomanda alt hotel?</dd>|<dt id=""mwBF4"">Can you suggest another hotel? (<i id=""mwBGA"">poo-TEHTZ reh-coh-MAHN-dah AHLT hoh-TEHL</i>)</dt>
-<dd id=""mwBGI"">Aveți seif?</dd>|<dt id=""mwBGE"">Do you have a safe? (<i id=""mwBGM"">ah-VETZ SEYF</i>)</dt>
-<dd id=""mwBGU"">...cuiere?</dd>|<dt id=""mwBGQ"">...lockers? (<i id=""mwBGY"">KOO-yeh-reh</i>)</dt>
-<dd id=""mwBGg"">Prețul include micul dejun / cină?</dd>|<dt id=""mwBGc"">Is breakfast/supper included? (<i id=""mwBGk"">PREH-tzool een-KLOO-deh MEE-kool deh-ZHOON / CHEE-nuh</i>)</dt>
-<dd id=""mwBGs"">La ce oră este micul dejun / cina?</dd>|<dt id=""mwBGo"">What time is breakfast/supper? (<i id=""mwBGw"">lah CHEH OH-ruh ye-steh MEE-kool deh-ZHOON / CHEE-nah'</i>)</dt>
-<dd id=""mwBG4"">Curățați camera mea, vă rog.</dd>|<dt id=""mwBG0"">Please clean my room. (<i id=""mwBG8"">koo-ruh-TZAHTZ CAH-meh-rah MYAH, vuh ROHG</i>)</dt>
-<dd id=""mwBHE"">Puteți să mă treziți la _____?</dd>|<dt id=""mwBHA"">Can you wake me at _____? (<i id=""mwBHI"">poo-TEHTZ suh muh treh-ZEETZ lah _____?</i>)</dt>
-<dd id=""mwBHQ"">Aș vrea să achit nota și să plec de la hotel.</dd>|<dt id=""mwBHM"">I want to check out. (<i id=""mwBHU"">ahsh VRYAH suh ah-KEET NOH-tuh shee suh PLEHK deh lah ho-TEHL</i>; the vowel sound in “vrea” is like the “a” in the English “cat”.)</dt>
-<dd id=""mwBHk"">Acceptați dolari americani/canadieni/australieni?</dd>|<dt id=""mwBHg"">Do you accept American/Australian/Canadian dollars? (<i id=""mwBHo"">ock-chep-TAHTS DOH-lah-ree ah-meh-ree-KAHN/kah-nah-dee-EHN/ah-oo-strah-lee-EHN?</i>)</dt>
-<dd id=""mwBHw"">Acceptați lire sterline?</dd>|<dt id=""mwBHs"">Do you accept British pounds? (<i id=""mwBH0"">ock-chep-TAHTS LEE-reh stehr-LEE-neh?</i>)</dt>
-<dd id=""mwBH8"">Acceptați cărți de credit?</dd>|<dt id=""mwBH4"">Do you accept credit cards? (<i id=""mwBIA"">ock-chep-TAHTS KUHRTZ deh CREH-deet?</i>)</dt>
-<dd id=""mwBII"">Puteți să schimbați bani pentru mine? <i id=""mwBIQ"">or</i> Puteți să schimbați valută pentru mine?</dd>|<dt id=""mwBIE"">Can you change money for me? (<i id=""mwBIM"">poo-TEHTS suh skim-BAHTZ BAHN PEHN-troo MEE-nay?</i>) or (<i id=""mwBIU"">poo-TEHTS suh skim-BAHTZ vah-LOO-tah PEHN-troo MEE-nay?</i>)</dt>
-<dd id=""mwBIc"">Unde pot să schimb bani? <i id=""mwBIk"">or</i> Unde pot să schimb valuta?</dd>|<dt id=""mwBIY"">Where can I get money changed? (<i id=""mwBIg"">OON-deh POHT suh SKIMB BAHN?</i>) or (<i id=""mwBIo"">OON-deh POHT suh SKIMB vah-LOO-tah?</i>)</dt>
-<dd id=""mwBIw"">Puteți să schimbați un cec de calatorie pentru mine?</dd>|<dt id=""mwBIs"">Can you change a traveler's check for me? (<i id=""mwBI0"">poo-TEHTS suh skim-BAHTZ oon CHECK deh cah-lah-TOH-ree-eh PEHN-troo MEE-nay?</i>)</dt>
-<dd id=""mwBI8"">Unde pot să schimb cecul de calatorie?</dd>|<dt id=""mwBI4"">Where can I get a traveler's check changed? (<i id=""mwBJA"">OON-deh POHT suh SKIMB CHE-cool deh cah-lah-TOH-ree-eh </i>)</dt>
-<dd id=""mwBJI"">Cât este rata de schimb?</dd>|<dt id=""mwBJE"">What is the exchange rate? (<i id=""mwBJM"">COOHT YES-teh RAH-tah deh SKIMB?</i>)</dt>
-<dd id=""mwBJU"">Unde este un bancomat?</dd>|<dt id=""mwBJQ"">Where is an automatic teller machine (ATM)? (<i id=""mwBJY"">OON-deh YES-teh OON BAHN-co-MAHT</i>)</dt>
-<dd id=""mwBJo"">O masă pentru o persoană / pentru doua persoane, vă rog.</dd>|<dt id=""mwBJk"">A table for one person/two people, please. (<i id=""mwBJs"">OH MAHSS-uh pehn-troo OH pehrss-WAH-nuh... / pehn-troo DOH-ah pehrss-WAH-neh, vuh ROHG</i>)</dt>
-<dd id=""mwBJ0"">Pot să văd meniul, vă rog?</dd>|<dt id=""mwBJw"">Can I look at the menu, please? (<i id=""mwBJ4"">POHT suh voohd MEH-nyool, vuh ROHG</i>)</dt>
-<dd id=""mwBKA"">Pot să mă uit în bucătărie?</dd>|<dt id=""mwBJ8"">Can I look in the kitchen? (<i id=""mwBKE"">POHT suh muh OOYT oohn BOO-kah-teh-ree-eh</i>)</dt>
-<dd id=""mwBKM"">Aveți o specialitate a casei?</dd>|<dt id=""mwBKI"">Is there a house specialty? (<i id=""mwBKQ"">ah-VETZ oh speh-chee-ah-lee-TAH-teh ah KAH-sey</i>)</dt>
-<dd id=""mwBKY"">Aveți o specialitate locală?</dd>|<dt id=""mwBKU"">Is there a local specialty? (<i id=""mwBKc"">ah-VETZ oh speh-chee-ah-lee-TAH-teh loh-KAH-luh</i>)</dt>
-<dd id=""mwBKk"">Sunt vegetarian.</dd>|<dt id=""mwBKg"">I'm a vegetarian. (<i id=""mwBKo"">SOONT veh-jeh-tah-ree-AHN</i>)</dt>
-<dd id=""mwBKw"">Nu mănânc carne de porc.</dd>|<dt id=""mwBKs"">I don't eat pork. (<i id=""mwBK0"">NOO muh-NUHNK CAR-neh deh POHRK</i>)</dt>
-<dd id=""mwBK8"">Nu mănânc carne de vită.</dd>|<dt id=""mwBK4"">I don't eat beef. (<i id=""mwBLA"">NOO muh-NUHNK CAR-neh deh VEE-tah</i>)</dt>
-<dd id=""mwBLI"">Mănânc numai hrană cușer.</dd>|<dt id=""mwBLE"">I only eat kosher food. (<i id=""mwBLM"">muh-NUHNK NOO-MY H'RAHUN-uh KOOH-sher</i>)</dt>
-<dd id=""mwBLY"">Puteți să o faceți mai puțin grasă, vă rog?</dd>|"<dt id=""mwBLQ"">Can you make it ""lite"", please? (<i id=""mwBLU"">i.e. less oil/butter/lard</i>) (<i id=""mwBLc"">poo-TETS suh oh FAH-chetz my poo-TZIN GRAH-suh, vuh ROHG?</i>)</dt>"
-<dd id=""mwBLk"">meniu fix</dd>|<dt id=""mwBLg"">fixed-price meal (<i id=""mwBLo"">MEN-ee-oo FIX</i>)</dt>
-<dd id=""mwBLw"">a la carte</dd>|<dt id=""mwBLs"">à la carte (<i id=""mwBL0"">a la KART</i>)</dt>
-<dd id=""mwBL8"">micul dejun</dd>|<dt id=""mwBL4"">breakfast (<i id=""mwBMA"">MEE-kool deh-ZHOON</i>)</dt>
-<dd id=""mwBMI"">dejun </dd>|<dt id=""mwBME"">lunch (<i id=""mwBMM"">deh-ZHOON</i>)</dt>
-<dd id=""mwBMU"">cină</dd>|<dt id=""mwBMQ"">supper (<i id=""mwBMY"">CHEE-nuh</i>)</dt>
-<dd id=""mwBMg"">Vreau _____.</dd>|<dt id=""mwBMc"">I want _____. (<i id=""mwBMk"">VROW</i>)</dt>
-<dd id=""mwBMw"">Aș vrea</dd>|"<dt id=""mwBMo""><i id=""mwBMs"">More politely, comparable to</i> ""I would like"" (<i id=""mwBM0"">AHSH VRAA</i>; <i id=""mwBM4"">this last vowel sound is like the ""a"" in the English word ""cat""</i>)</dt>"
-<dd id=""mwBNA"">Vreau o mâncare care conține _____.</dd>|<dt id=""mwBM8"">I want a dish containing _____. (<i id=""mwBNE"">.VROW oh muhn-KAH-reh KAH-reh con-TZEEN-eh _____</i>)</dt>
-<dd id=""mwBNM"">pui</dd>|<dt id=""mwBNI"">chicken (<i id=""mwBNQ"">POOY</i>)</dt>
-<dd id=""mwBNY"">rață</dd>|<dt id=""mwBNU"">duck (<i id=""mwBNc"">RAH-tzuh</i>)</dt>
-<dd id=""mwBNk"">carne de vită</dd>|<dt id=""mwBNg"">beef (<i id=""mwBNo"">CAR-neh deh VEE-tah</i>)</dt>
-<dd id=""mwBNw"">pește </dd>|<dt id=""mwBNs"">fish (<i id=""mwBN0"">PESHT-teh</i>)</dt>
-<dd id=""mwBN8"">jambon <i id=""mwBOA"">or</i> șuncă</dd>|<dt id=""mwBN4"">ham (<i id=""mwBOE"">zhahm-BOHN, SHOON-kuh</i>)</dt>
-<dd id=""mwBOM"">cârnați</dd>|<dt id=""mwBOI"">sausage (<i id=""mwBOQ"">kuhr-NATZ</i>)</dt>
-<dd id=""mwBOY"">brânză</dd>|<dt id=""mwBOU"">cheese (<i id=""mwBOc"">BROOHN-zah</i>)</dt>
-<dd id=""mwBOk"">ouă</dd>|<dt id=""mwBOg"">eggs (<i id=""mwBOo"">O-uh</i>)</dt>
-<dd id=""mwBOw"">salată</dd>|<dt id=""mwBOs"">salad (<i id=""mwBO0"">sa-LAH-tah</i>)</dt>
-<dd id=""mwBO8"">legume (proaspăte)</dd>|<dt id=""mwBO4"">(fresh) vegetables (<i id=""mwBPA"">leh-GOO-meh (proh-ah-SPUH-teh)</i>)</dt>
-<dd id=""mwBPI"">roșii <i id=""mwBPM"">or</i> tomate</dd>|<dt id=""mwBPE"">tomatoes (<i id=""mwBPQ"">ROH-shee, to-MA-teh</i>)</dt>
-<dd id=""mwBPY"">ciuperci</dd>|<dt id=""mwBPU"">mushrooms (<i id=""mwBPc"">choo-PEHRCH</i>)</dt>
-<dd id=""mwBPk"">fructe (proaspete)</dd>|<dt id=""mwBPg"">(fresh) fruit (<i id=""mwBPo"">FROOK-teh (proh-ah-SPEH-teh)</i>)</dt>
-<dd id=""mwBPw"">pâine</dd>|<dt id=""mwBPs"">bread (<i id=""mwBP0"">pooh-EEN-eh</i>)</dt>
-<dd id=""mwBP8"">pâine prăjită</dd>|<dt id=""mwBP4"">toast (<i id=""mwBQA"">pooh-EEN-eh pruh-JEE-tuh</i>)</dt>
-<dd id=""mwBQI"">tăiței</dd>|<dt id=""mwBQE"">noodles (<i id=""mwBQM"">tuh-EE-tsay</i>)</dt>
-<dd id=""mwBQU"">orez</dd>|<dt id=""mwBQQ"">rice (<i id=""mwBQY"">ohr-EZZ</i>)</dt>
-<dd id=""mwBQg"">fasole</dd>|<dt id=""mwBQc"">beans (<i id=""mwBQk"">fah-SOH-leh</i>)</dt>
-<dd id=""mwBQs"">Aș dori un pahar de  _____.</dd>|<dt id=""mwBQo"">(literally: I would like...): May I have a glass of _____? (<i id=""mwBQw""> AHsh dohr oohn puh-HAR deh</i>)</dt>
-<dd id=""mwBQ4"">Aș dori o ceașcă de _____.</dd>|<dt id=""mwBQ0"">(literally: I would like...)May I have a cup of _____? (<i id=""mwBQ8"">AHsh dohr o CHEE-ah-shkuh deh</i>)</dt>
-<dd id=""mwBRE"">Aș dori o sticlă de _____.</dd>|<dt id=""mwBRA"">(literally: I would like...)May I have a bottle of _____? (<i id=""mwBRI"">AHsh dohr o STIK-lah deh</i>)</dt>
-<dd id=""mwBRQ"">cafea</dd>|<dt id=""mwBRM"">coffee (<i id=""mwBRU"">kaf-AA</i>)</dt>
-<dd id=""mwBRg"">ceai</dd>|<dt id=""mwBRY"">tea (<i id=""mwBRc"">drink</i>) (<i id=""mwBRk"">CHY</i>)</dt>
-<dd id=""mwBRs"">suc</dd>|<dt id=""mwBRo"">juice (<i id=""mwBRw"">SOOK</i>)</dt>
-<dd id=""mwBR4"">apă minerală</dd>|<dt id=""mwBR0"">(bubbly) water (<i id=""mwBR8"">AH-puh mee-neh-RAH-lah</i>)</dt>
-<dd id=""mwBSE"">apă plată</dd>|<dt id=""mwBSA"">(still) water (<i id=""mwBSI"">AH-puh PLAH-tah</i>)</dt>
-<dd id=""mwBSQ"">apă</dd>|<dt id=""mwBSM"">water (<i id=""mwBSU"">AH-puh </i>)</dt>
-<dd id=""mwBSc"">bere</dd>|<dt id=""mwBSY"">beer (<i id=""mwBSg"">BEH-reh</i>)</dt>
-<dd id=""mwBSo"">vin roșu/alb</dd>|<dt id=""mwBSk"">red/white wine (<i id=""mwBSs"">VEEN ROH-shoo / AHLB</i>)</dt>
-<dd id=""mwBS0"">(literally: I would like...) Aș dori niște _____?</dd>|<dt id=""mwBSw"">May I have some _____? (<i id=""mwBS4"">AHsh doh-REE nish-TEH ____?</i>)</dt>
-<dd id=""mwBTA"">sare</dd>|<dt id=""mwBS8"">salt (<i id=""mwBTE"">SAH-reh</i>)</dt>
-<dd id=""mwBTM"">piper</dd>|<dt id=""mwBTI"">black pepper (<i id=""mwBTQ"">PEE-pehr</i>)</dt>
-<dd id=""mwBTY"">unt</dd>|<dt id=""mwBTU"">butter (<i id=""mwBTc"">OONT</i>)</dt>
-<dd id=""mwBTk"">Poftă bună </dd>|"<dt id=""mwBTg"">Eat well (""PAUF-tuh BOO-nuh"")</dt>"
-<dd id=""mwBTw"">Ospătar!</dd>|<dt id=""mwBTo"">Excuse me, waiter? (<i id=""mwBTs"">getting attention of waiter</i>) (<i id=""mwBT0"">os-puh-TAHR</i>)</dt>
-<dd id=""mwBT8"">Sunt gata. </dd>|<dt id=""mwBT4"">I'm finished. (<i id=""mwBUA"">SOONT gah-tah</i>)</dt>
-<dd id=""mwBUI"">A fost delicios.</dd>|<dt id=""mwBUE"">It was delicious. (<i id=""mwBUM"">ah fohst deh-lee-CHOHSS</i>)</dt>
-<dd id=""mwBUU"">Puteți să strangeti farfuriile.</dd>|<dt id=""mwBUQ"">Please clear the plates. (<i id=""mwBUY"">POOH-tehtz suh STRUHN-getz far-FOOH-ree-leh</i>)</dt>
-"<dd id=""mwBUg"">""Nota (de plată), v<span typeof=""mw:Entity"" id=""mwBUk"">ă</span> rog""</dd>"|"<dt id=""mwBUc"">The check, please (<i id=""mwBUo"">NO-tah day PLAT-tuh, vuh ROHG</i>)</dt>"
-<dd id=""mwBU4"">Serviți alcool?</dd>|<dt id=""mwBU0"">Do you serve alcohol? (<i id=""mwBU8"">ser-VEETZ al-KOHL</i>)</dt>
-<dd id=""mwBVE"">Este serviciu la masă?</dd>|<dt id=""mwBVA"">Is there table service? (<i id=""mwBVI"">YEHS-teh seer-VEE-choo lah MAH-suh?</i>)</dt>
-<dd id=""mwBVQ"">O bere / două beri, vă rog.</dd>|<dt id=""mwBVM"">A beer/two beers, please. (<i id=""mwBVU"">oh BEH-reh / DOH-uh BEHR, vuh ROHG</i>)</dt>
-<dd id=""mwBVc"">Un pahar de vin roșu/alb, vă rog</dd>|<dt id=""mwBVY"">A glass of red/white wine, please. (<i id=""mwBVg"">oohn pah-HAHR deh VEEN ROH-shoo / AHLB, vuh ROHG</i>)</dt>
-<dd id=""mwBVo"">Jumătate de litru, vă rog.</dd>|<dt id=""mwBVk"">A pint, please. <i id=""mwBVs"">Romania doesn't use pints, but you'll get 0.88 pint (literally, 'half a liter') if you order</i> (<i id=""mwBVw"">JOO-muh-TAH-teh de LEE-troo, vuh ROHG</i>)</dt>
-<dd id=""mwBV4"">O sticlă, vă rog.</dd>|<dt id=""mwBV0"">A bottle, please. (<i id=""mwBV8"">oh STIK-luh, vuh ROHG</i>)</dt>
-<dd id=""mwBWM"">_____ și _____, vă rog.</dd>|<dt id=""mwBWA"">_____ (<i id=""mwBWE"">hard liquor</i>) and _____ (<i id=""mwBWI"">mixer</i>), please. (<i id=""mwBWQ"">vuh ROHG'</i>)</dt>
-<dd id=""mwBWY"">whisky</dd>|<dt id=""mwBWU"">whiskey (<i id=""mwBWc"">WHEESS-kee</i>)</dt>
-<dd id=""mwBWk"">vodka</dd>|<dt id=""mwBWg"">vodka (<i id=""mwBWo"">VOHD-kah</i>)</dt>
-<dd id=""mwBWw"">rom</dd>|<dt id=""mwBWs"">rum (<i id=""mwBW0"">ROHM</i>)</dt>
-<dd id=""mwBW8"">apă</dd>|<dt id=""mwBW4"">water (<i id=""mwBXA"">AH-puh</i>)</dt>
-<dd id=""mwBXI"">sifon</dd>|<dt id=""mwBXE"">club soda (<i id=""mwBXM"">see-FOHN</i>)</dt>
-<dd id=""mwBXU"">apă tonică</dd>|<dt id=""mwBXQ"">tonic water (<i id=""mwBXY"">AH-puh TOH-nee-kuh</i>)</dt>
-<dd id=""mwBXg"">suc de portocale</dd>|<dt id=""mwBXc"">orange juice (<i id=""mwBXk"">SOOK deh POHR-to-KAHL-eh</i>)</dt>
-<dd id=""mwBXw"">cola</dd>|<dt id=""mwBXo"">Coke (<i id=""mwBXs"">soda</i>) (<i id=""mwBX0"">KOH-lah</i>)</dt>
-<dd id=""mwBX8"">Aveți ceva gustări?</dd>|<dt id=""mwBX4"">Do you have any bar snacks? (<i id=""mwBYA"">ah-VEHTS CHEH-vah goo-STUHR?</i>)</dt>
-"<dd id=""mwBYI"">Încă unu, vă rog; also ""Încă una, vă rog"" (depends on the gender, this would be feminine)</dd>"|"<dt id=""mwBYE"">One more, please. (<i id=""mwBYM"">OOHN-kah OOHN-oo vuh ROHG</i>); (<i id=""mwBYQ"">OOHN-kah OOHN-ah vuh ROHG</i>)</dt>"
-<dd id=""mwBYY"">Încă o serie, vă rog.</dd>|<dt id=""mwBYU"">Another round, please. (<i id=""mwBYc"">OOHN-kah oh SEH-ree-eh, vuh ROHG</i>)</dt>
-"<dd id=""mwBYk"">Când se închide barul ăsta?</dd>"|"<dt id=""mwBYg"">When is closing time? (literally, ""When does this bar close?"") (<i id=""mwBYo"">COOHND seh uhn-KEE-deh BAH-rool AHS-ta</i>)</dt>"
-<dd id=""mwBY4"">Aveți asta în măsura mea?</dd>|<dt id=""mwBY0"">Do you have this in my size? (<i id=""mwBY8"">ah-VEHTS AHS-tah oohn MUH-soo-ruh MEH-uh?</i>)</dt>
-<dd id=""mwBZE"">Cât costă asta?</dd>|<dt id=""mwBZA"">How much is this? (<i id=""mwBZI"">COOHT KOHS-tah AHS-tah?</i>)</dt>
-<dd id=""mwBZQ"">Este prea scump.</dd>|<dt id=""mwBZM"">That's too expensive. (<i id=""mwBZU"">YES-teh PRAA SCOOMP</i>)</dt>
-<dd id=""mwBZc"">Ați accepta _____?</dd>|<dt id=""mwBZY"">Would you take _____? (<i id=""mwBZg"">ahtz ahk-chehp-TAH _____?</i>)</dt>
-<dd id=""mwBZo"">scump</dd>|<dt id=""mwBZk"">expensive (<i id=""mwBZs"">SCOOMP</i>)</dt>
-<dd id=""mwBZ0"">ieftin</dd>|<dt id=""mwBZw"">cheap (<i id=""mwBZ4"">yef-TEEN</i>)</dt>
-<dd id=""mwBaA"">Nu-mi permit.</dd>|<dt id=""mwBZ8"">I can't afford it. (<i id=""mwBaE"">NOOM pehr-MEET</i>)</dt>
-<dd id=""mwBaM"">Nu vreau aceasta.</dd>|<dt id=""mwBaI"">I don't want it. (<i id=""mwBaQ"">noo VREH-ow ah-CHA-stuh</i>)</dt>
-<dd id=""mwBaY"">Mă înșelați.</dd>|<dt id=""mwBaU"">You're cheating me. (<i id=""mwBac"">muh uhn-sheh-LAHTS</i>)</dt>
-<dd id=""mwBak"">Nu sunt interesat.</dd>|<dt id=""mwBag"">I'm not interested. (<i id=""mwBao"">noo soont een-teh-reh-SAHT</i>)</dt>
-"<dd id=""mwBaw"">Bine, îl iau.; also ""Bine, o iau"" (depends on the gender, this would be feminine)</dd>"|"<dt id=""mwBas"">OK, I'll take it. (<i id=""mwBa0"">bee-neh, uhl YA-oo.</i>)</dt>"
-<dd id=""mwBa8"">Îmi puteți da o pungă<span typeof=""mw:DisplaySpace"" id=""mwBbA""> </span>? </dd>|<dt id=""mwBa4"">Can I have a bag? (<i id=""mwBbE"">UHM poo-TEH-tzee duh oh POON-guh<span typeof=""mw:DisplaySpace"" id=""mwBbI""> </span>?</i>)</dt>
-<dd id=""mwBbQ"">Trimiteți (în străinătate)?</dd>|<dt id=""mwBbM"">Do you ship (overseas)? (<i id=""mwBbU"">tree-ME-teh-tz(oohn strah-ee-nuh-TAH-teh)?</i>)</dt>
-<dd id=""mwBbc"">Am nevoie de ...</dd>|<dt id=""mwBbY"">I need... (<i id=""mwBbg"">AHM neh-VOY-eh deh...</i>)</dt>
-<dd id=""mwBbo"">...pastă de dinți.</dd>|<dt id=""mwBbk"">...toothpaste. (<i id=""mwBbs"">PAH-stuh deh DEENTS</i>)</dt>
-<dd id=""mwBb0"">...periuță de dinți .</dd>|<dt id=""mwBbw"">...a toothbrush. (<i id=""mwBb4"">peh-ree-OO-tsuh deh DEENTS</i>)</dt>
-<dd id=""mwBcA"">...tampoane.</dd>|<dt id=""mwBb8"">...tampons. (<i id=""mwBcE"">tam-POAH-neh</i>)</dt>
-<dd id=""mwBcM"">...săpun.</dd>|<dt id=""mwBcI"">...soap. (<i id=""mwBcQ"">suh-POON</i>)</dt>
-<dd id=""mwBcY"">...șampon.</dd>|<dt id=""mwBcU"">...shampoo. (<i id=""mwBcc"">shahm-POHN</i>)</dt>
-<dd id=""mwBco"">anti-inflamator/calmant/analgezic</dd>|<dt id=""mwBcg"">...pain reliever. (<i id=""mwBck"">e.g., aspirin or ibuprofen</i>) (<i id=""mwBcs"">ahnt-eehn-FLAH-mah-tohr/kahl-MAHNT/ahn-ahl-JEH-zzeek</i>)</dt>
-<dd id=""mwBc0"">...medicamente de răceală.</dd>|<dt id=""mwBcw"">...cold medicine. (<i id=""mwBc4"">meh-dee-cah-MEN-teh deh ruh-CHA-luh</i>)</dt>
-<dd id=""mwBdA"">...medicamente de stomac.</dd>|<dt id=""mwBc8"">...stomach medicine. (<i id=""mwBdE"">meh-dee-cah-MEN-teh deh stoe-MACK</i>)</dt>
-<dd id=""mwBdM"">o lamă de ras.</dd>|<dt id=""mwBdI"">...a razor. (<i id=""mwBdQ"">oh lah-MUH deh RAHS</i>)</dt>
-<dd id=""mwBdY"">...o umbrelă.</dd>|<dt id=""mwBdU"">...an umbrella. (<i id=""mwBdc"">oh oom-BREH-luh</i>)</dt>
-<dd id=""mwBdk"">...cremă solară/cremă pentru protecție solară</dd>|<dt id=""mwBdg"">...sunblock lotion. (<i id=""mwBdo"">CREH-muh soh-LAH-ruh/ CREH-muh PEHN- trooh proh-tehc-tzee-eh soh-LAH-ruh</i>)</dt>
-<dd id=""mwBdw"">...o carte poștală/vedere</dd>|<dt id=""mwBds"">...a postcard. (<i id=""mwBd0"">oh Car-TEH poe-SHTA-luh/ veh-DEH-reh</i>)</dt>
-<dd id=""mwBd8"">...timbre</dd>|<dt id=""mwBd4"">...postage stamps. (<i id=""mwBeA"">TEAM-breh</i>)</dt>
-<dd id=""mwBeI"">...baterii</dd>|<dt id=""mwBeE"">...batteries. (<i id=""mwBeM"">baah-TEH-ree</i>)</dt>
-<dd id=""mwBeU"">...hârtie de scris.</dd>|<dt id=""mwBeQ"">...writing paper. (<i id=""mwBeY"">hoohr-TEE-eh deh SCREESS</i>)</dt>
-<dd id=""mwBeg"">un stilou / un pix</dd>|<dt id=""mwBec"">...a pen. (<i id=""mwBek"">OOHN stee-LOW / OOHN PEEKS</i>)</dt>
-<dd id=""mwBes"">...cărți în limba engleză.</dd>|<dt id=""mwBeo"">...English-language books. (<i id=""mwBew"">KAHR-tzee oohn LEEM-bah een-GLEHZ-ah</i>)</dt>
-<dd id=""mwBe4"">...reviste în limba engleză.</dd>|<dt id=""mwBe0"">...English-language magazines. (<i id=""mwBe8"">reh-VEES-teh oohn LEEM-bah een-GLEHZ-ah</i>)</dt>
-<dd id=""mwBfE"">...un ziar în limba engleză.</dd>|<dt id=""mwBfA"">...an English-language newspaper. (<i id=""mwBfI"">uhn zee-AHR oohn LEEM-bah een-GLEHZ-ah</i>)</dt>
-<dd id=""mwBfQ"">...un dicționar român-englez.</dd>|<dt id=""mwBfM"">...a Romanian-English dictionary. (<i id=""mwBfU"">OOHN deek-tsee-oh-NAHR ro-MOOHN ehn-GLEHZ</i>)</dt>
-<dd id=""mwBfk"">Aș dori să închiriez o mașină.</dd>|<dt id=""mwBfg"">I want to rent a car. (<i id=""mwBfo"">AH-sh doh-REE sah uhn-KEE-ree-ehz o mah-SHEE-nah...</i>)</dt>
-<dd id=""mwBfw"">Pot obține asigurare?</dd>|<dt id=""mwBfs"">Can I get insurance? (<i id=""mwBf0"">pot ohb-tseen-eh ah-see-goo-RAH-reh?</i>)</dt>
-<dd id=""mwBgA"">STOP</dd>|<dt id=""mwBf4"">stop (<i id=""mwBf8"">on a street sign</i>)</dt>
-<dd id=""mwBgI"">sens unic</dd>|<dt id=""mwBgE"">one way (<i id=""mwBgM"">SEHNS oo-NEEK</i>)</dt>
-<dd id=""mwBgU"">cedează trecerea</dd>|<dt id=""mwBgQ"">yield (<i id=""mwBgY"">cheh-DAA-zah treh-CHER-aa</i>)</dt>
-<dd id=""mwBgg"">Nu parcați</dd>|<dt id=""mwBgc"">no parking (<i id=""mwBgk"">noo pahr-KATS</i>)</dt>
-<dd id=""mwBgs"">viteza maximă</dd>|<dt id=""mwBgo"">speed limit (<i id=""mwBgw"">vee-TEH-zah MAH-ksee-mah</i>)</dt>
-<dd id=""mwBg8"">stație de benzină</dd>|<dt id=""mwBg0"">gas (<i id=""mwBg4"">petrol</i>) station (<i id=""mwBhA"">STAHTS-see-eh deh ben-ZEE-nuh</i>)</dt>
-<dd id=""mwBhI"">benzină</dd>|<dt id=""mwBhE"">petrol (<i id=""mwBhM"">ben-ZEE-nuh</i>)</dt>
-<dd id=""mwBhU"">motorină</dd>|<dt id=""mwBhQ"">diesel (<i id=""mwBhY"">moh-toh-REE-nah</i>)</dt>
-<dd id=""mwBhg"">ocolire</dd>|<dt id=""mwBhc"">detour (<i id=""mwBhk"">oh-mike-LEE-reh</i>)</dt>
-<dd id=""mwBh0"">N-am facut nimic rău/greșit.</dd>|<dt id=""mwBhw"">I haven't done anything wrong. (<i id=""mwBh4"">NAHM fah-COOT nee-MEEC RUH-oh/GREH-sheet</i>)</dt>
-<dd id=""mwBiA"">A fost o neînțelegere.</dd>|<dt id=""mwBh8"">It was a misunderstanding. (<i id=""mwBiE"">AH fohst oh neh-uhn-tzeh-leh-geh-reh</i>)</dt>
-<dd id=""mwBiM"">Unde mă duceți?</dd>|<dt id=""mwBiI"">Where are you taking me? (<i id=""mwBiQ"">OON-deh muh DOOH-chets</i>)</dt>
-<dd id=""mwBiY"">Sunt arestat?</dd>|<dt id=""mwBiU"">Am I under arrest? (<i id=""mwBic"">SOONT ah-rest-AHT</i>)</dt>
-<dd id=""mwBik"">Sunt cetățean american/canadian/australian/britanic.</dd>|<dt id=""mwBig"">I am an American/Australian/British/Canadian citizen. (<i id=""mwBio"">SOONT cheh-tuh-tseh-AHN ah-meh-ree-KAHN/kah-nah-dee-AHN/ah-oo-strah-lee-AHN/bree-TAH-nik</i>)</dt>
-<dd id=""mwBiw"">Vreau să vorbesc cu consulatul american/canadian/australian/britanic.</dd>|<dt id=""mwBis"">I want to talk to the American/Australian/British/Canadian consulate. (<i id=""mwBi0"">VROW suh vohr-BESK/vor-BEE koo COHN-soo-LAH-tool ah-meh-ree-KAHN/kah-nah-dee-AHN/ah-oo-strah-lee-AHN/bree-TAH-nik</i>)</dt>
-<dd id=""mwBi8"">Vreau să vorbesc cu ambasada americană/canadiană/australiană/britanică.</dd>|<dt id=""mwBi4"">I want to talk to the American/Australian/British/Canadian embassy. (<i id=""mwBjA"">VROW suh vohr-BESK/vor-BEE koo AHM-bah-SAH-dah ah-meh-ree-KAHN-uh/kah-nah-dee-AHN-uh/ah-oo-strah-lee-AHN-uh/bree-TAH-nik-uh</i>)</dt>
-<dd id=""mwBjI"">Vreau să vorbesc cu un avocat.</dd>|<dt id=""mwBjE"">I want to talk to a lawyer. (<i id=""mwBjM"">VROW suh vohr-BESK/vor-BEE koo oohn ah-voh-CAHT</i>)</dt>
-<dd id=""mwBjU"">Aș putea să plătesc/plăti doar o amendă acum<span typeof=""mw:DisplaySpace"" id=""mwBjY""> </span>?</dd>|<dt id=""mwBjQ"">Can I just pay a fine now? (<i id=""mwBjc"">AH-sh poo-TEAH sah plah-TEH-sk/plah-TEE DOO-arr oh ah-MEN-duh ah-COOM?</i>)</dt>
+negru|black (<i id=""mwA3A"">NEH-groo</i>)
+alb|white (<i id=""mwA3M"">ahlb</i>)
+gri|gray (<i id=""mwA3Y"">gree</i>)
+roșu|red (<i id=""mwA3k"">ROH-shoo</i>)
+albastru|blue (<i id=""mwA3w"">ahl-BAH-stroo</i>)
+galben|yellow (<i id=""mwA38"">GAHL-behn</i>)
+verde|green (<i id=""mwA4I"">VEHR-deh</i>)
+portocaliu; oranj|orange (<i id=""mwA4U"">pohr-toh-KAH-lee-oo</i>); (oh-RANZH)
+mov or purpurie|purple (<i id=""mwA4g"">mohv</i>) or (poor-POOH-ryeh)
+maro; also brun or cafeniu|brown (<i id=""mwA4s"">mah-ROH</i>); also (broohn) or (kah-feh-NEE-ooh)
+roz|pink (<i id=""mwA44"">roh-zz</i>)
+lila|lilac (<i id=""mwA5E"">lee-LAH</i>)
+violet|violet (vee-oh-LEHT)
+Cât costa un bilet până la _____?|How much is a ticket to _____? (<i id=""mwA5k"">COOHT KOHS-tah OOHN bee-LEHT POOHN-uh LAH _____?</i>)
+Un bilet până la _____, vă rog.|One ticket to _____, please. (<i id=""mwA5w"">OON bee-LEHT POOHN-uh LAH _____, vuh ROHG</i>)
+Unde merge trenul/autobuzul ăsta?|Where does this train/bus go? (<i id=""mwA58"">OON-deh MEHR-jeh TREHN-ool/OW-toh-BOOZ-ool UH-stah?</i>)
+Unde este trenul/autobuzul pentru _____?|Where is the train/bus to _____? (<i id=""mwA6I"">OON-deh YES-teh TREHN-ool/OW-toh-BOOZ-ool PEHN-troo _____?</i>)
+Trenul/autobuzul ăsta oprește la _____?|Does this train/bus stop in _____? (<i id=""mwA6U"">TREHN-ool/OW-toh-BOOZ-ool UH-stah OH-presh-teh lah _____?</i>)
+Când pleacă trenul/autobuzul spre _____<span typeof=""mw:DisplaySpace"" id=""mwA6g""> </span>?|When does the train/bus for _____ leave? (<i id=""mwA6k"">COOHND PLYAH-kuh TREHN-ool/OW-toh-BOOZ-ool SPREH _____</i>)
+Când ajunge trenul/autobuzul ăsta la _____?|When will this train/bus arrive in _____? (<i id=""mwA6w"">COOHND ah-ZHOON-jeh TREHN-ool/OW-toh-BOOZ-ool UH-stah lah _____?</i>)
+Aeroportul Internațional|International airport
+Sosiri|Arrivals
+Plecări|Departures
+Întârziat|Delayed
+Anulat|Cancelled
+Cum ajung la _____<span typeof=""mw:DisplaySpace"" id=""mwA74""> </span>?|How do I get to _____<span typeof=""mw:DisplaySpace"" id=""mwA7w""> </span>? (<i id=""mwA78"">COOM ah-ZHOONG lah _____<span typeof=""mw:DisplaySpace"" id=""mwA8A""> </span>?</i>)
+... gară?|...the train station? (<i id=""mwA8M"">GAH-ruh</i>)
+...stația de autobuz?|...the bus station? (<i id=""mwA8Y"">STAH-tzee-ah deh OW-toe-booz</i>)
+...aeroport?|...the airport? (<i id=""mwA8k"">AH-yeh-roh-pohrt</i>)
+centrul orașului...?|...downtown? (<i id=""mwA8w"">CHEHN-trool oh-RAHSH-oo-loo-wee</i>)
+caminul de tineret?|...the youth hostel? (<i id=""mwA88"">kah-mee-nool deh TEE-nehr-eht</i>)
+...hotelul _____<span typeof=""mw:DisplaySpace"" id=""mwA9I""> </span>?|...the _____ hotel? (<i id=""mwA9M"">hoh-TEHL-ool _____</i>)
+...consulatul american/canadian/australian/britanic?|...the American/Canadian/Australian/British consulate? (<i id=""mwA9Y"">COHN-soo-LAH-tool ah-meh-ree-KAHN/kah-nah-dee-AHN/OW-strah-lee-AHN/bree-TAH-nik</i>)
+Unde sunt multe _____|Where are there a lot of _____ (<i id=""mwA9k"">OON-deh SOONT MOOLT-eh</i>)
+...hoteluri?|...hotels? (<i id=""mwA9w"">ho-TEHL-oor</i>)
+restaurante?|...restaurants? (<i id=""mwA98"">reh-stow-RAHN-teh</i>)
+...baruri?|"...bars? (<i id=""mwA-I"">BAHR-oor</i>)"
+locuri turistice?|"...sites to see? (<i id=""mwA-U"">loh-koor too-REE-stee-cheh</i>)"
+Puteți să-mi arătați pe hartă?|"Can you show me on the map? (formal/polite) (<i id=""mwA-g"">poo-TEHTZ suhm ah-RUH-tahtz peh HAHR-tuh?</i>)"
+stradă|street (<i id=""mwA-s"">STRAH-duh</i>)"
+luați-o la stânga.|"Turn left. (formal/polite) (<i id=""mwA-4"">loo-ah-tzee-oh lah stoohn-gah</i>)"
+luați-o la dreapta.|"(formal/polite)<span typeof=""mw:DisplaySpace"" id=""mwA_E""> </span>: Turn right. (<i id=""mwA_I"">loo-ah-tzee-oh lah DRYAP-tah</i>)"
+stânga|left (<i id=""mwA_U"">STOOHN-gah</i>)
+dreapta|right (<i id=""mwA_g"">DRYAP-tah</i>)
+drept înainte|straight ahead (<i id=""mwA_s"">DREHPT oohn-ay-EEN-teh</i>)
+spre _____|towards the _____ (<i id=""mwA_4"">spreh _____</i>)
+după _____|past the _____ (<i id=""mwBAE"">doo-puh</i>)
+înainte de_____|before the _____ (<i id=""mwBAQ"">oohn-ay-EEN-teh deh</i>)
+"(formal/polite) Așteptați _____. informally, ""Așteaptă  _____."""|"Watch for the _____. (<i id=""mwBAc"">ahsh-tehp-TAHTZ  _____.</i>), (<i id=""mwBAg"">ahsh-TYAHP-tuh</i>)"
+intersecție|intersection (<i id=""mwBAs"">EEN-tehr-sehk-tzee-eh</i>)
+nord|north (<i id=""mwBA4"">NOHRD</i>)
+sud|south (<i id=""mwBBE"">SOOD</i>)
+est|east (<i id=""mwBBQ"">EHST</i>)
+vest|west (<i id=""mwBBc"">VEHST</i>)
+sus|uphill (<i id=""mwBBo"">SOOS</i>)
+jos|downhill (<i id=""mwBB0"">ZHOHS</i>)
+Taxi!|Taxi! (<i id=""mwBCI"">TAH-ksee</i>)
+Conduceți-mă la _____, vă rog.|Take me to _____, please. (<i id=""mwBCU"">CON-doo-cheh-tzee-muh lah _____, vuh ROHG</i>)
+Cât costă pentru a ajunge la _____?|How much does it cost to get to _____? (<i id=""mwBCg"">COOHT COH-stah PEHN-troo ah ah-ZHOON-jeh lah _____?</i>)
+Conduceți-mă acolo, vă rog..|Take me there, please. (<i id=""mwBCs"">CON-doo-cheh-tzee-muh ah-KOH-loh, vuh ROHG</i>)
+Aveți camere libere?|Do you have any rooms available? (<i id=""mwBDA"">ah-VEHTZ KAH-meh-reh LEE-beh-reh</i>)
+Cât costa o cameră pentru o persoană / pentru doua persoane? |How much is a room for one person/two people? (<i id=""mwBDM"">COOHT KOH-stah oh KAH-meh-ruh pehn-troo OH pehr-SWAH-nuh... / pehn-troo DOH-wuh pehr-SWAH-neh</i>)
+Exista in camere...|Does the room come with... (<i id=""mwBDY"">ex-EES-tuh oon come-ereh...</i>)
+...așternuturi?|...bedsheets? (<i id=""mwBDk"">ahsh-tehr-NOO-toor</i>)
+...încă o patură|...another blanket? (<i id=""mwBDw"">OOHN-cuh oh PAH-too-ruh</i>)
+...baie?|...a bathroom? (<i id=""mwBD8"">BAY-yeh</i>)
+...telefon?|...a telephone? (<i id=""mwBEI"">teh-leh-FOHN</i>)
+...televizor?|...a TV? (<i id=""mwBEU"">teh-leh-vee-ZOHR</i>)
+Pot să văd camera întâi?|May I see the room first? (<i id=""mwBEg"">poht suh VUHD CAH-meh-rah oohn-TOOH-ee</i>)
+Aveți ceva mai liniștit?|Do you have anything quieter? (<i id=""mwBEs"">ah-VEHTZ CHEH-vah MAY LEE-nee-SHTEET</i>)
+...mai mare?|...bigger? (<i id=""mwBE4"">MAY MAH-reh</i>)
+...mai curat?|...cleaner? (<i id=""mwBFE"">MAY koo-RAHT</i>)
+...mai ieftin?|...cheaper? (<i id=""mwBFQ"">MAY yef-TEEN</i>)
+Bine. Vreau camera.|OK, I'll take the room. (<i id=""mwBFc"">BEEN-eh. VRYOW KAH-meh-rah</i>)
+Eu rămân pentru o noapte.|I will stay for one night. (<i id=""mwBFo"">Yeh-oo ruh-MOOHN PEHN-troo oh NWAHP-teh</i>)
+Eu rămân ______ nopți.|I will stay for _____ nights. (<i id=""mwBF0"">YEH-oo ruh-MOOHN _____ NOHPTZ</i>
+Puteți recomanda alt hotel?|Can you suggest another hotel? (<i id=""mwBGA"">poo-TEHTZ reh-coh-MAHN-dah AHLT hoh-TEHL</i>)
+Aveți seif?|Do you have a safe? (<i id=""mwBGM"">ah-VETZ SEYF</i>)
+...cuiere?|...lockers? (<i id=""mwBGY"">KOO-yeh-reh</i>)
+Prețul include micul dejun / cină?|Is breakfast/supper included? (<i id=""mwBGk"">PREH-tzool een-KLOO-deh MEE-kool deh-ZHOON / CHEE-nuh</i>)
+La ce oră este micul dejun / cina?|What time is breakfast/supper? (<i id=""mwBGw"">lah CHEH OH-ruh ye-steh MEE-kool deh-ZHOON / CHEE-nah'</i>)
+Curățați camera mea, vă rog.|Please clean my room. (<i id=""mwBG8"">koo-ruh-TZAHTZ CAH-meh-rah MYAH, vuh ROHG</i>)
+Puteți să mă treziți la _____?|Can you wake me at _____? (<i id=""mwBHI"">poo-TEHTZ suh muh treh-ZEETZ lah _____?</i>)
+Aș vrea să achit nota și să plec de la hotel.|I want to check out. (<i id=""mwBHU"">ahsh VRYAH suh ah-KEET NOH-tuh shee suh PLEHK deh lah ho-TEHL</i>; the vowel sound in “vrea” is like the “a” in the English “cat”.)
+Acceptați dolari americani/canadieni/australieni?|Do you accept American/Australian/Canadian dollars? (<i id=""mwBHo"">ock-chep-TAHTS DOH-lah-ree ah-meh-ree-KAHN/kah-nah-dee-EHN/ah-oo-strah-lee-EHN?</i>)
+Acceptați lire sterline?|Do you accept British pounds? (<i id=""mwBH0"">ock-chep-TAHTS LEE-reh stehr-LEE-neh?</i>)
+Acceptați cărți de credit?|Do you accept credit cards? (<i id=""mwBIA"">ock-chep-TAHTS KUHRTZ deh CREH-deet?</i>)
+Puteți să schimbați bani pentru mine? <i id=""mwBIQ"">or</i> Puteți să schimbați valută pentru mine?|Can you change money for me? (<i id=""mwBIM"">poo-TEHTS suh skim-BAHTZ BAHN PEHN-troo MEE-nay?</i>) or (<i id=""mwBIU"">poo-TEHTS suh skim-BAHTZ vah-LOO-tah PEHN-troo MEE-nay?</i>)
+Unde pot să schimb bani? <i id=""mwBIk"">or</i> Unde pot să schimb valuta?|Where can I get money changed? (<i id=""mwBIg"">OON-deh POHT suh SKIMB BAHN?</i>) or (<i id=""mwBIo"">OON-deh POHT suh SKIMB vah-LOO-tah?</i>)
+Puteți să schimbați un cec de calatorie pentru mine?|Can you change a traveler's check for me? (<i id=""mwBI0"">poo-TEHTS suh skim-BAHTZ oon CHECK deh cah-lah-TOH-ree-eh PEHN-troo MEE-nay?</i>)
+Unde pot să schimb cecul de calatorie?|Where can I get a traveler's check changed? (<i id=""mwBJA"">OON-deh POHT suh SKIMB CHE-cool deh cah-lah-TOH-ree-eh </i>)
+Cât este rata de schimb?|What is the exchange rate? (<i id=""mwBJM"">COOHT YES-teh RAH-tah deh SKIMB?</i>)
+Unde este un bancomat?|Where is an automatic teller machine (ATM)? (<i id=""mwBJY"">OON-deh YES-teh OON BAHN-co-MAHT</i>)
+O masă pentru o persoană / pentru doua persoane, vă rog.|A table for one person/two people, please. (<i id=""mwBJs"">OH MAHSS-uh pehn-troo OH pehrss-WAH-nuh... / pehn-troo DOH-ah pehrss-WAH-neh, vuh ROHG</i>)
+Pot să văd meniul, vă rog?|Can I look at the menu, please? (<i id=""mwBJ4"">POHT suh voohd MEH-nyool, vuh ROHG</i>)
+Pot să mă uit în bucătărie?|Can I look in the kitchen? (<i id=""mwBKE"">POHT suh muh OOYT oohn BOO-kah-teh-ree-eh</i>)
+Aveți o specialitate a casei?|Is there a house specialty? (<i id=""mwBKQ"">ah-VETZ oh speh-chee-ah-lee-TAH-teh ah KAH-sey</i>)
+Aveți o specialitate locală?|Is there a local specialty? (<i id=""mwBKc"">ah-VETZ oh speh-chee-ah-lee-TAH-teh loh-KAH-luh</i>)
+Sunt vegetarian.|I'm a vegetarian. (<i id=""mwBKo"">SOONT veh-jeh-tah-ree-AHN</i>)
+Nu mănânc carne de porc.|I don't eat pork. (<i id=""mwBK0"">NOO muh-NUHNK CAR-neh deh POHRK</i>)
+Nu mănânc carne de vită.|I don't eat beef. (<i id=""mwBLA"">NOO muh-NUHNK CAR-neh deh VEE-tah</i>)
+Mănânc numai hrană cușer.|I only eat kosher food. (<i id=""mwBLM"">muh-NUHNK NOO-MY H'RAHUN-uh KOOH-sher</i>)
+Puteți să o faceți mai puțin grasă, vă rog?</dd>|"Can you make it ""lite"", please? (<i id=""mwBLU"">i.e. less oil/butter/lard</i>) (<i id=""mwBLc"">poo-TETS suh oh FAH-chetz my poo-TZIN GRAH-suh, vuh ROHG?</i>)"
+meniu fix|fixed-price meal (<i id=""mwBLo"">MEN-ee-oo FIX</i>)
+a la carte|à la carte (<i id=""mwBL0"">a la KART</i>)
+micul dejun|breakfast (<i id=""mwBMA"">MEE-kool deh-ZHOON</i>)
+dejun |lunch (<i id=""mwBMM"">deh-ZHOON</i>)
+cină|supper (<i id=""mwBMY"">CHEE-nuh</i>)
+Vreau _____.|I want _____. (<i id=""mwBMk"">VROW</i>)
+Aș vrea|"<i id=""mwBMs"">More politely, comparable to</i> ""I would like"" (<i id=""mwBM0"">AHSH VRAA</i>; <i id=""mwBM4"">this last vowel sound is like the ""a"" in the English word ""cat""</i>)"
+Vreau o mâncare care conține _____.|I want a dish containing _____. (<i id=""mwBNE"">.VROW oh muhn-KAH-reh KAH-reh con-TZEEN-eh _____</i>)
+pui|chicken (<i id=""mwBNQ"">POOY</i>)
+rață|duck (<i id=""mwBNc"">RAH-tzuh</i>)
+carne de vită|beef (<i id=""mwBNo"">CAR-neh deh VEE-tah</i>)
+pește |fish (<i id=""mwBN0"">PESHT-teh</i>)
+jambon <i id=""mwBOA"">or</i> șuncă|ham (<i id=""mwBOE"">zhahm-BOHN, SHOON-kuh</i>)
+cârnați|sausage (<i id=""mwBOQ"">kuhr-NATZ</i>)
+brânză|cheese (<i id=""mwBOc"">BROOHN-zah</i>)
+ouă|eggs (<i id=""mwBOo"">O-uh</i>)
+salată|salad (<i id=""mwBO0"">sa-LAH-tah</i>)
+legume (proaspăte)|(fresh) vegetables (<i id=""mwBPA"">leh-GOO-meh (proh-ah-SPUH-teh)</i>)
+roșii <i id=""mwBPM"">or</i> tomate|tomatoes (<i id=""mwBPQ"">ROH-shee, to-MA-teh</i>)
+ciuperci|mushrooms (<i id=""mwBPc"">choo-PEHRCH</i>)
+fructe (proaspete)|(fresh) fruit (<i id=""mwBPo"">FROOK-teh (proh-ah-SPEH-teh)</i>)
+pâine|bread (<i id=""mwBP0"">pooh-EEN-eh</i>)
+pâine prăjită|toast (<i id=""mwBQA"">pooh-EEN-eh pruh-JEE-tuh</i>)
+tăiței|noodles (<i id=""mwBQM"">tuh-EE-tsay</i>)
+orez|rice (<i id=""mwBQY"">ohr-EZZ</i>)
+fasole|beans (<i id=""mwBQk"">fah-SOH-leh</i>)
+Aș dori un pahar de  _____.|(literally: I would like...): May I have a glass of _____? (<i id=""mwBQw""> AHsh dohr oohn puh-HAR deh</i>)
+Aș dori o ceașcă de _____.|(literally: I would like...)May I have a cup of _____? (<i id=""mwBQ8"">AHsh dohr o CHEE-ah-shkuh deh</i>)
+Aș dori o sticlă de _____.|(literally: I would like...)May I have a bottle of _____? (<i id=""mwBRI"">AHsh dohr o STIK-lah deh</i>)
+cafea|coffee (<i id=""mwBRU"">kaf-AA</i>)
+ceai|tea (<i id=""mwBRc"">drink</i>) (<i id=""mwBRk"">CHY</i>)
+suc|juice (<i id=""mwBRw"">SOOK</i>)
+apă minerală|(bubbly) water (<i id=""mwBR8"">AH-puh mee-neh-RAH-lah</i>)
+apă plată|(still) water (<i id=""mwBSI"">AH-puh PLAH-tah</i>)
+apă|water (<i id=""mwBSU"">AH-puh </i>)
+bere|beer (<i id=""mwBSg"">BEH-reh</i>)
+vin roșu/alb|red/white wine (<i id=""mwBSs"">VEEN ROH-shoo / AHLB</i>)
+(literally: I would like...) Aș dori niște _____?|May I have some _____? (<i id=""mwBS4"">AHsh doh-REE nish-TEH ____?</i>)
+sare|salt (<i id=""mwBTE"">SAH-reh</i>)
+piper|black pepper (<i id=""mwBTQ"">PEE-pehr</i>)
+unt|butter (<i id=""mwBTc"">OONT</i>)
+Poftă bună </dd>|"Eat well (""PAUF-tuh BOO-nuh"")"
+Ospătar!|Excuse me, waiter? (<i id=""mwBTs"">getting attention of waiter</i>) (<i id=""mwBT0"">os-puh-TAHR</i>)
+Sunt gata. |I'm finished. (<i id=""mwBUA"">SOONT gah-tah</i>)
+A fost delicios.|It was delicious. (<i id=""mwBUM"">ah fohst deh-lee-CHOHSS</i>)
+Puteți să strangeti farfuriile.|Please clear the plates. (<i id=""mwBUY"">POOH-tehtz suh STRUHN-getz far-FOOH-ree-leh</i>)
+"""Nota (de plată), v<span typeof=""mw:Entity"" id=""mwBUk"">ă</span> rog"""|"The check, please (<i id=""mwBUo"">NO-tah day PLAT-tuh, vuh ROHG</i>)"
+Serviți alcool?|Do you serve alcohol? (<i id=""mwBU8"">ser-VEETZ al-KOHL</i>)
+Este serviciu la masă?|Is there table service? (<i id=""mwBVI"">YEHS-teh seer-VEE-choo lah MAH-suh?</i>)
+O bere / două beri, vă rog.|A beer/two beers, please. (<i id=""mwBVU"">oh BEH-reh / DOH-uh BEHR, vuh ROHG</i>)
+Un pahar de vin roșu/alb, vă rog|A glass of red/white wine, please. (<i id=""mwBVg"">oohn pah-HAHR deh VEEN ROH-shoo / AHLB, vuh ROHG</i>)
+Jumătate de litru, vă rog.|A pint, please. <i id=""mwBVs"">Romania doesn't use pints, but you'll get 0.88 pint (literally, 'half a liter') if you order</i> (<i id=""mwBVw"">JOO-muh-TAH-teh de LEE-troo, vuh ROHG</i>)
+O sticlă, vă rog.|A bottle, please. (<i id=""mwBV8"">oh STIK-luh, vuh ROHG</i>)
+_____ și _____, vă rog.|_____ (<i id=""mwBWE"">hard liquor</i>) and _____ (<i id=""mwBWI"">mixer</i>), please. (<i id=""mwBWQ"">vuh ROHG'</i>)
+whisky|whiskey (<i id=""mwBWc"">WHEESS-kee</i>)
+vodka|vodka (<i id=""mwBWo"">VOHD-kah</i>)
+rom|rum (<i id=""mwBW0"">ROHM</i>)
+apă|water (<i id=""mwBXA"">AH-puh</i>)
+sifon|club soda (<i id=""mwBXM"">see-FOHN</i>)
+apă tonică|tonic water (<i id=""mwBXY"">AH-puh TOH-nee-kuh</i>)
+suc de portocale|orange juice (<i id=""mwBXk"">SOOK deh POHR-to-KAHL-eh</i>)
+cola|Coke (<i id=""mwBXs"">soda</i>) (<i id=""mwBX0"">KOH-lah</i>)
+Aveți ceva gustări?|Do you have any bar snacks? (<i id=""mwBYA"">ah-VEHTS CHEH-vah goo-STUHR?</i>)
+"Încă unu, vă rog; also ""Încă una, vă rog"" (depends on the gender, this would be feminine)"|"One more, please. (<i id=""mwBYM"">OOHN-kah OOHN-oo vuh ROHG</i>); (<i id=""mwBYQ"">OOHN-kah OOHN-ah vuh ROHG</i>)"
+Încă o serie, vă rog.|Another round, please. (<i id=""mwBYc"">OOHN-kah oh SEH-ree-eh, vuh ROHG</i>)
+"Când se închide barul ăsta?"|"When is closing time? (literally, ""When does this bar close?"") (<i id=""mwBYo"">COOHND seh uhn-KEE-deh BAH-rool AHS-ta</i>)"
+Aveți asta în măsura mea?|Do you have this in my size? (<i id=""mwBY8"">ah-VEHTS AHS-tah oohn MUH-soo-ruh MEH-uh?</i>)
+Cât costă asta?|How much is this? (<i id=""mwBZI"">COOHT KOHS-tah AHS-tah?</i>)
+Este prea scump.|That's too expensive. (<i id=""mwBZU"">YES-teh PRAA SCOOMP</i>)
+Ați accepta _____?|Would you take _____? (<i id=""mwBZg"">ahtz ahk-chehp-TAH _____?</i>)
+scump|expensive (<i id=""mwBZs"">SCOOMP</i>)
+ieftin|cheap (<i id=""mwBZ4"">yef-TEEN</i>)
+Nu-mi permit.|I can't afford it. (<i id=""mwBaE"">NOOM pehr-MEET</i>)
+Nu vreau aceasta.|I don't want it. (<i id=""mwBaQ"">noo VREH-ow ah-CHA-stuh</i>)
+Mă înșelați.|You're cheating me. (<i id=""mwBac"">muh uhn-sheh-LAHTS</i>)
+Nu sunt interesat.|I'm not interested. (<i id=""mwBao"">noo soont een-teh-reh-SAHT</i>)
+"Bine, îl iau.; also ""Bine, o iau"" (depends on the gender, this would be feminine)"|"OK, I'll take it. (<i id=""mwBa0"">bee-neh, uhl YA-oo.</i>)"
+Îmi puteți da o pungă<span typeof=""mw:DisplaySpace"" id=""mwBbA""> </span>? |Can I have a bag? (<i id=""mwBbE"">UHM poo-TEH-tzee duh oh POON-guh<span typeof=""mw:DisplaySpace"" id=""mwBbI""> </span>?</i>)
+Trimiteți (în străinătate)?|Do you ship (overseas)? (<i id=""mwBbU"">tree-ME-teh-tz(oohn strah-ee-nuh-TAH-teh)?</i>)
+Am nevoie de ...|I need... (<i id=""mwBbg"">AHM neh-VOY-eh deh...</i>)
+...pastă de dinți.|...toothpaste. (<i id=""mwBbs"">PAH-stuh deh DEENTS</i>)
+...periuță de dinți .|...a toothbrush. (<i id=""mwBb4"">peh-ree-OO-tsuh deh DEENTS</i>)
+...tampoane.|...tampons. (<i id=""mwBcE"">tam-POAH-neh</i>)
+...săpun.|...soap. (<i id=""mwBcQ"">suh-POON</i>)
+...șampon.|...shampoo. (<i id=""mwBcc"">shahm-POHN</i>)
+anti-inflamator/calmant/analgezic|...pain reliever. (<i id=""mwBck"">e.g., aspirin or ibuprofen</i>) (<i id=""mwBcs"">ahnt-eehn-FLAH-mah-tohr/kahl-MAHNT/ahn-ahl-JEH-zzeek</i>)
+...medicamente de răceală.|...cold medicine. (<i id=""mwBc4"">meh-dee-cah-MEN-teh deh ruh-CHA-luh</i>)
+...medicamente de stomac.|...stomach medicine. (<i id=""mwBdE"">meh-dee-cah-MEN-teh deh stoe-MACK</i>)
+o lamă de ras.|...a razor. (<i id=""mwBdQ"">oh lah-MUH deh RAHS</i>)
+...o umbrelă.|...an umbrella. (<i id=""mwBdc"">oh oom-BREH-luh</i>)
+...cremă solară/cremă pentru protecție solară|...sunblock lotion. (<i id=""mwBdo"">CREH-muh soh-LAH-ruh/ CREH-muh PEHN- trooh proh-tehc-tzee-eh soh-LAH-ruh</i>)
+...o carte poștală/vedere|...a postcard. (<i id=""mwBd0"">oh Car-TEH poe-SHTA-luh/ veh-DEH-reh</i>)
+...timbre|...postage stamps. (<i id=""mwBeA"">TEAM-breh</i>)
+...baterii|...batteries. (<i id=""mwBeM"">baah-TEH-ree</i>)
+...hârtie de scris.|...writing paper. (<i id=""mwBeY"">hoohr-TEE-eh deh SCREESS</i>)
+un stilou / un pix|...a pen. (<i id=""mwBek"">OOHN stee-LOW / OOHN PEEKS</i>)
+...cărți în limba engleză.|...English-language books. (<i id=""mwBew"">KAHR-tzee oohn LEEM-bah een-GLEHZ-ah</i>)
+...reviste în limba engleză.|...English-language magazines. (<i id=""mwBe8"">reh-VEES-teh oohn LEEM-bah een-GLEHZ-ah</i>)
+...un ziar în limba engleză.|...an English-language newspaper. (<i id=""mwBfI"">uhn zee-AHR oohn LEEM-bah een-GLEHZ-ah</i>)
+...un dicționar român-englez.|...a Romanian-English dictionary. (<i id=""mwBfU"">OOHN deek-tsee-oh-NAHR ro-MOOHN ehn-GLEHZ</i>)
+Aș dori să închiriez o mașină.|I want to rent a car. (<i id=""mwBfo"">AH-sh doh-REE sah uhn-KEE-ree-ehz o mah-SHEE-nah...</i>)
+Pot obține asigurare?|Can I get insurance? (<i id=""mwBf0"">pot ohb-tseen-eh ah-see-goo-RAH-reh?</i>)
+STOP|stop (<i id=""mwBf8"">on a street sign</i>)
+sens unic|one way (<i id=""mwBgM"">SEHNS oo-NEEK</i>)
+cedează trecerea|yield (<i id=""mwBgY"">cheh-DAA-zah treh-CHER-aa</i>)
+Nu parcați|no parking (<i id=""mwBgk"">noo pahr-KATS</i>)
+viteza maximă|speed limit (<i id=""mwBgw"">vee-TEH-zah MAH-ksee-mah</i>)
+stație de benzină|gas (<i id=""mwBg4"">petrol</i>) station (<i id=""mwBhA"">STAHTS-see-eh deh ben-ZEE-nuh</i>)
+benzină|petrol (<i id=""mwBhM"">ben-ZEE-nuh</i>)
+motorină|diesel (<i id=""mwBhY"">moh-toh-REE-nah</i>)
+ocolire|detour (<i id=""mwBhk"">oh-mike-LEE-reh</i>)
+N-am facut nimic rău/greșit.|I haven't done anything wrong. (<i id=""mwBh4"">NAHM fah-COOT nee-MEEC RUH-oh/GREH-sheet</i>)
+A fost o neînțelegere.|It was a misunderstanding. (<i id=""mwBiE"">AH fohst oh neh-uhn-tzeh-leh-geh-reh</i>)
+Unde mă duceți?|Where are you taking me? (<i id=""mwBiQ"">OON-deh muh DOOH-chets</i>)
+Sunt arestat?|Am I under arrest? (<i id=""mwBic"">SOONT ah-rest-AHT</i>)
+Sunt cetățean american/canadian/australian/britanic.|I am an American/Australian/British/Canadian citizen. (<i id=""mwBio"">SOONT cheh-tuh-tseh-AHN ah-meh-ree-KAHN/kah-nah-dee-AHN/ah-oo-strah-lee-AHN/bree-TAH-nik</i>)
+Vreau să vorbesc cu consulatul american/canadian/australian/britanic.|I want to talk to the American/Australian/British/Canadian consulate. (<i id=""mwBi0"">VROW suh vohr-BESK/vor-BEE koo COHN-soo-LAH-tool ah-meh-ree-KAHN/kah-nah-dee-AHN/ah-oo-strah-lee-AHN/bree-TAH-nik</i>)
+Vreau să vorbesc cu ambasada americană/canadiană/australiană/britanică.|I want to talk to the American/Australian/British/Canadian embassy. (<i id=""mwBjA"">VROW suh vohr-BESK/vor-BEE koo AHM-bah-SAH-dah ah-meh-ree-KAHN-uh/kah-nah-dee-AHN-uh/ah-oo-strah-lee-AHN-uh/bree-TAH-nik-uh</i>)
+Vreau să vorbesc cu un avocat.|I want to talk to a lawyer. (<i id=""mwBjM"">VROW suh vohr-BESK/vor-BEE koo oohn ah-voh-CAHT</i>)
+Aș putea să plătesc/plăti doar o amendă acum<span typeof=""mw:DisplaySpace"" id=""mwBjY""> </span>?|Can I just pay a fine now? (<i id=""mwBjc"">AH-sh poo-TEAH sah plah-TEH-sk/plah-TEE DOO-arr oh ah-MEN-duh ah-COOM?</i>)
 Where can you learn more about Romanian?|"
 <ul id=""mwBjk""><li id=""mwBjo""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikibooks.org/wiki/Romanian"" title=""b:Romanian"" class=""extiw"" id=""mwBjs"">The Wikibook about Romanian language</a></li>
 <li id=""mwBjw""><a rel=""mw:WikiLink/Interwiki"" href=""https://en.wikiversity.org/wiki/Romanian"" title=""v:Romanian"" class=""extiw"" id=""mwBj0"">Learning resources from Wikiversity</a></li>
